@@ -36,3 +36,13 @@ Every image in `images/` has a row here. Library photos come from Wikimedia Comm
 | images/library/commons-122666125.jpg | [First Afternoon at Expo 2020 (51730795603).jpg](https://commons.wikimedia.org/wiki/File:First_Afternoon_at_Expo_2020_(51730795603).jpg) | CC BY 2.0 ([terms](https://creativecommons.org/licenses/by/2.0)) | Dennis Sylvester Hurd from Vancouver, Canada / CC BY 2.0 / Wikimedia Commons |
 | images/library/commons-60000592.jpg | [Business Bay, Dubai, November 2015 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Business_Bay,_Dubai,_November_2015_-_panoramio.jpg) | CC BY 3.0 ([terms](https://creativecommons.org/licenses/by/3.0)) | wilhelmtittes / CC BY 3.0 / Wikimedia Commons |
 | images/ai/hf-cb416c2b.png | Mortgage offers and keys (flat illustration) | AI illustration generated for @khaled.estates with Higgsfield (Z Image); labelled on the slide as AI-generated | صورة توضيحية مولّدة بالذكاء الاصطناعي |
+
+## Article photos (news domains with written permission)
+
+Article photos are not stored in this repository. They are used at run time only from the domains listed in `config/authorized-sources.json`. Third-party stock or agency photos published on these sites are not covered and must be excluded per image.
+
+| Domain | Permission basis | Attribution text | Excluded third-party images |
+|---|---|---|---|
+| arabianbusiness.com | Written permission on file | Photo: arabianbusiness.com | Getty, Shutterstock or agency photos |
+| khaleejtimes.com | Written permission on file | Photo: khaleejtimes.com | Getty, Shutterstock or agency photos |
+| bloomberg.com | Written permission on file | Photo: bloomberg.com | Getty, Shutterstock or agency photos |

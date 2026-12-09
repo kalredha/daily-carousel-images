@@ -67,7 +67,7 @@ for (const s of stories) {
     data: validChart(s.chart),
     ai: (!!(s.ai_image && (s.ai_image.url || s.ai_image.file)) || !!ba) && aiCount < MAX_AI,
     photo: authorisedPhoto || !!(bp && bp.specific),
-    generic: !!bp,
+    generic: false, // no generic skyline fallback: stories without a chart or a specific photo get a placeholder
   };
   // Preference: the run's own hint first, then chart, specific photo, AI, generic photo.
   const order = [s.visual_hint, 'data', 'photo', 'ai', 'generic'].filter((t, i, a) => t && a.indexOf(t) === i && can[t]);
@@ -75,7 +75,7 @@ for (const s of stories) {
   if (type === 'data') { s.visual = 'data'; s.photo_reason = 'chart from the article figures'; }
   else if (type === 'ai') {
     aiCount++; s.visual = 'ai';
-    if (s.ai_image) s.photo = { kind: 'ai', url: s.ai_image.url || null, file: s.ai_image.file || null, attribution: 'صورة توضيحية مولّدة بالذكاء الاصطناعي', article_url: s.url };
+    if (s.ai_image) s.photo = { kind: 'ai', url: s.ai_image.url || null, file: s.ai_image.file || null, attribution: s.ai_image.attribution || 'صورة توضيحية مولّدة بالذكاء الاصطناعي', article_url: s.url };
     else { used.add(ba.e.id); s.photo = { kind: 'ai', id: ba.e.id, file: ba.e.file, attribution: 'صورة توضيحية مولّدة بالذكاء الاصطناعي', article_url: s.url }; }
     s.photo_reason = `AI illustration ${aiCount} of max ${MAX_AI}${ba && !s.ai_image ? ` (library ${ba.e.id}, score ${ba.score})` : ''}`;
   } else if (type === 'photo' && authorisedPhoto) {
