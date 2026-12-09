@@ -21,6 +21,12 @@ Photo store and slide builder for the @khaled.estates daily news Story pipeline.
    ```
    `pick.js` binds each photo to the story's **article URL**, so re-ranking moves the photo with its story. `build.js` renders 1080×1350 PNGs with Playwright and writes `build-report.json`, which lists the photo, its SHA-256 and the attribution for each slide.
 
+   If an authorised publisher refuses the direct download of an article photo (for example HTTP 403), the run screenshots the article page, finds the lead photo in it, and runs this between `pick.js` and `build.js`:
+   ```
+   node scripts/capture-photo.js stories.json <slide-number> <screenshot.png> <x,y,w,h>
+   ```
+   It crops that box, upscales it 2x (screenshots are lower quality than the original file), saves it under `photos/` next to `stories.json` and points the slide at it. It refuses domains that are not in `config/authorized-sources.json`.
+
 ## Layout
 
 ```
@@ -32,5 +38,6 @@ library/excluded.json   reviewed and rejected photos
 config/authorized-sources.json   news domains whose article photos may be used (empty)
 scripts/fetch-library.mjs        library refresh (runs in Actions)
 scripts/pick.js         photo-to-story matching
+scripts/capture-photo.js        page-capture fallback for refused article photo downloads (crop + 2x)
 build.js                slide renderer
 ```
