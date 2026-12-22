@@ -1,0 +1,52 @@
+{
+  "_note": "Two-week archive of permitted-outlet photos. Refresh daily. An entry is used only when one of its topic words matches a story keyword, its credit is not an agency credit, and it is within the window.",
+  "window_days": 14,
+  "items": [
+    {
+      "id": "ab-2026-12-21-offplan",
+      "date": "2026-12-21",
+      "outlet": "arabianbusiness.com",
+      "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+      "image_url": "https://www.arabianbusiness.com/cloud/2026/12/21/dubai-real-estate.png",
+      "caption": "Dubai’s off-plan property",
+      "credit": "",
+      "topics": [
+        "off-plan"
+      ],
+      "note": "No credit shown: confirm before publishing. This outlet has refused direct download before (HTTP 405); a screenshot fallback may be needed."
+    },
+    {
+      "id": "zawya-2026-12-22-the-grounds",
+      "date": "2026-12-22",
+      "outlet": "zawya.com",
+      "article_url": "https://www.zawya.com/en/business/construction/aldar-generates-over-1.36bln-in-sales-at-launch-of-the-grounds-in-dubai-3087205",
+      "image_url": "https://media.zawya.com/prod/images/gm_preview/346530b44b72-the-grounds.jpg",
+      "caption": "Aldar announced today it has sold 1,575 homes during the launch of The Grounds",
+      "credit": "Image courtesy: Aldar",
+      "topics": [
+        "the grounds",
+        "aldar"
+      ],
+      "note": "Developer-supplied press image: confirm reuse rights with Aldar before publishing."
+    },
+    {
+      "id": "national-2026-12-20-desalination",
+      "date": "2026-12-20",
+      "outlet": "thenationalnews.com",
+      "article_url": "https://www.thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah/",
+      "image_url": "https://www.thenationalnews.com/resizer/v2/RBZQL6VRCBGXFKXXK6C5QBQC3Q.jpg?width=1200&height=630",
+      "caption": "Eight desalination plants are being developed or planned across the Emirates",
+      "credit": "Pawan Singh / The National",
+      "topics": [
+        "desalination"
+      ],
+      "note": ""
+    }
+  ],
+  "excluded": [
+    {
+      "article_url": "https://www.khaleejtimes.com/business/property/citi-developers-signs-agreements-with-radisson-hotel-group-for-two-resorts-in-umm-al-quwain",
+      "reason": "no caption found on the page"
+    }
+  ]
+}

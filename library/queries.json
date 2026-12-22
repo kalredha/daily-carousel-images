@@ -34,9 +34,9 @@
   "keywords": [
    "downtown",
    "burj khalifa",
-   "emaar",
    "dubai mall",
-   "dubai opera"
+   "dubai opera",
+   "dubai fountain"
   ],
   "must": [
    "burj khalifa",
@@ -48,7 +48,6 @@
   "query": "Dubai Marina towers",
   "keywords": [
    "dubai marina",
-   "marina",
    "jbr",
    "bluewaters"
   ],
@@ -62,9 +61,10 @@
   "keywords": [
    "palm jumeirah",
    "palm",
-   "nakheel",
    "atlantis",
-   "jumeirah islands"
+   "jumeirah islands",
+   "atlantis the palm",
+   "the palm"
   ],
   "must": [
    "palm"
@@ -75,10 +75,8 @@
   "query": "Business Bay Dubai",
   "keywords": [
    "business bay",
-   "office",
-   "commercial",
    "canal",
-   "grade a"
+   "safa park"
   ],
   "must": [
    "business bay"
@@ -89,10 +87,11 @@
   "query": "Dubai Creek Harbour",
   "keywords": [
    "creek",
-   "harbour",
    "deira",
    "bur dubai",
-   "old dubai"
+   "old dubai",
+   "dubai creek harbor",
+   "creek harbor"
   ],
   "must": [
    "creek"
@@ -134,7 +133,8 @@
    "rak",
    "marjan",
    "wynn",
-   "al marjan"
+   "al marjan",
+   "jebel jais"
   ],
   "must": [
    "ras al khaimah",
@@ -146,13 +146,7 @@
   "query": "Dubai Metro train",
   "keywords": [
    "metro",
-   "rta",
-   "transport",
-   "blue line",
-   "rail",
-   "etihad rail",
-   "road",
-   "tram"
+   "blue line"
   ],
   "must": [
    "metro"
@@ -162,18 +156,7 @@
   "topic": "construction",
   "query": "Dubai construction cranes",
   "keywords": [
-   "construction",
-   "off-plan",
-   "offplan",
-   "handover",
-   "handovers",
-   "supply",
-   "completion",
-   "completions",
-   "launch",
-   "delivery",
-   "contractor",
-   "escrow"
+   "construction"
   ],
   "must": [
    "dubai"
@@ -185,9 +168,8 @@
   "keywords": [
    "jlt",
    "jumeirah lake",
-   "dmcc",
-   "jumeirah village",
-   "jvc"
+   "jumeirah lakes towers",
+   "lakes towers"
   ],
   "must": [
    "jumeirah lake",
@@ -199,17 +181,7 @@
   "topic": "difc",
   "query": "Dubai International Financial Centre",
   "keywords": [
-   "difc",
-   "bank",
-   "banking",
-   "central bank",
-   "interest rate",
-   "rates",
-   "fund",
-   "reit",
-   "ipo",
-   "finance",
-   "financial"
+   "difc"
   ],
   "must": [
    "difc",
@@ -226,10 +198,8 @@
    "dxb",
    "al maktoum",
    "dwc",
-   "aviation",
-   "emirates airline",
-   "passengers",
-   "flydubai"
+   "dubai international airport",
+   "terminal 3"
   ],
   "must": [
    "airport",
@@ -240,15 +210,8 @@
   "topic": "dubai-villas",
   "query": "Dubai villa community",
   "keywords": [
-   "villa",
-   "villas",
-   "townhouse",
-   "townhouses",
    "dubai hills",
-   "arabian ranches",
-   "community",
-   "communities",
-   "secondary market"
+   "arabian ranches"
   ],
   "must": [
    "villa",
@@ -263,15 +226,9 @@
   "topic": "dubai-hotel",
   "query": "Dubai hotel Jumeirah beach",
   "keywords": [
-   "hotel",
-   "hotels",
-   "hospitality",
-   "tourism",
-   "tourists",
-   "visitors",
-   "short-term",
-   "holiday home",
-   "holiday homes"
+   "burj al arab",
+   "wild wadi",
+   "jumeirah beach hotel"
   ],
   "must": [
    "hotel",
@@ -295,15 +252,7 @@
   "topic": "dubai-port",
   "query": "Jebel Ali port",
   "keywords": [
-   "port",
-   "trade",
-   "jebel ali",
-   "logistics",
-   "dp world",
-   "warehouse",
-   "industrial",
-   "gdp",
-   "non-oil"
+   "jebel ali"
   ],
   "must": [
    "jebel ali",

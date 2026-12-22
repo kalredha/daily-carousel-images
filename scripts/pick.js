@@ -32,6 +32,27 @@ const has = (text, k) => new RegExp(`(^|[^a-z])${esc(k)}([^a-z]|$)`).test(text);
 const hash = s => crypto.createHash('sha1').update(s).digest('hex');
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
+// Article photos come first. A photo is used only when it passes two checks:
+//  1. its own caption or alt text names a specific place or project that the story also names
+//     (cities, product types and generic market words do not count);
+//  2. its credit is not an agency or stock credit (AFP, Reuters, Getty, WAM, ...).
+// Agency credits (AFP, Reuters, Getty, ...) are blocked. WAM is permitted (wam.ae is on the list).
+const AGENCY = /\b(afp|reuters|getty|shutterstock|alamy|epa|associated press|agence france-presse)\b/i;
+// Cities and emirates alone never count as a match; every other keyword of the story does.
+const CITY_ONLY = new Set(['dubai', 'abu dhabi', 'uae', 'sharjah', 'ras al khaimah', 'emirates']);
+// A photo passes when its caption or alt text contains a keyword of the story's main topic.
+function photoMatchesTopic(s) {
+  if (!s.photo_alt) return false;
+  const alt = ' ' + s.photo_alt.toLowerCase() + ' ';
+  return (s.keywords_en || []).some(k => { const kw = String(k).toLowerCase(); return kw.length > 3 && !CITY_ONLY.has(kw) && has(alt, kw); });
+}
+// Two-week archive of permitted-outlet photos, used when the story's own article has no usable photo.
+const ARCHIVE = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'library/news-archive.json'), 'utf8')); } catch { return { window_days: 14, items: [] }; } })();
+function archiveMatch(s) {
+  const now = Date.now(), win = (ARCHIVE.window_days || 14) * 864e5;
+  const kw = (s.keywords_en || []).map(k => String(k).toLowerCase()).filter(k => k.length > 3 && !CITY_ONLY.has(k));
+  return (ARCHIVE.items || []).find(a => now - Date.parse(a.date) <= win && !AGENCY.test(a.credit || '') && (a.topics || []).some(t => kw.includes(t.toLowerCase())));
+}
 const MAX_AI = 3;
 const validChart = c => c && ((c.type === 'stat' && c.value) || (c.type === 'compare' && Array.isArray(c.items) && c.items.length >= 2 && c.items.every(i => Number.isFinite(+i.value))) || (c.type === 'share' && Number.isFinite(+c.value) && +c.value > 0 && +c.value < 100));
 function bestPhoto(s, used) {
@@ -57,7 +78,26 @@ for (const s of stories) {
   s.photo = null; s.visual = 'none';
   if (!s.url) { s.photo_reason = 'story has no url'; prev = 'none'; mix.none++; continue; }
   const d = host(s.url);
-  const authorisedPhoto = s.og_image && authorised.some(a => d === a || d.endsWith('.' + a));
+  const onAuthorisedDomain = authorised.some(a => d === a || d.endsWith('.' + a));
+  const authorisedPhoto = !!(s.og_image && onAuthorisedDomain && !AGENCY.test(s.photo_credit || '') && photoMatchesTopic(s));
+  delete s.photo_skip;
+  if (s.og_image && !authorisedPhoto) s.photo_skip =!onAuthorisedDomain ? 'domain not authorised' : AGENCY.test(s.photo_credit || '') ? `agency credit: ${s.photo_credit}` : 'photo caption does not match the story topic';
+  if (!authorisedPhoto) {
+    const a = archiveMatch(s);
+    if (a) {
+      s.visual = 'photo';
+      s.photo = { kind: 'archive', url: a.image_url, attribution: a.credit ? `${a.credit} (${a.outlet}, ${a.date})` : `Photo: ${a.outlet} (${a.date})`, licence_basis: 'Written permission on file (config/authorized-sources.json)', article_url: a.article_url, credit_note: a.credit ? null : "no credit shown: confirm it is the outlet's own before publishing", archive_id: a.id };
+      s.photo_reason = `archive photo ${a.id} (${a.date})`;
+      mix.photo++; prev = 'photo'; continue;
+    }
+  }
+  // Last resort before charts: the story's own lead image from an authorised outlet, flagged for review.
+  if (!authorisedPhoto && s.og_image && onAuthorisedDomain && !AGENCY.test(s.photo_credit || '') && !archiveMatch(s)) {
+    s.visual = 'photo';
+    s.photo = { kind: 'article', url: s.og_image, attribution: s.photo_credit || `Photo: ${d}`, licence_basis: 'Written permission on file (config/authorized-sources.json)', article_url: s.url, credit_note: 'lead image, caption not checked: review before publishing' };
+    s.photo_reason = 'lead image fallback (caption not checked)';
+    mix.photo++; prev = 'photo'; continue;
+  }
   const bp = authorisedPhoto ? null : bestPhoto(s, used);
   const ba = s.ai_image ? null : bestAi(s, used);
   const can = {
@@ -67,8 +107,9 @@ for (const s of stories) {
     generic: false, // no generic skyline fallback: stories without a chart or a specific photo get a placeholder
   };
   // Preference: the run's own hint first, then chart, specific photo, AI, generic photo.
-  const order = [s.visual_hint, 'data', 'photo', 'ai', 'generic'].filter((t, i, a) => t && a.indexOf(t) === i && can[t]);
-  const type = order.find(t => (t === 'generic' ? 'photo' : t) !== prev) || order[0] || 'none';
+  const order = [...(authorisedPhoto ? ['photo'] : []), s.visual_hint, 'data', 'photo', 'ai', 'generic'].filter((t, i, a) => t && a.indexOf(t) === i && can[t]);
+  // An authorised article photo always wins: the neighbour rule does not apply to it.
+  const type = authorisedPhoto ? 'photo' : (order.find(t => (t === 'generic' ? 'photo' : t) !== prev) || order[0] || 'none');
   if (type === 'data') { s.visual = 'data'; s.photo_reason = 'chart from the article figures'; }
   else if (type === 'ai') {
     aiCount++; s.visual = 'ai';
@@ -77,8 +118,8 @@ for (const s of stories) {
     s.photo_reason = `AI illustration ${aiCount} of max ${MAX_AI}${ba && !s.ai_image ? ` (library ${ba.e.id}, score ${ba.score})` : ''}`;
   } else if (type === 'photo' && authorisedPhoto) {
     s.visual = 'photo';
-    s.photo = { kind: 'article', url: s.og_image, attribution: `Photo: ${d}`, licence_basis: 'Written permission on file (config/authorized-sources.json)', article_url: s.url };
-    s.photo_reason = 'authorised article photo';
+    s.photo = { kind: 'article', url: s.og_image, attribution: s.photo_credit || `Photo: ${d}`, licence_basis: 'Written permission on file (config/authorized-sources.json)', article_url: s.url, credit_note: s.photo_credit ? null : 'no credit shown: confirm it is the outlet\'s own before publishing' };
+    s.photo_reason = s.photo.credit_note ? 'authorised article photo (no credit shown)' : 'authorised article photo';
   } else if (type === 'photo' || type === 'generic') {
     const e = bp.e; used.add(e.id); s.visual = 'photo';
     s.photo = { kind: 'library', id: e.id, file: e.file, attribution: e.attribution, licence_basis: e.licence_basis, source_url: e.source_url, article_url: s.url };
