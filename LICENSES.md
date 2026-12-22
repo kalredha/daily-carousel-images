@@ -36,28 +36,4 @@ Every image in `images/` has a row here. Library photos come from Wikimedia Comm
 | images/library/commons-122666125.jpg | [First Afternoon at Expo 2020 (51730795603).jpg](https://commons.wikimedia.org/wiki/File:First_Afternoon_at_Expo_2020_(51730795603).jpg) | CC BY 2.0 ([terms](https://creativecommons.org/licenses/by/2.0)) | Dennis Sylvester Hurd from Vancouver, Canada / CC BY 2.0 / Wikimedia Commons |
 | images/library/commons-60000592.jpg | [Business Bay, Dubai, November 2015 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Business_Bay,_Dubai,_November_2015_-_panoramio.jpg) | CC BY 3.0 ([terms](https://creativecommons.org/licenses/by/3.0)) | wilhelmtittes / CC BY 3.0 / Wikimedia Commons |
 | images/ai/hf-cb416c2b.png | Mortgage offers and keys (flat illustration) | AI illustration generated for @khaled.estates with Higgsfield (Z Image); labelled on the slide as AI-generated | صورة توضيحية مولّدة بالذكاء الاصطناعي |
-
-## Article photos (news domains with written permission)
-
-Article photos are not stored in this repository. They are used at run time only from the domains listed in `config/authorized-sources.json`. Third-party stock or agency photos published on these sites are not covered and must be excluded per image.
-
-| Domain | Permission basis | Attribution text | Excluded third-party images |
-|---|---|---|---|
-| arabianbusiness.com | Written permission on file | Photo: arabianbusiness.com | Getty, Shutterstock or agency photos |
-| khaleejtimes.com | Written permission on file | Photo: khaleejtimes.com | Getty, Shutterstock or agency photos |
-| bloomberg.com | Written permission on file | Photo: bloomberg.com | Getty, Shutterstock or agency photos |
-| gulfnews.com | Written permission on file | Photo: gulfnews.com | Getty, Shutterstock or agency photos |
-| arabnews.com | Written permission on file | Photo: arabnews.com | Getty, Shutterstock or agency photos |
-| thenationalnews.com | Written permission on file | Photo: thenationalnews.com | Getty, Shutterstock or agency photos |
-| emaratalyoum.com | Written permission on file | Photo: emaratalyoum.com | Getty, Shutterstock or agency photos |
-| gulfbusiness.com | Written permission on file | Photo: gulfbusiness.com | Getty, Shutterstock or agency photos |
-| wam.ae | Written permission on file | Photo: wam.ae | Getty, Shutterstock or agency photos |
-| zawya.com | Written permission on file | Photo: zawya.com | Getty, Shutterstock or agency photos |
-| dubailand.gov.ae | Written permission on file | Photo: dubailand.gov.ae | Getty, Shutterstock or agency photos |
-| emirates247.com | Written permission on file | Photo: emirates247.com | Getty, Shutterstock or agency photos |
-| middleeast.economictimes.indiatimes.com | Written permission on file | Photo: middleeast.economictimes.indiatimes.com | Getty, Shutterstock or agency photos |
-| investing.com | Written permission on file | Photo: investing.com | Getty, Shutterstock or agency photos |
-| propertytime.ae | Written permission on file | Photo: propertytime.ae | Getty, Shutterstock or agency photos |
-| mira-international.com | Written permission on file | Photo: mira-international.com | Getty, Shutterstock or agency photos |
-| mid-east.info | Written permission on file | Photo: mid-east.info | Getty, Shutterstock or agency photos |
-| goldenhills.ae | Written permission on file | Photo: goldenhills.ae | Getty, Shutterstock or agency photos |
+| images/library/commons-59954232.jpg | [Dubai International Financial Center from Dubai Mall - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Dubai_International_Financial_Center_from_Dubai_Mall_-_panoramio.jpg) | CC BY 3.0 ([terms](https://creativecommons.org/licenses/by/3.0)) | Aidas U. / CC BY 3.0 / Wikimedia Commons |
