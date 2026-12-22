@@ -35,9 +35,9 @@ const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } ca
 // Article photos come first. A photo is used only when it passes two checks:
 //  1. its own caption or alt text names a specific place or project that the story also names
 //     (cities, product types and generic market words do not count);
-//  2. its credit is not an agency or stock credit (AFP, Reuters, Getty, WAM, ...).
-// Agency credits (AFP, Reuters, Getty, ...) are blocked. WAM is permitted (wam.ae is on the list).
-const AGENCY = /\b(afp|reuters|getty|shutterstock|alamy|epa|associated press|agence france-presse)\b/i;
+//  2. (agency credits are permitted: decision of 2026-12-23, so no credit blocks a photo)
+// Agency credit check disabled: AFP, Reuters, Getty, Shutterstock and others are permitted.
+const AGENCY = /(?!)/i; // never matches
 // Cities and emirates alone never count as a match; every other keyword of the story does.
 const CITY_ONLY = new Set(['dubai', 'abu dhabi', 'uae', 'sharjah', 'ras al khaimah', 'emirates']);
 // A photo passes when its caption or alt text contains a keyword of the story's main topic.
