@@ -63,14 +63,17 @@ function chartHtml(c, dark) {
   return '';
 }
 
-const html = (s, img, scale, dark) => `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
+const html = (s, img, scale, dark, photoH = 1000) => `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
 ${fontCss}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;background:#F3ECE0;font-family:Almarai,sans-serif;color:#2A2420}
 .frame{position:absolute;inset:34px;border:3px solid #8A6A2F;pointer-events:none}
 .page{position:absolute;inset:34px;padding:150px 48px 190px;display:flex;flex-direction:column;align-items:center}
-.photo{width:916px;height:1000px;flex:none;border:3px solid #8A6A2F;border-radius:14px;overflow:hidden;background:#ECE2D1}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transform:scale(0.95);transform-origin:center}
+.photo{width:916px;height:${photoH}px;flex:none;border:3px solid #8A6A2F;border-radius:14px;overflow:hidden;background:#ECE2D1}
+.photo{position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.photo img.bg{object-fit:cover;filter:blur(30px) brightness(.85);transform:scale(1.2)}
+.photo img.fg{object-fit:contain;z-index:1}
 .ch{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:34px 56px;text-align:center}
 .ch.dk{background:#2A2420;color:#F3ECE0}.ch.lt{background:#FBF7F0;color:#2A2420}
 .ch .big{font-weight:800;font-size:150px;line-height:1.05;letter-spacing:-2px}
@@ -91,7 +94,7 @@ html,body{width:1080px;height:1920px;background:#F3ECE0;font-family:Almarai,sans
 .credit{flex:none;margin-top:8px;font-weight:700;font-size:17px;color:#6E6257;text-align:center;max-width:908px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .body{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;padding-top:${Math.round(30 * scale)}px;min-height:0}
 h1{font-weight:800;font-size:${Math.round(54 * scale)}px;line-height:1.3;text-align:center;max-width:900px}
-ul{list-style:none;margin-top:${Math.round(26 * scale)}px;width:100%;padding:0 10px}
+ul{list-style:none;margin-top:${Math.round(26 * scale + 51 * scale)}px;width:100%;padding:0 10px}
 li{font-weight:700;font-size:${Math.round(34 * scale)}px;line-height:1.5;margin-bottom:${Math.round(12 * scale)}px}
 li::before{content:"– ";color:#8A6A2F}
 .up{color:#2E7D4F}.dn{color:#B23A3A}
@@ -100,8 +103,7 @@ li::before{content:"– ";color:#8A6A2F}
 .src{font-weight:700;font-size:26px;color:#6E6257;direction:ltr}
 .pill{font-weight:800;font-size:28px;color:#F3ECE0;background:#8A6A2F;border-radius:999px;padding:10px 40px;direction:ltr}
 </style></head><body><div class="frame"></div><div class="page">
-<div class="photo" id="photo">${s.visual === 'data' ? chartHtml(s.chart, dark) : img ? `<img id="img" src="${img.dataUri}">` : ''}</div>
-${s.visual !== 'data' && img && s.photo?.attribution ? `<div class="credit" dir="auto">${esc(s.photo.attribution)}</div>` : ''}
+<div class="photo" id="photo">${s.visual === 'data' ? chartHtml(s.chart, dark) : img ? `<img class="bg" src="${img.dataUri}" alt=""><img class="fg" id="img" src="${img.dataUri}" alt="">` : ''}</div>
 <div class="body" id="body"><h1>${esc(s.title)}</h1><ul>${(s.bullets || []).map(b => `<li>${colour(b)}</li>`).join('')}</ul></div>
 <div class="foot" id="foot"><div class="src">${esc(s.domain)}</div><div class="pill">@khaled.estates</div></div>
 </div></body></html>`;
@@ -119,9 +121,15 @@ ${s.visual !== 'data' && img && s.photo?.attribution ? `<div class="credit" dir=
     // An AI image or photo that cannot be downloaded falls back to the story's chart, if it has one.
     if (s.visual !== 'data' && !img && s.chart) { s.fallback_from = s.visual; s.visual = 'data'; }
     const dark = s.visual === 'data' ? (dataIdx++ % 2 === 0) : false;
+    // Photo height follows the photo's own shape (916px wide), clamped 560–900px, so less blank fill and more room for text.
+    let photoH = 900;
+    if (img && s.visual !== 'data') {
+      const ar = await page.evaluate(src => new Promise(res => { const i = new Image(); i.onload = () => res(i.naturalWidth / i.naturalHeight); i.onerror = () => res(1.5); i.src = src; }), img.dataUri);
+      photoH = Math.max(560, Math.min(900, Math.round(916 / ar)));
+    }
     let scale = 1, fits = false;
     for (; scale >= 0.7; scale = +(scale - 0.05).toFixed(2)) {
-      await page.setContent(html(s, img, scale, dark), { waitUntil: 'load' });
+      await page.setContent(html(s, img, scale, dark, photoH), { waitUntil: 'load' });
       await page.evaluate(() => document.fonts.ready);
       fits = await page.evaluate(() => { const b = document.getElementById('body'); return b.scrollHeight <= b.clientHeight + 1; });
       if (fits) break;
