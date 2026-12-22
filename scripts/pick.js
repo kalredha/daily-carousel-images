@@ -24,9 +24,8 @@ const library = manifest.filter(e => e.kind !== 'ai').map(e => ({ ...e, keywords
 // Reviewed AI illustrations stored in the repo (kind "ai"), matched on their own keywords.
 const aiLibrary = manifest.filter(e => e.kind === 'ai');
 const authorised = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/authorized-sources.json'), 'utf8')).domains || [];
-const GENERIC = ['dubai-skyline', 'downtown-dubai', 'business-bay', 'dubai-creek', 'dubai-marina'];
-// Specific places and themes beat the catch-all Dubai skyline topic.
-const GENERIC_WEIGHT = { 'dubai-skyline': 0.25 };
+// Generic skyline topics are never a specific match: a story that only mentions a city gets no library photo.
+const SKYLINE = ['dubai-skyline', 'abu-dhabi', 'sharjah'];
 const esc = k => k.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // Whole-word / whole-phrase match, so "rent" does not match "current".
 const has = (text, k) => new RegExp(`(^|[^a-z])${esc(k)}([^a-z]|$)`).test(text);
@@ -38,12 +37,10 @@ const validChart = c => c && ((c.type === 'stat' && c.value) || (c.type === 'com
 function bestPhoto(s, used) {
   const text = ' ' + [...(s.keywords_en || []), s.title_en || '', new URL(s.url).pathname.replace(/[-_/]+/g, ' ')].join(' ').toLowerCase() + ' ';
   const scored = library.filter(e => !used.has(e.id)).map(e => {
-    const w = GENERIC_WEIGHT[e.topic] ?? 1;
-    return { e, score: e.keywords.reduce((n, k) => n + (has(text, k) ? w : 0), 0), tie: hash(s.url + e.id) };
+    return { e, score: e.keywords.reduce((n, k) => n + (has(text, k) ? 1 : 0), 0), tie: hash(s.url + e.id) };
   }).sort((a, b) => b.score - a.score || (a.tie < b.tie ? -1 : 1));
-  if (scored[0] && scored[0].score >= 1) return { ...scored[0], specific: true };
-  const g = scored.find(x => x.score > 0) || scored.find(x => GENERIC.includes(x.e.topic));
-  return g ? { ...g, specific: false } : null;
+  const specific = scored.find(x => !SKYLINE.includes(x.e.topic) && x.score >= 1);
+  return specific ? { ...specific, specific: true } : null;
 }
 
 function bestAi(s, used) {
