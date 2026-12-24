@@ -1,5 +1,5 @@
 {
-  "_note": "Domains whose article photos we have written permission to republish publicly. Add a domain only with that permission on file and a row in LICENSES.md. Empty means: never use article photos. Third-party stock photos (Getty, Shutterstock) on these sites are NOT covered and must be excluded per image.",
+  "_note": "Domains whose article photos we have written permission to republish publicly. Add a domain only with that permission on file and a row in LICENSES.md. Empty means: never use article photos. Third-party stock photos (Getty, Shutterstock) on these sites are NOT covered and must be excluded per image. Developer websites and emirates.com added 2026-12-24 on Khalid's instruction; use for news search and image permission. Written permission from each owner to be filed.",
   "domains": [
     "arabianbusiness.com",
     "khaleejtimes.com",
@@ -18,6 +18,14 @@
     "propertytime.ae",
     "mira-international.com",
     "mid-east.info",
-    "goldenhills.ae"
+    "goldenhills.ae",
+    "emirates.com",
+    "aldar.com",
+    "aldarestates.com",
+    "rdhuae.com",
+    "shamal.com",
+    "wasl.ae",
+    "famproperties.com",
+    "grovy.ae"
   ]
 }

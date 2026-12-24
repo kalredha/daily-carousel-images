@@ -37,3 +37,17 @@ Every image in `images/` has a row here. Library photos come from Wikimedia Comm
 | images/library/commons-60000592.jpg | [Business Bay, Dubai, November 2015 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Business_Bay,_Dubai,_November_2015_-_panoramio.jpg) | CC BY 3.0 ([terms](https://creativecommons.org/licenses/by/3.0)) | wilhelmtittes / CC BY 3.0 / Wikimedia Commons |
 | images/ai/hf-cb416c2b.png | Mortgage offers and keys (flat illustration) | AI illustration generated for @khaled.estates with Higgsfield (Z Image); labelled on the slide as AI-generated | صورة توضيحية مولّدة بالذكاء الاصطناعي |
 | images/library/commons-59954232.jpg | [Dubai International Financial Center from Dubai Mall - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Dubai_International_Financial_Center_from_Dubai_Mall_-_panoramio.jpg) | CC BY 3.0 ([terms](https://creativecommons.org/licenses/by/3.0)) | Aidas U. / CC BY 3.0 / Wikimedia Commons |
+
+
+## Authorised domains added 2026-12-24 (on Khalid's instruction)
+
+| Domain | Basis | Owner |
+|---|---|---|
+| emirates.com | Instruction from Khalid, 2026-12-24; written permission to be filed | Emirates Group |
+| aldar.com | Instruction from Khalid, 2026-12-24; written permission to be filed | Aldar Properties |
+| aldarestates.com | Instruction from Khalid, 2026-12-24; written permission to be filed | Aldar Estates |
+| rdhuae.com | Instruction from Khalid, 2026-12-24; written permission to be filed | Royal Development Holding |
+| shamal.com | Instruction from Khalid, 2026-12-24; written permission to be filed | Shamal Holding |
+| wasl.ae | Instruction from Khalid, 2026-12-24; written permission to be filed | Wasl Group |
+| famproperties.com | Instruction from Khalid, 2026-12-24; written permission to be filed | fäm Properties |
+| grovy.ae | Instruction from Khalid, 2026-12-24; written permission to be filed | Grovy Developers |

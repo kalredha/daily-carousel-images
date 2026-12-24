@@ -150,7 +150,7 @@
       "attribution": "",
       "licence_basis": "CC0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah,_United_Arab_Emirates.jpg",
-      "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967"
+      "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10900-branded-homes-within-three-years-says-cbre-3140967"
     },
     "visual": "photo",
     "photo_reason": "library CC0 photo: Jebel Jais viewed from Ras Al Khaimah"
@@ -200,7 +200,6 @@
     "title": "سوق دبي ينتقل من الإطلاقات إلى التسليم والجودة",
     "bullets": [
       "بلغت المعاملات العقارية في دبي نحو 625 مليار درهم في نحو 182 ألف صفقة بين يناير وأكتوبر 2026، بحسب دائرة الأراضي والأملاك.",
-      "سجلت التسليمات السكنية رقماً قياسياً بلغ 24,800 وحدة في النصف الأول من 2026.",
       "يُتوقع أن تدخل نحو 60 ألف وحدة سكنية جديدة السوق في 2027."
     ],
     "keywords_en": [
@@ -221,35 +220,6 @@
     "photo": null,
     "visual": "data",
     "photo_reason": "chart from the article figures"
-  },
-  {
-    "url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
-    "domain": "arabianbusiness.com",
-    "published": "2026-12-21",
-    "title": "مبيعات off-plan في دبي تتجاوز 250 مليار درهم هذا العام",
-    "bullets": [
-      "بلغت مبيعات off-plan نحو 250 مليار درهم حتى منتصف ديسمبر 2026، بحسب الرئيس التنفيذي لشركة fäm Properties.",
-      "تم تسليم 47,964 وحدة في دبي منذ بداية 2026، بينما لا تزال 191,026 وحدة مقررة للتسليم هذا العام قيد الإنشاء.",
-      "من أصل 546,399 وحدة قيد الإنشاء في دبي، يقل إنجاز 457,203 وحدة عن ستين في المئة."
-    ],
-    "keywords_en": [
-      "dubai",
-      "off-plan",
-      "sales",
-      "under construction",
-      "supply",
-      "investment"
-    ],
-    "visual_hint": "data",
-    "chart": {
-      "type": "stat",
-      "value": "250",
-      "label": "مليار درهم مبيعات off-plan حتى منتصف ديسمبر",
-      "sub": "47,964 وحدة سُلمت منذ بداية 2026"
-    },
-    "photo": null,
-    "visual": "data",
-    "photo_reason": "chart; lead image has no credit shown, not used"
   },
   {
     "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
@@ -308,15 +278,17 @@
       "cabin crew",
       "dubai"
     ],
-    "visual_hint": "data",
-    "chart": {
-      "type": "stat",
-      "value": "2,500",
-      "label": "شقة من غرفتين وثلاث في وادي الصفا 4",
-      "sub": "لسكن نحو 6,000 من طاقم الطيران"
+    "visual_hint": "photo",
+    "chart": null,
+    "photo": {
+      "kind": "article",
+      "url": "https://content.presspage.com/uploads/2431/3f97f65b-e372-482d-a944-c849abdca216/emirates-signs-agreement-with-wasl-2.jpg?10000",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json; emirates.com added 2026-12-24)",
+      "article_url": "https://www.emirates.com/media-centre/strategic-partnership-between-wasl-group-and-emirates-group-to-deliver-new-community-for-approximately-6000-cabin-crew/",
+      "credit_note": "Image: Emirates Group press release (media centre). Confirm licence before publishing."
     },
-    "photo": null,
-    "visual": "data",
-    "photo_reason": "chart from the article figures"
+    "visual": "photo",
+    "photo_reason": "four-executive signing photo, full resolution (7952x5504), Emirates media centre"
   }
 ]

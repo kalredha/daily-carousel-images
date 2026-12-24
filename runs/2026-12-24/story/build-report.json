@@ -100,20 +100,7 @@
   },
   {
     "slide": 7,
-    "png": "07-dubai-real-estate-market-generates-68-billion-in-2.png",
-    "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
-    "photo": null,
-    "visual": "data",
-    "fallback_from": null,
-    "chart": "stat",
-    "placeholder": false,
-    "photo_error": null,
-    "fits": true,
-    "font_scale": 0.85
-  },
-  {
-    "slide": 8,
-    "png": "08-royal-development-holding-begins-handover-at-aed-6.png",
+    "png": "07-royal-development-holding-begins-handover-at-aed-6.png",
     "article_url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
     "photo": {
       "id": null,
@@ -132,16 +119,23 @@
     "font_scale": 1
   },
   {
-    "slide": 9,
-    "png": "09-wasl-group-emirates-to-develop-housing-for-6000-ca.png",
+    "slide": 8,
+    "png": "08-wasl-group-emirates-to-develop-housing-for-6000-ca.png",
     "article_url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6000-cabin-crew-3093086",
-    "photo": null,
-    "visual": "data",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://content.presspage.com/uploads/2431/3f97f65b-e372-482d-a944-c849abdca216/emirates-signs-agreement-with-wasl-2.jpg?10000",
+      "sha256": "07ee83760bf3146525828da80655c51a0f34c22b24900023dd7ad3fe9d163a2a",
+      "bytes": 3837543,
+      "attribution": ""
+    },
+    "visual": "photo",
     "fallback_from": null,
-    "chart": "stat",
+    "chart": null,
     "placeholder": false,
     "photo_error": null,
     "fits": true,
-    "font_scale": 0.85
+    "font_scale": 1
   }
 ]
