@@ -5,11 +5,11 @@ TIME WINDOW
 17/12/2026 to 24/12/2026 (Dubai time), 7 days.
 Search filter: tbs cdr:1,cd_min:12/17/2026,cd_max:12/24/2026; fallback qdr:w.
 
-STORIES KEPT: 10 of 10 (ranked by score)
+STORIES KEPT: 9 of 10 (ranked by score). Story 10 (RIVO by Grovy) DESCOPED, see dropped list.
 Score weights: relevance 0.35, economic impact 0.35, recency 0.15, source reliability 0.15. Threshold 2.5.
 Note: stories ranked 1 and 2 both scored 4.50; order between them is a judgement call.
 
-Visual mix: data 6 (slides 02, 03, 06, 07, 09, 10), photo 4 (article 3: slides 01, 05, 08; library 1: slide 04), AI 0, placeholder 0.
+Visual mix: data 5 (slides 02, 03, 06, 07, 09), photo 4 (article 3: slides 01, 05, 08; library 1: slide 04), AI 0, placeholder 0.
 
 Photo rules applied: article photos from authorised domains only, saved nowhere in the repo, no credit or caption shown on any slide. Credits are listed below for the editor only.
 
@@ -117,17 +117,8 @@ Flags: re-checked against the article in this pass. 2,500 apartments in six towe
 Recommended archive image URL: none (data slide)
 
 ---------------------------------------------------------------
-STORY 10. RIVO by Grovy construction milestone
-Domain: zawya.com (TradeArabia item, via Zawya)
-URL: https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264
-Date: 2026-12-21
-Score: 2.98
-Visual: chart, stat (starting studio price AED 690,000; 133 units)
-Flags: starting price is from the company release as reported by TradeArabia; not checked against the developer's price list. Progress claims are the company's.
-Recommended archive image URL: none (data slide)
-
----------------------------------------------------------------
 DROPPED CANDIDATES (for the record)
+- RIVO by Grovy (was story 10, score 2.98): DESCOPED after QA. Source conflict on the starting price: Zawya/TradeArabia and CBNME say AED 690,000 for studios, Tanami Properties lists 'from AED 865,000'. Price could not be reconciled, so the story was removed rather than published with an unverified headline figure. Candidate photo parked in library/visual-register.md.
 - Arab News: UAE hotel occupancy 67.6%. URL https://www.arabnews.com/tourism-transport/uae-hotel-occupancy-rebounds-to-676-after-slump-3013811 is dated 2026-11-24, outside the window.
 - DLD enhanced Ejari via DubaiNow: dated 2026-11-02, outside the window.
 - Azizi USD 900mln Dubai South: USD only; funds, not residential.
@@ -144,9 +135,9 @@ No in-window results from: wam.ae (site search returned no dated items), dubaila
 Firecrawl credits used: approximately 52 (estimate: per-call creditsUsed values summed; exact total not confirmed).
 
 RUN OUTPUT
-Feed slides (1080x1350): feed/01 to feed/10 plus feed/build-report.json.
-Story slides (1080x1920): story/01 to story/10 plus story/build-report.json.
-All 20 slides reported fits=true. Every slide was checked visually.
+Feed slides (1080x1350): feed/01 to feed/09 plus feed/build-report.json.
+Story slides (1080x1920): story/01 to story/09 plus story/build-report.json.
+All 18 slides reported fits=true. Every slide was checked visually.
 Corrections made during QA: slides 07 and 09 (feed and story) text fixed against the source articles; percentages in slide 01 spelled out in words; large numbers formatted with commas; a credit line that the builder printed on slides was removed (credits now appear only in this file).
 
 ARCHIVE

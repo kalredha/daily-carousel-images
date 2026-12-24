@@ -47,8 +47,8 @@
   },
   {
     "slide": 4,
-    "png": "04-ras-al-khaimah-to-deliver-10-900-branded-homes-wit.png",
-    "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967",
+    "png": "04-ras-al-khaimah-to-deliver-10900-branded-homes-with.png",
+    "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10900-branded-homes-within-three-years-says-cbre-3140967",
     "photo": {
       "id": "commons-142191913",
       "file": "images/library/commons-142191913.jpg",
@@ -133,21 +133,8 @@
   },
   {
     "slide": 9,
-    "png": "09-wasl-group-emirates-to-develop-housing-for-6-000-c.png",
-    "article_url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6,000-cabin-crew-3093086",
-    "photo": null,
-    "visual": "data",
-    "fallback_from": null,
-    "chart": "stat",
-    "placeholder": false,
-    "photo_error": null,
-    "fits": true,
-    "font_scale": 0.85
-  },
-  {
-    "slide": 10,
-    "png": "10-grovy-marks-major-construction-milestone-at-dubai-.png",
-    "article_url": "https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264",
+    "png": "09-wasl-group-emirates-to-develop-housing-for-6000-ca.png",
+    "article_url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6000-cabin-crew-3093086",
     "photo": null,
     "visual": "data",
     "fallback_from": null,

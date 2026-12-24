@@ -108,7 +108,7 @@
     "photo_reason": "chart (no ai illustration matched)"
   },
   {
-    "url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967",
+    "url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10900-branded-homes-within-three-years-says-cbre-3140967",
     "domain": "zawya.com",
     "published": "2026-12-23",
     "title": "رأس الخيمة تتجه لتسليم نحو 10,900 وحدة ذات علامة تجارية",
@@ -290,7 +290,7 @@
     "photo_reason": "lead image fallback (caption not checked)"
   },
   {
-    "url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6,000-cabin-crew-3093086",
+    "url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6000-cabin-crew-3093086",
     "domain": "zawya.com",
     "published": "2026-12-22",
     "title": "Wasl Group تبني مجمعاً سكنياً لنحو 6,000 من طاقم Emirates",
@@ -314,35 +314,6 @@
       "value": "2,500",
       "label": "شقة من غرفتين وثلاث في وادي الصفا 4",
       "sub": "لسكن نحو 6,000 من طاقم الطيران"
-    },
-    "photo": null,
-    "visual": "data",
-    "photo_reason": "chart from the article figures"
-  },
-  {
-    "url": "https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264",
-    "domain": "zawya.com",
-    "published": "2026-12-21",
-    "title": "RIVO by Grovy ينتقل إلى مرحلة الهيكل العلوي بعد الأساس",
-    "bullets": [
-      "أكملت Grovy الأساس الحصيري في ديسمبر 2026، بعد إنجاز الخوازيق والتدعيم في أبريل.",
-      "يضم المشروع 133 وحدة في مجمع دبي لاند السكني، وتبدأ أسعار الاستوديوهات من 690,000 درهم.",
-      "يتابع المطور تقدم البناء ببرنامج لإدارة المشاريع يرصد أي تأخير لحظياً، بحسب بيان الشركة."
-    ],
-    "keywords_en": [
-      "grovy",
-      "rivo",
-      "dubai land",
-      "construction",
-      "studio",
-      "off-plan"
-    ],
-    "visual_hint": "data",
-    "chart": {
-      "type": "stat",
-      "value": "690,000",
-      "label": "درهم أدنى سعر لاستوديو في RIVO",
-      "sub": "133 وحدة في المشروع"
     },
     "photo": null,
     "visual": "data",
