@@ -1,0 +1,351 @@
+[
+  {
+    "url": "https://www.zawya.com/en/press-release/aldar-generates-aed-5.5bln-in-sales-at-launch-of-the-grounds-in-dubai-3086748",
+    "domain": "zawya.com",
+    "published": "2026-12-22",
+    "title": "1,575 وحدة بيعت خلال إطلاق The Grounds من Aldar",
+    "bullets": [
+      "بلغت مبيعات الإطلاق 5.5 مليار درهم، منها 3.25 مليار درهم في يوم واحد، وهو أعلى رقم يومي لشركة Aldar.",
+      "يضم المشروع نحو 12,000 منزل وشقة، وتتجاوز قيمته التطويرية 30 مليار درهم.",
+      "ذهبت خمسة وثمانون في المئة من المبيعات إلى مقيمين من الخارج ومشترين دوليين، وسبعة وثمانون في المئة من المشترين كانوا جدداً على Aldar."
+    ],
+    "keywords_en": [
+      "the grounds",
+      "aldar",
+      "dubai",
+      "off-plan",
+      "launch sales",
+      "expatriate buyers"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://media.zawya.com/prod/images/gm_preview/346530b44b72-the-grounds.jpg",
+    "chart": {
+      "type": "stat",
+      "value": "5.5",
+      "label": "مليار درهم مبيعات خلال الإطلاق",
+      "sub": "1,575 وحدة بيعت"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://media.zawya.com/prod/images/gm_preview/346530b44b72-the-grounds.jpg",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.zawya.com/en/press-release/aldar-generates-aed-5.5bln-in-sales-at-launch-of-the-grounds-in-dubai-3086748",
+      "credit_note": "Image courtesy: Aldar (developer image in Zawya press release). Confirm licence before publishing."
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "manual: article lead image (archive match rejected: unrelated off-plan photo)"
+  },
+  {
+    "url": "https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-21",
+    "title": "إيجارات العقود الجديدة في دبي تنخفض بينما ترتفع التجديدات",
+    "bullets": [
+      "انخفضت إيجارات العقود الجديدة في نحو ثمانية وسبعين في المئة من مناطق دبي التي شملها التحليل في أكتوبر 2026.",
+      "بلغ متوسط الإيجار الجديد 87.39 درهم للقدم المربع مقابل 68.63 درهم للتجديد، أي أعلى بنحو سبعة وعشرين في المئة.",
+      "يلزم القانون بإخطار مسبق 90 يوماً قبل انتهاء العقد لتعديل شروط الإيجار، ويسري ذلك على طلب المستأجر خفض الإيجار أيضاً."
+    ],
+    "keywords_en": [
+      "dubai",
+      "rent",
+      "renewals",
+      "tenants",
+      "rental market",
+      "tenancy law"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "متوسط الإيجار للقدم المربع في دبي، أكتوبر 2026",
+      "items": [
+        {
+          "name": "عقد جديد",
+          "value": 87.39,
+          "display": "87.39"
+        },
+        {
+          "name": "تجديد",
+          "value": 68.63,
+          "display": "68.63"
+        }
+      ],
+      "unit": "درهم للقدم المربع"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-23",
+    "title": "خدمات حكومية في محادثة واحدة مع مساعد Mira الجديد",
+    "bullets": [
+      "يبدأ الطرح العام في مارس 2027، ويتيح تجديد جواز السفر وبطاقة Emirates ID وتصاريح الإقامة وحجز المواعيد الطبية.",
+      "يفهم المساعد طلب المستخدم بكلماته، ويحدد الجهة المختصة، وينسق مع الجهات الحكومية، ويستخدم البيانات والمستندات الرسمية لإنجاز المعاملة.",
+      "عرضت Mira Lab خدماتها على 27 جهة اتحادية في GITEX Global في 8 ديسمبر، وتُدمج كل الخدمات الاتحادية فيها بحلول نهاية 2027."
+    ],
+    "keywords_en": [
+      "government services",
+      "ai",
+      "mira",
+      "residency",
+      "emirates id",
+      "healthcare",
+      "uae government"
+    ],
+    "visual_hint": "ai",
+    "chart": {
+      "type": "stat",
+      "value": "27",
+      "label": "جهة اتحادية عرضت خدماتها في Mira Lab",
+      "sub": "GITEX Global في 8 ديسمبر"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart (no ai illustration matched)"
+  },
+  {
+    "url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967",
+    "domain": "zawya.com",
+    "published": "2026-12-23",
+    "title": "رأس الخيمة تتجه لتسليم نحو 10,900 وحدة ذات علامة تجارية",
+    "bullets": [
+      "تتوقع CBRE تسليم نحو 10,900 مسكن ذي علامة تجارية في رأس الخيمة بين 2027 و2030، أي أكثر مما هو مقرر لأبوظبي في الفترة نفسها.",
+      "تتوقع الشركة تسليم نحو 4,100 وحدة في 2028 و4,900 وحدة في 2029، أي أكثر من ثمانين في المئة من التسليمات المقررة.",
+      "سجلت صفقتان تتجاوز كل منهما 125 مليون درهم، منها شراء بقيمة 127.5 مليون درهم لعدة وحدات في Mondrian بجزيرة المرجان."
+    ],
+    "keywords_en": [
+      "ras al khaimah",
+      "branded residences",
+      "handover",
+      "uae",
+      "supply",
+      "investment"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "وحدات ذات علامة تجارية متوقع إنجازها في رأس الخيمة",
+      "items": [
+        {
+          "name": "2028",
+          "value": 4100,
+          "display": "4,100"
+        },
+        {
+          "name": "2029",
+          "value": 4900,
+          "display": "4,900"
+        }
+      ],
+      "unit": "وحدة"
+    },
+    "photo": {
+      "kind": "library",
+      "id": "commons-142191913",
+      "file": "images/library/commons-142191913.jpg",
+      "attribution": "",
+      "licence_basis": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah,_United_Arab_Emirates.jpg",
+      "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967"
+    },
+    "visual": "photo",
+    "photo_reason": "library CC0 photo: Jebel Jais viewed from Ras Al Khaimah"
+  },
+  {
+    "url": "https://www.zawya.com/en/business/uae-realty-market/naia-island-by-shamal-surpasses-3bln-in-sales-3151777",
+    "domain": "zawya.com",
+    "published": "2026-12-23",
+    "title": "مبيعات Naïa Island تتجاوز 11 مليار درهم قبل تسليم الأراضي",
+    "bullets": [
+      "أعلنت Shamal Holding أن المشروع تجاوز 11 مليار درهم مبيعات منذ إطلاقه في أغسطس 2025، منها نحو 4 مليارات درهم في 2026.",
+      "اكتمل ردم الأرض بالكامل، وتبدأ أعمال البنية التحتية في الربع الأول من 2027، وتُسلم قطع الأراضي للملاك في يوليو 2027.",
+      "يضم المشروع أول Cheval Blanc Maison في المنطقة، ويُفتتح في 2030 بـ30 جناحاً و40 فيلا بمسبح خاص."
+    ],
+    "keywords_en": [
+      "naia island",
+      "shamal",
+      "jumeirah",
+      "dubai",
+      "handover",
+      "luxury"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://media.zawya.com/prod/images/gm_preview/d4532e80a611-9jn09xq41ka12b2pn.jpeg",
+    "chart": {
+      "type": "stat",
+      "value": "11",
+      "label": "مليار درهم مبيعات منذ الإطلاق",
+      "sub": "نحو 4 مليارات درهم في 2026"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://media.zawya.com/prod/images/gm_preview/d4532e80a611-9jn09xq41ka12b2pn.jpeg",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.zawya.com/en/business/uae-realty-market/naia-island-by-shamal-surpasses-3bln-in-sales-3151777",
+      "credit_note": "lead image, caption not checked: review before publishing"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "lead image fallback (caption not checked)"
+  },
+  {
+    "url": "https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663",
+    "domain": "gulfnews.com",
+    "published": "2026-12-23",
+    "title": "سوق دبي ينتقل من الإطلاقات إلى التسليم والجودة",
+    "bullets": [
+      "بلغت المعاملات العقارية في دبي نحو 625 مليار درهم في نحو 182 ألف صفقة بين يناير وأكتوبر 2026، بحسب دائرة الأراضي والأملاك.",
+      "سجلت التسليمات السكنية رقماً قياسياً بلغ 24,800 وحدة في النصف الأول من 2026.",
+      "يُتوقع أن تدخل نحو 60 ألف وحدة سكنية جديدة السوق في 2027."
+    ],
+    "keywords_en": [
+      "dubai",
+      "transactions",
+      "handover",
+      "supply",
+      "delivery",
+      "dubai land department"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "625",
+      "label": "مليار درهم معاملات عقارية يناير إلى أكتوبر",
+      "sub": "نحو 182 ألف صفقة"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-21",
+    "title": "مبيعات off-plan في دبي تتجاوز 250 مليار درهم هذا العام",
+    "bullets": [
+      "بلغت مبيعات off-plan نحو 250 مليار درهم حتى منتصف ديسمبر 2026، بحسب الرئيس التنفيذي لشركة fäm Properties.",
+      "تم تسليم 47,964 وحدة في دبي منذ بداية 2026، بينما لا تزال 191,026 وحدة مقررة للتسليم هذا العام قيد الإنشاء.",
+      "من أصل 546,399 وحدة قيد الإنشاء في دبي، يقل إنجاز 457,203 وحدة عن ستين في المئة."
+    ],
+    "keywords_en": [
+      "dubai",
+      "off-plan",
+      "sales",
+      "under construction",
+      "supply",
+      "investment"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "250",
+      "label": "مليار درهم مبيعات off-plan حتى منتصف ديسمبر",
+      "sub": "47,964 وحدة سُلمت منذ بداية 2026"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart; lead image has no credit shown, not used"
+  },
+  {
+    "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+    "domain": "zawya.com",
+    "published": "2026-12-23",
+    "title": "Mallside يبدأ تسليم وحداته بعد بيعها كاملة منذ 2023",
+    "bullets": [
+      "المشروع بقيمة 600 مليون درهم ضمن تطوير متكامل في Dubai Hills، ويضم 249 مفتاحاً فندقياً ووحدات سكنية ذات علامة تجارية.",
+      "تتنوع الوحدات بين الاستوديو وغرف النوم من واحدة إلى ثلاث، وتستهدف الشباب المحترفين والأزواج والعائلات.",
+      "أعلنت Royal Development Holding، التابعة لمجموعة Emirates Stallions Group، أن التسليم بدأ في موعده المحدد."
+    ],
+    "keywords_en": [
+      "dubai hills",
+      "mallside",
+      "handover",
+      "branded residences",
+      "hotel",
+      "dubai"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+    "chart": {
+      "type": "stat",
+      "value": "600",
+      "label": "مليون درهم قيمة المشروع في Dubai Hills",
+      "sub": "249 مفتاح فندقي"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+      "credit_note": "lead image, caption not checked: review before publishing"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "lead image fallback (caption not checked)"
+  },
+  {
+    "url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6,000-cabin-crew-3093086",
+    "domain": "zawya.com",
+    "published": "2026-12-22",
+    "title": "Wasl Group تبني مجمعاً سكنياً لنحو 6,000 من طاقم Emirates",
+    "bullets": [
+      "تضم الأبراج الستة نحو 2,500 شقة من غرفتين وثلاث غرف نوم في وادي الصفا 4، مع طرق مباشرة إلى مطار آل مكتوم.",
+      "مع مشروع Dubai Investment Park الذي يضم أكثر من 12 ألف من الطاقم، يبلغ مجموع السكن المخصص للطاقم أكثر من 18 ألفاً.",
+      "يضم المشروع حديقة فوق المنصة وصالة رياضية ومساحات لليوغا والبيلاتس، ومحلات ومطاعم في الطابق الأرضي."
+    ],
+    "keywords_en": [
+      "wadi al safa",
+      "emirates",
+      "wasl group",
+      "housing",
+      "residential",
+      "cabin crew",
+      "dubai"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "2,500",
+      "label": "شقة من غرفتين وثلاث في وادي الصفا 4",
+      "sub": "لسكن نحو 6,000 من طاقم الطيران"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264",
+    "domain": "zawya.com",
+    "published": "2026-12-21",
+    "title": "RIVO by Grovy ينتقل إلى مرحلة الهيكل العلوي بعد الأساس",
+    "bullets": [
+      "أكملت Grovy الأساس الحصيري في ديسمبر 2026، بعد إنجاز الخوازيق والتدعيم في أبريل.",
+      "يضم المشروع 133 وحدة في مجمع دبي لاند السكني، وتبدأ أسعار الاستوديوهات من 690,000 درهم.",
+      "يتابع المطور تقدم البناء ببرنامج لإدارة المشاريع يرصد أي تأخير لحظياً، بحسب بيان الشركة."
+    ],
+    "keywords_en": [
+      "grovy",
+      "rivo",
+      "dubai land",
+      "construction",
+      "studio",
+      "off-plan"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "690,000",
+      "label": "درهم أدنى سعر لاستوديو في RIVO",
+      "sub": "133 وحدة في المشروع"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  }
+]

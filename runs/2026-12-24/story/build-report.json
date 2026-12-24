@@ -1,0 +1,160 @@
+[
+  {
+    "slide": 1,
+    "png": "01-aldar-generates-aed-5-5bln-in-sales-at-launch-of-t.png",
+    "article_url": "https://www.zawya.com/en/press-release/aldar-generates-aed-5.5bln-in-sales-at-launch-of-the-grounds-in-dubai-3086748",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://media.zawya.com/prod/images/gm_preview/346530b44b72-the-grounds.jpg",
+      "sha256": "9897aa013a19377b8980428755cbb8cd63a28f670e5d25bb9973e988d4e29066",
+      "bytes": 111129,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 2,
+    "png": "02-dubai-rents-fall-new-tenants-2027.png",
+    "article_url": "https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 3,
+    "png": "03-meet-mira-the-uaes-new-ai-powered-government-era.png",
+    "article_url": "https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.8
+  },
+  {
+    "slide": 4,
+    "png": "04-ras-al-khaimah-to-deliver-10-900-branded-homes-wit.png",
+    "article_url": "https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10,900-branded-homes-within-three-years-says-cbre-3140967",
+    "photo": {
+      "id": "commons-142191913",
+      "file": "images/library/commons-142191913.jpg",
+      "url": null,
+      "sha256": "d1dc0d0035cdf82df4ef28f44f932e4d3cd109ce18b0d1032748521bce56cb56",
+      "bytes": 941473,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 5,
+    "png": "05-naia-island-by-shamal-surpasses-3bln-in-sales-3151.png",
+    "article_url": "https://www.zawya.com/en/business/uae-realty-market/naia-island-by-shamal-surpasses-3bln-in-sales-3151777",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://media.zawya.com/prod/images/gm_preview/d4532e80a611-9jn09xq41ka12b2pn.jpeg",
+      "sha256": "cae3bfa4f8371c410ca96531d504b98f5c99e81c1f62532d971529bb261b8979",
+      "bytes": 73821,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 6,
+    "png": "06-dubai-property-in-2027-why-delivery-will-matter-mo.png",
+    "article_url": "https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 7,
+    "png": "07-dubai-real-estate-market-generates-68-billion-in-2.png",
+    "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 8,
+    "png": "08-royal-development-holding-begins-handover-at-aed-6.png",
+    "article_url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+      "sha256": "199abecd7cdc7f8cc32a0584f955c81a995783a16f6f1a3aef1754e737d83959",
+      "bytes": 92118,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 9,
+    "png": "09-wasl-group-emirates-to-develop-housing-for-6-000-c.png",
+    "article_url": "https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6,000-cabin-crew-3093086",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 10,
+    "png": "10-grovy-marks-major-construction-milestone-at-dubai-.png",
+    "article_url": "https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  }
+]

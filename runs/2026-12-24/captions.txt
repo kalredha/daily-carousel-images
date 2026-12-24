@@ -1,0 +1,154 @@
+@khaled.estates daily carousel DRAFT, 2026-12-24
+Status: DRAFT. Nothing posted. No images generated.
+
+TIME WINDOW
+17/12/2026 to 24/12/2026 (Dubai time), 7 days.
+Search filter: tbs cdr:1,cd_min:12/17/2026,cd_max:12/24/2026; fallback qdr:w.
+
+STORIES KEPT: 10 of 10 (ranked by score)
+Score weights: relevance 0.35, economic impact 0.35, recency 0.15, source reliability 0.15. Threshold 2.5.
+Note: stories ranked 1 and 2 both scored 4.50; order between them is a judgement call.
+
+Visual mix: data 6 (slides 02, 03, 06, 07, 09, 10), photo 4 (article 3: slides 01, 05, 08; library 1: slide 04), AI 0, placeholder 0.
+
+Photo rules applied: article photos from authorised domains only, saved nowhere in the repo, no credit or caption shown on any slide. Credits are listed below for the editor only.
+
+---------------------------------------------------------------
+STORY 01. Aldar The Grounds launch
+Domain: zawya.com (press release from Aldar; the same news also ran as a WAM item, merged)
+URL: https://www.zawya.com/en/press-release/aldar-generates-aed-5.5bln-in-sales-at-launch-of-the-grounds-in-dubai-3086748
+Date: 2026-12-22
+Score: 4.50 (high relevance to buyers; large sales figure; developer press release, so the numbers are the developer's own)
+Visual: photo, article (direct download from media.zawya.com)
+Photo credit (for editor only, NOT on slide): "Image courtesy: Aldar (developer image in Zawya press release). Confirm licence before publishing."
+Capture type: direct download (not a page capture)
+Flags: developer-sourced figures, not independently verified in this run. Unit price not given in the source. The 1,575 units sold figure and the 3.25bn AED single-day figure come from the same press release.
+Recommended archive image URL: https://media.zawya.com/prod/images/gm_preview/346530b44b72-the-grounds.jpg
+
+---------------------------------------------------------------
+STORY 02. Dubai rents fall for new tenants
+Domain: arabianbusiness.com (partially paywalled)
+URL: https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027
+Date: 2026-12-21
+Score: 4.50 (direct impact on renters; comparison figures)
+Visual: chart, compare (AED per sq ft, new lease vs renewal: 87.39 vs 68.63)
+Flags: comparison is October 2026 only; figures are the article's own. Headline about renewals is the article's framing.
+Recommended archive image URL: none (data slide)
+
+---------------------------------------------------------------
+STORY 03. Mira, government AI concierge
+Domain: khaleejtimes.com
+URL: https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era
+Date: 2026-12-23
+Score: 4.30 (relevance to residents: Emirates ID, passport, residency permits, medical appointments; government initiative)
+Visual: chart, stat (27 federal entities at GITEX Global, 8 December)
+Flags: the article's lead image has no credit shown, so it was NOT used. Full rollout date March 2027 and end-2027 integration come from the article.
+Recommended archive image URL: none (data slide)
+
+---------------------------------------------------------------
+STORY 04. Ras Al Khaimah branded residences (CBRE)
+Domain: zawya.com (CBRE forecast, via Zawya)
+URL: https://www.zawya.com/en/business/uae-realty-market/ras-al-khaimah-to-deliver-10900-branded-homes-within-three-years-says-cbre-3140967
+Date: 2026-12-23
+Score: 4.15 (supply outlook for buyers and investors)
+Visual: photo, library (repo file images/library/commons-142191913.jpg)
+Photo credit (for editor only, NOT on slide): Ginevrajocosa88 / CC0 / Wikimedia Commons (Jebel Jais viewed from Ras Al Khaimah)
+Capture type: library file already in the approved repo library
+Flags: 10,900 is a CBRE forecast; the 4,100 and 4,900 developer delivery figures are as reported. The Abu Dhabi comparison is as stated in the article and was not re-checked in this run.
+Recommended archive image URL: https://raw.githubusercontent.com/kalredha/daily-carousel-images/main/images/library/commons-142191913.jpg
+
+---------------------------------------------------------------
+STORY 05. Naia Island by Shamal, sales above AED 11bn
+Domain: zawya.com (merged with TradeArabia item 3133615, dated 2026-12-22)
+URL: https://www.zawya.com/en/business/uae-realty-market/naia-island-by-shamal-surpasses-3bln-in-sales-3151777
+Date: 2026-12-23
+Score: 4.00
+Visual: photo, article (direct download from media.zawya.com)
+Photo credit (for editor only, NOT on slide): "Image courtesy: WAM"
+Capture type: direct download (not a page capture)
+Flags: the Zawya headline says "$3bln" but the body says AED 11bn. The slide uses AED (per the AED-only rule); the headline figure was not used. Launch prices are not stated in the source.
+Recommended archive image URL: https://media.zawya.com/prod/images/gm_preview/d4532e80a611-9jn09xq41ka12b2pn.jpeg
+
+---------------------------------------------------------------
+STORY 06. Dubai property in 2027: delivery over promises
+Domain: gulfnews.com (developer and broker quote-heavy feature)
+URL: https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663
+Date: 2026-12-23
+Score: 4.00
+Visual: chart, stat (AED 625bn real estate transactions, Jan to Oct 2026, about 182,000 deals; DLD source)
+Flags: COMPARISON BASIS: the 625bn figure is January to October 2026 only. No same-period 2025 comparison was given, so no growth claim is made. 24,800 handovers in H1 2026 and 60,000 units entering in 2027 are as stated in the article.
+Recommended archive image URL: none (data slide)
+
+---------------------------------------------------------------
+STORY 07. Off-plan sales above AED 250bn (fam Properties CEO)
+Domain: arabianbusiness.com
+URL: https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026
+Date: 2026-12-21 (merged with Zawya item 3085688, same story, dated 2026-12-21)
+Score: 4.00
+Visual: chart, stat (AED 250bn off-plan sales to mid-December 2026; 47,964 units handed over in 2026)
+Flags:
+- The article's lead image has NO credit shown, so it was NOT used. The archive image ab-2026-12-21-offplan was also rejected (pick.js had matched it by keyword, not by content).
+- COMPARISON BASIS: launches "100 in 2026 vs over 600 in 2025" and new off-plan units "164,123 to 84,383" compare different measures (launches vs units). Not quoted on slide.
+- Year-to-date figures only (no same-period 2025 comparison).
+- Figures are from the CEO's own statements.
+- Corrected in this pass: bullet 3 had garbled wording. Now: 457,203 of the 546,399 units under construction are under 60% complete (verified against the article).
+Recommended archive image URL: none (data slide; lead image not usable)
+
+---------------------------------------------------------------
+STORY 08. Mallside Hotel and Residence handover
+Domain: zawya.com (Royal Development Holding press release)
+URL: https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341
+Date: 2026-12-23
+Score: 3.65
+Visual: photo, article (direct download from media.zawya.com)
+Photo credit (for editor only, NOT on slide): "Image Courtesy: Royal Development Holding"
+Capture type: direct download (not a page capture)
+Flags: developer press release. Headline "sold out since 2023" is as stated by the developer and was not re-verified. AED 600mln project value and 249 hotel keys are as stated.
+Recommended archive image URL: https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg
+
+---------------------------------------------------------------
+STORY 09. Wasl Group, Emirates crew housing (6,000 crew, 2,500 apartments)
+Domain: zawya.com (WAM item)
+URL: https://www.zawya.com/en/business/aviation/wasl-group-emirates-to-develop-housing-for-6000-cabin-crew-3093086
+Date: 2026-12-22
+Score: 3.43
+Visual: chart, stat (2,500 apartments, Wadi Al Safa 4)
+Flags: re-checked against the article in this pass. 2,500 apartments in six towers for about 6,000 crew. The 18,000 total combines this project with the separate Dubai Investment Park crew housing (12,000+ crew); it is not one project. No launch price given.
+Recommended archive image URL: none (data slide)
+
+---------------------------------------------------------------
+STORY 10. RIVO by Grovy construction milestone
+Domain: zawya.com (TradeArabia item, via Zawya)
+URL: https://www.zawya.com/en/projects/real-estate/grovy-marks-major-construction-milestone-at-dubai-residential-complex-3086264
+Date: 2026-12-21
+Score: 2.98
+Visual: chart, stat (starting studio price AED 690,000; 133 units)
+Flags: starting price is from the company release as reported by TradeArabia; not checked against the developer's price list. Progress claims are the company's.
+Recommended archive image URL: none (data slide)
+
+---------------------------------------------------------------
+DROPPED CANDIDATES (for the record)
+- Arab News: UAE hotel occupancy 67.6%. URL https://www.arabnews.com/tourism-transport/uae-hotel-occupancy-rebounds-to-676-after-slump-3013811 is dated 2026-11-24, outside the window.
+- DLD enhanced Ejari via DubaiNow: dated 2026-11-02, outside the window.
+- Azizi USD 900mln Dubai South: USD only; funds, not residential.
+- Major Developments USD 245mln Dubai office: USD only; commercial.
+- Zawya "Dubai to stay leading": duplicate of story 07.
+- Burtville, Crietor, World Realty Congress: no residential impact.
+- emirates247.com: not on the approved outlet list.
+- Instagram, Facebook, LinkedIn posts: not an approved source.
+
+SOURCE COVERAGE
+In-window results found from: gulfnews.com, arabianbusiness.com, khaleejtimes.com (one usable item), zawya.com (WAM and TradeArabia items republished there), arabnews.com (only an out-of-window item).
+No in-window results from: wam.ae (site search returned no dated items), dubailand.gov.ae, bloomberg.com, emaratalyoum.com, gulfbusiness.com, thenationalnews.com (only lifestyle and advice items, not used).
+
+Firecrawl credits used: approximately 52 (estimate: per-call creditsUsed values summed; exact total not confirmed).
+
+RUN OUTPUT
+Feed slides (1080x1350): feed/01 to feed/10 plus feed/build-report.json.
+Story slides (1080x1920): story/01 to story/10 plus story/build-report.json.
+All 20 slides reported fits=true. Every slide was checked visually.
+Corrections made during QA: slides 07 and 09 (feed and story) text fixed against the source articles; percentages in slide 01 spelled out in words; large numbers formatted with commas; a credit line that the builder printed on slides was removed (credits now appear only in this file).
+
+ARCHIVE
+Branch: run/2026-12-24
+Folder: runs/2026-12-24/
