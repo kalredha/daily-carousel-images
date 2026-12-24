@@ -3,7 +3,7 @@
 Purpose: stories that have no suitable image yet are parked here until one turns up.
 
 ## Rule of thumb
-1. First look for a suitable image from the same news in a different piece (another authorised outlet or a developer press release on an authorised domain).
+1. Always cross-reference other websites covering the same news (other authorised outlets, developer press releases on authorised domains). Consolidate the coverage and select the best photo from those articles before anything else. Do not fall back to a chart or placeholder until this search is done.
 2. If none fits, park the story here with its date, source and what the image needs to show.
 3. Re-check parked items at each run. Drop an item once an image is found and used.
 4. Allowed sources only: authorised domains in config/authorized-sources.json. No image generation. No Unsplash or Shutterstock. Article images are never saved into the repo. No credit or caption shown on slides.
