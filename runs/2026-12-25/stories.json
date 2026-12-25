@@ -1,0 +1,380 @@
+[
+  {
+    "rank": 1,
+    "score": 4.7,
+    "url": "https://www.arabianbusiness.com/abnews/dubai-real-estate-sector-recorded-4-5bn-of-transactions-last-week-including-1-7bn-of-gifts",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-20",
+    "title": "سوق دبي يسجل 16.67 مليار درهم في أسبوع، والبيع يتصدر",
+    "title_en": "Dubai property transactions hit AED 16.67bn in one week, sales lead",
+    "bullets": [
+      "بلغت قيمة البيع 6.96 مليار درهم عبر 2,336 صفقة، والهبات 6.38 مليار درهم",
+      "سجلت الرهون العقارية 3.31 مليار درهم خلال الفترة من 14 إلى 18 ديسمبر",
+      "أعلى صفقة بيع شقة في Solaya 4 La Mer بقيمة 89.7 مليون درهم"
+    ],
+    "keywords_en": [
+      "dubai",
+      "real estate",
+      "transactions",
+      "sales",
+      "mortgage",
+      "land department"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "توزيع المعاملات العقارية",
+      "unit": "مليار درهم، 14 إلى 18 ديسمبر 2026",
+      "items": [
+        {
+          "name": "البيع",
+          "value": 6.96,
+          "display": "6.96"
+        },
+        {
+          "name": "الهبات",
+          "value": 6.38,
+          "display": "6.38"
+        },
+        {
+          "name": "الرهن",
+          "value": 3.31,
+          "display": "3.31"
+        }
+      ]
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 2,
+    "score": 4.6,
+    "url": "https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-21",
+    "title": "الإيجارات الجديدة تنخفض في 78% من مناطق دبي",
+    "title_en": "New rent contracts fall in 78% of Dubai communities",
+    "bullets": [
+      "انخفضت الإيجارات للعقود الجديدة في نحو 78% من مجتمعات دبي خلال أكتوبر 2026 وفق Property Monitor",
+      "بلغ متوسط الإيجار للعقود الجديدة 87.39 درهم للقدم المربع، مقابل 68.63 درهم للتجديد، أي بفارق +27%",
+      "تضيف دبي نحو 131,000 وحدة سكنية في 2027، وفق المقال"
+    ],
+    "keywords_en": [
+      "dubai",
+      "rent",
+      "rents",
+      "tenants",
+      "renewal",
+      "new contracts",
+      "property monitor"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "متوسط الإيجار السنوي للقدم المربع",
+      "unit": "درهم للقدم المربع، أكتوبر 2026",
+      "items": [
+        {
+          "name": "عقد جديد",
+          "value": 87.39,
+          "display": "87.39"
+        },
+        {
+          "name": "تجديد",
+          "value": 68.63,
+          "display": "68.63"
+        }
+      ]
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 3,
+    "score": 4.4,
+    "url": "https://www.khaleejtimes.com/uae/transport/dubai-al-mustaqbal-street-project-cut-drive-difc-dwtc-to-6-minutes",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-20",
+    "title": "شارع المستقبل يقلص الوصول إلى DIFC من 13 دقيقة إلى 6",
+    "title_en": "Al Mustaqbal Street cuts drive to DIFC from 13 to 6 minutes",
+    "bullets": [
+      "اكتمل 85% من المشروع، وتتراجع مدة الرحلة بنسبة −54%",
+      "ترتفع السعة بنسبة +33%، وتضاف 2,000 متر من الجسور والأنفاق",
+      "تفتح ثلاثة أنفاق بطول 1,500 متر في الربع الأول من 2027، ويستفيد منه نحو 500,000 شخص"
+    ],
+    "keywords_en": [
+      "dubai",
+      "roads",
+      "traffic",
+      "difc",
+      "dwtc",
+      "rta",
+      "tunnel",
+      "bridge",
+      "al mustaqbal street"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "زمن الرحلة إلى DIFC وDWTC",
+      "unit": "دقيقة",
+      "items": [
+        {
+          "name": "الوضع الحالي",
+          "value": 13,
+          "display": "13"
+        },
+        {
+          "name": "بعد المشروع",
+          "value": 6,
+          "display": "6"
+        }
+      ]
+    },
+    "photo": {
+      "kind": "library",
+      "id": "commons-59954232",
+      "file": "images/library/commons-59954232.jpg",
+      "attribution": "",
+      "licence_basis": "CC BY 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_International_Financial_Center_from_Dubai_Mall_-_panoramio.jpg",
+      "article_url": "https://www.khaleejtimes.com/uae/transport/dubai-al-mustaqbal-street-project-cut-drive-difc-dwtc-to-6-minutes",
+      "credit_recorded": "Aidas U. / CC BY 3.0 / Wikimedia Commons"
+    },
+    "visual": "photo",
+    "photo_reason": "matched topic difc (score 1)"
+  },
+  {
+    "rank": 4,
+    "score": 4.2,
+    "url": "https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663",
+    "domain": "gulfnews.com",
+    "published": "2026-12-23",
+    "title": "التسليم الفعلي للوحدات يصبح معيار السوق في 2027",
+    "title_en": "Actual handovers become the market test in 2027",
+    "bullets": [
+      "يُتوقع تسليم نحو 60,000 وحدة سكنية جديدة في دبي خلال 2027",
+      "سجل السوق نحو 625 مليار درهم في 182,000 صفقة من يناير إلى أكتوبر 2026 وفق دائرة الأراضي والأملاك",
+      "بلغت التسليمات السكنية 24,800 وحدة في النصف الأول من 2026، وشكلت المبيعات الثانوية 29% من صفقات الربع الثالث"
+    ],
+    "keywords_en": [
+      "dubai",
+      "handovers",
+      "delivery",
+      "2027",
+      "off-plan",
+      "secondary sales",
+      "real estate"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "60,000",
+      "label": "وحدة سكنية متوقعة التسليم في 2027",
+      "sub": "وفق تقرير Gulf News"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures (archive photo rejected: no credit line)"
+  },
+  {
+    "rank": 5,
+    "score": 4.1,
+    "url": "https://www.khaleejtimes.com/business/property/70-percent-dubai-residents-golden-visa-first-time-buyer-scheme-investment",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-21",
+    "title": "70% من سكان دبي يقولون إن السياسات شكلت قراراتهم العقارية",
+    "title_en": "70% of Dubai residents say government policy shaped property decisions",
+    "bullets": [
+      "شملت السياسات الإقامة الذهبية لمن يشتري عقارًا بقيمة 2 مليون درهم فأكثر، وبرنامج المشتري الأول",
+      "قال 33% إن السياسة كانت العامل الرئيسي، وقال 37% إنها فائدة إضافية",
+      "أشار 75% من أصحاب المنازل إلى الإقامة طويلة الأمد كسبب للشراء"
+    ],
+    "keywords_en": [
+      "golden visa",
+      "first-time buyer",
+      "dld",
+      "homeowners",
+      "residency",
+      "policy"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "share",
+      "value": 70,
+      "label": "من المستطلعين: السياسات أثرت في قراراتهم العقارية"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 6,
+    "score": 3.8,
+    "url": "https://www.thenationalnews.com/business/property/2026/12/21/fractional-property-ownership-in-the-uae-is-it-worth-it/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-21",
+    "title": "الملكية الجزئية للعقارات تتوسع في دبي بحد أدنى 500 درهم",
+    "title_en": "Fractional property ownership expands in Dubai from AED 500",
+    "bullets": [
+      "بلغت معاملات SmartCrowd نحو 404 مليون درهم، وتجاوزت صفقات Stake مليار درهم عبر أكثر من 600 عقار",
+      "انطلق تجريب الرموز الرقمية لدائرة الأراضي والأملاك وPrypco في مايو 2025، باستثمار نحو 18.65 مليون درهم",
+      "فُتح سوق إعادة البيع في فبراير 2026، وتبدأ الاستثمارات من 500 درهم"
+    ],
+    "keywords_en": [
+      "fractional",
+      "fractional ownership",
+      "smartcrowd",
+      "stake",
+      "tokenisation",
+      "prypco",
+      "real estate"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://www.thenationalnews.com/resizer/v2/JQ6P43WUYVAWZAUAT6MBNVFILY.jpg",
+    "photo_credit": "Chris Whiteoak / The National",
+    "photo_alt": "Investors can own a fraction of a property in Dubai instead of buying one outright.",
+    "chart": {
+      "type": "stat",
+      "value": "404",
+      "label": "مليون درهم معاملات SmartCrowd"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://www.thenationalnews.com/resizer/v2/JQ6P43WUYVAWZAUAT6MBNVFILY.jpg",
+      "attribution": "Chris Whiteoak / The National",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.thenationalnews.com/business/property/2026/12/21/fractional-property-ownership-in-the-uae-is-it-worth-it/",
+      "credit_note": "lead image, caption not checked: review before publishing"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "lead image fallback (caption not checked)"
+  },
+  {
+    "rank": 7,
+    "score": 3.7,
+    "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxis-cars-metro-how-daily-commutes-could-change",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-19",
+    "title": "سيارات الأجرة الجوية في دبي: الخدمة مستهدفة نهاية 2027 دون أسعار",
+    "title_en": "Dubai air taxis target late 2027, fares not yet announced",
+    "bullets": [
+      "اكتمل موقعان من أصل أربعة مواقع مخططة لسيارات الأجرة الجوية",
+      "تستهدف الخدمة نقل الركاب في أواخر 2027 رهنًا بالموافقات، ولم تُعلن الأجرة بعد",
+      "من نخلة جميرا إلى مطار دبي بالسيارة 34 إلى 60 دقيقة، وبسيارة أجرة بين 110 و230 درهمًا"
+    ],
+    "keywords_en": [
+      "air taxi",
+      "dubai",
+      "transport",
+      "commute",
+      "palm jumeirah",
+      "dxb"
+    ],
+    "visual_hint": "ai",
+    "photo": {
+      "kind": "library",
+      "id": "commons-53256903",
+      "file": "images/library/commons-53256903.jpg",
+      "attribution": "",
+      "licence_basis": "CC BY 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vereinigte_Arabische_Emirate_-_Dubai_-_Palm_Jumeirah_und_Dubai_Marina_-_im_Vordergrund_das_Hotel_Atlantis_-_panoramio.jpg",
+      "article_url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxis-cars-metro-how-daily-commutes-could-change",
+      "credit_recorded": "giggel / CC BY 3.0 / Wikimedia Commons"
+    },
+    "visual": "photo",
+    "photo_reason": "matched topic palm-jumeirah (score 2)"
+  },
+  {
+    "rank": 8,
+    "score": 3.5,
+    "url": "https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-23",
+    "title": "ميرا: الخدمات الحكومية الاتحادية تنتقل إلى الذكاء الاصطناعي",
+    "title_en": "Mira moves federal government services onto AI",
+    "bullets": [
+      "تُطرح ميرا للجمهور في مارس 2027، وتُدمج جميع الخدمات الحكومية بنهاية 2027",
+      "تشمل الخدمات تجديد جواز السفر وبطاقة الهوية وتراخيص الإقامة والمواعيد الصحية",
+      "تستهدف الحكومة أن تدير 50% من عملياتها بالذكاء الاصطناعي الوكيل خلال عامين"
+    ],
+    "keywords_en": [
+      "mira",
+      "uae government",
+      "ai",
+      "artificial intelligence",
+      "emirates id",
+      "passport",
+      "services"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "share",
+      "value": 50,
+      "label": "هدف نسبة العمليات الحكومية بالذكاء الاصطناعي الوكيل خلال عامين"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 9,
+    "score": 3.3,
+    "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+    "domain": "gulfnews.com",
+    "published": "2026-12-24",
+    "title": "رقم موحد 04-600 يجمع خدمات حكومة دبي في مركز واحد",
+    "title_en": "Single number 04-600 unifies Dubai government service calls",
+    "bullets": [
+      "أعلنت دائرة المالية في دبي مركز الاتصال الحكومي الموحد عبر الرقم 04-600",
+      "تشمل المرحلة الأولى دائرة الشؤون الإسلامية والأنشطة الخيرية، وهيئة التنمية المجتمعية، ومطارات دبي، ونيابة دبي العامة",
+      "تعامل المركز مع أكثر من 90,000 مكالمة خلال فترة التجربة"
+    ],
+    "keywords_en": [
+      "dubai",
+      "government",
+      "contact centre",
+      "services 360",
+      "dubai finance"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "90,000",
+      "label": "مكالمة خلال فترة التجربة",
+      "sub": "مركز الاتصال الحكومي الموحد"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures (library AI illustration rejected: unrelated to government services)"
+  },
+  {
+    "rank": 10,
+    "score": 3.1,
+    "url": "https://www.wam.ae/en/article/c3wafvz-digital-dubai-launches-ai-powered-dubai-skills",
+    "domain": "wam.ae",
+    "published": "2026-12-23",
+    "title": "منصة دبي للمهارات بالذكاء الاصطناعي تبدأ بموظفي الحكومة",
+    "title_en": "AI-powered Dubai Skills Platform starts with government staff",
+    "bullets": [
+      "أطلقت Digital Dubai منصة موحدة للتعلم والمهارات تعمل بالذكاء الاصطناعي",
+      "تستهدف المرحلة الأولى الجهات الحكومية في دبي وموظفيها، وتُفتح لاحقًا للطلاب والمواطنين والمقيمين",
+      "تدعم المنصة تسجيل الدخول عبر UAE PASS، وتمنح شهادات قابلة للتحقق"
+    ],
+    "keywords_en": [
+      "digital dubai",
+      "skills",
+      "ai",
+      "learning",
+      "uae pass",
+      "government employees"
+    ],
+    "visual_hint": "ai",
+    "photo": null,
+    "visual": "none",
+    "photo_reason": "no chart, photo or AI image available: placeholder"
+  }
+]

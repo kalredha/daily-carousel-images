@@ -1,0 +1,66 @@
+@khaled.estates - daily carousel DRAFT, run date 2026-12-25 (Dubai time)
+NOT POSTED. Draft only: nothing was published to Instagram or Metricool.
+Source window: 2026-12-18 to 2026-12-25 (Dubai time), by publish date.
+Stories kept: 10 of 10 target. Dropped: 1 (UAE megaprojects 2027, Gulf News, 2026-12-21): only headline and one date verified, not enough for 2-3 sourced bullets.
+
+PARTNER / SPONSORED CONTENT
+- None identified in this run. If any story turns out to be partner content, state it in the post caption (not on the slide).
+
+RANKED STORIES (score 0-5; weights: relevance 0.35, economic impact 0.35, recency 0.15, source reliability 0.15)
+1. [4.7] Dubai property transactions hit AED 16.67bn in one week, sales lead
+   arabianbusiness.com, 2026-12-20. https://www.arabianbusiness.com/abnews/dubai-real-estate-sector-recorded-4-5bn-of-transactions-last-week-including-1-7bn-of-gifts
+   Figures: Land Department data, 14-18 Dec 2026. Sales AED 6.96bn (2,336 sales), gifts AED 6.38bn, mortgages AED 3.31bn. Top sale: Solaya 4 La Mer apartment AED 89.7m.
+   CAVEAT: no same-period-last-year comparison could be verified on one basis, so none is shown.
+   Visual: chart from article figures. No photo.
+2. [4.6] New rent contracts fall in 78% of Dubai communities
+   arabianbusiness.com, 2026-12-21. https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027
+   Figures: Property Monitor, Oct 2026. New-contract median AED 87.39/sq ft vs renewals AED 68.63 (+27%). ~131,000 units due 2027.
+   Note: the article is partly paywalled; figures are from the readable part.
+   Visual: chart from article figures.
+3. [4.4] Al Mustaqbal Street cuts drive to DIFC from 13 to 6 minutes
+   khaleejtimes.com, 2026-12-20. https://www.khaleejtimes.com/uae/transport/dubai-al-mustaqbal-street-project-cut-drive-difc-dwtc-to-6-minutes
+   Figures: RTA. 85% complete; journey time -54%; capacity +33%; 2,000 m bridges/underpasses; three underpasses (1,500 m) open Q1 2027; ~500,000 beneficiaries.
+   Visual: LIBRARY PHOTO, Wikimedia Commons "Aidas U." CC BY 3.0 (source: commons.wikimedia.org, library id commons-59954232). The photo shows a Dubai street with towers; it is NOT confirmed as Al Mustaqbal Street. Credit line removed from the slide per rules; credit kept here.
+4. [4.2] Actual handovers become the market test in 2027
+   gulfnews.com, 2026-12-23. https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663
+   Figures: ~60,000 new homes expected 2027 (Gulf News); DLD ~AED 625bn across ~182,000 deals Jan-Oct 2026; 24,800 residential handovers H1 2026; secondary sales 29% of residential transactions Q3 (per Amwaj).
+   Visual: chart (stat). Lead image not used: generic Dubai skyline stock photo.
+5. [4.1] 70% of Dubai residents say government policy shaped property decisions
+   khaleejtimes.com, 2026-12-21. https://www.khaleejtimes.com/business/property/70-percent-dubai-residents-golden-visa-first-time-buyer-scheme-investment
+   Figures: betterhomes survey. 70% policy-influenced; 33% primary factor; 37% additional benefit; 5% unaware; 75% of homeowners cited long-term residence. Golden Visa for property AED 2m+.
+   Visual: chart (share). Lead image not used: no specific-place caption.
+6. [3.8] Fractional property ownership expands in Dubai from AED 500
+   thenationalnews.com, 2026-12-21 (modified 2026-12-23). https://www.thenationalnews.com/business/property/2026/12/21/fractional-property-ownership-in-the-uae-is-it-worth-it/
+   Figures: SmartCrowd AED 404m transactions; Stake >AED 1bn across 600+ properties; DLD/Prypco token pilot May 2025 ~AED 18.65m; resale opened Feb 2026; minimum AED 500.
+   Visual: article photo, caption "Investors can own a fraction of a property in Dubai instead of buying one outright. Chris Whiteoak / The National". Photo credit: Chris Whiteoak / The National. The image did NOT load during the build, so the slide shows the chart (404) instead. No photo appears on the slide.
+7. [3.7] Dubai air taxis target late 2027, fares not yet announced
+   khaleejtimes.com, 2026-12-19. https://www.khaleejtimes.com/uae/transport/dubai-air-taxis-cars-metro-how-daily-commutes-could-change
+   Figures: 2 of 4 planned air taxi sites complete; passenger service targeted late 2027 subject to approvals; fares not announced. Palm Jumeirah to DXB by car 34-60 min; taxi AED 110-230.
+   Visual: LIBRARY PHOTO, Wikimedia Commons "giggel" CC BY 3.0 (library id commons-53256903), Palm Jumeirah aerial. Not confirmed as an air-taxi site. Credit removed from the slide; kept here.
+8. [3.5] Mira moves federal government services onto AI
+   khaleejtimes.com, 2026-12-23. https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era
+   Figures: public rollout March 2027; all government services integrated by end of 2027; target 50% of government operations run with agentic AI within two years (Cabinet strategy, 25 Nov 2026).
+   Visual: chart (share, 50%). No photo: the article photo is a Shutterstock file with no credit shown on the page.
+9. [3.3] Single number 04-600 unifies Dubai government service calls
+   gulfnews.com, 2026-12-24 (updated). https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304
+   Figures: Dubai Department of Finance; first phase: Islamic Affairs and Charitable Activities Dept, Community Development Authority, Dubai Airports, Dubai Public Prosecution; 90,000+ calls during pilot.
+   Visual: chart (stat). Lead image not used (generic skyline). The library AI illustration was rejected (unrelated).
+10. [3.1] AI-powered Dubai Skills Platform starts with government staff
+   wam.ae, 2026-12-23. https://www.wam.ae/en/article/c3wafvz-digital-dubai-launches-ai-powered-dubai-skills
+   Figures: Digital Dubai; first phase for Dubai government entities and staff; later open to students, citizens and residents; UAE PASS sign-in; verifiable certificates.
+   Visual: PLACEHOLDER (no suitable verified image or figure).
+
+DROPPED / NOT USED
+- UAE megaprojects 2027 (gulfnews.com, 2026-12-21): not enough verified detail.
+- Out-of-window items: Khaleej Times DXB 7m passengers (published 2026-12-10); Dh56.5bn Al Maktoum contracts (2026-11-26); Al Qudra and Al Khaleej tunnel stories (Nov 2026).
+- Redirected pages (wrong content): two gulfbusiness.com URLs.
+- Dubai DLD Arabic transactions page: JavaScript app, no figures readable.
+
+CAVEATS (for the reader of this file)
+- Credit lines: the builder normally prints the credit under a photo. For this run it was blanked so that no credit shows on slides. Credits are listed above.
+- The stories file records the picked visuals; rank 4 and rank 9 AI or archive picks were rejected by hand (see stories.json photo_reason).
+- Firecrawl news search returned no news results; all figures come from article pages scraped directly, and from approved-outlet web results.
+
+BUILD
+- Feed 1080x1350 and story 1080x1920 PNGs built with shared builders (build.js, build_story_1080x1920.js). All slides report fits=true in build-report.json.
+- Charts: derived from figures in the article text only.
