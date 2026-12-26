@@ -41,3 +41,19 @@ scripts/pick.js         photo-to-story matching
 scripts/capture-photo.js        page-capture fallback for refused article photo downloads (crop + 2x)
 build.js                slide renderer
 ```
+
+## Accuracy gate (daily run)
+
+Run after the slides are built and before anything is emailed:
+
+    node scripts/accuracy/gate.js daily-carousel/<YYYY-MM-DD>
+
+It writes check-report.json, review.md (the review sheet), stories.kept.json and manifest.json. Only stories with no FAIL findings are kept. Add `--commit-ledger` only after the batch is approved, so the ledger records what was actually sent. Add `--check-branch` to confirm origin has run/<date>.
+
+Tests: `node --test test/accuracy.test.js`. Each golden case is a real failure from the 24–26 Dec 2026 runs.
+
+### Story record (stories.json)
+
+Each story needs: `url`, `domain`, `title`, `bullets`, `keywords_en`, `sources` (each `{url, domain, file}`, with the scraped text saved as `sources/<file>`), and `visual` (`{type, kind, source_domain, credit_read, credit_on_slide, license, place_confirmed}`). Optional: `allow_numbers` (a title figure that rounds a source figure, with the reason in the log), `update` (true for a follow-up with new figures), `chart`.
+
+Policy values (repeat window, independence rules, CC BY policy) live in `config/accuracy-policy.json` and `config/developer-domains.json`. Verifier instructions are in `config/verifier-prompt.md`.

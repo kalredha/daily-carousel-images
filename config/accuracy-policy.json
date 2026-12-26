@@ -1,0 +1,13 @@
+{
+  "_note": "Policy for scripts/accuracy/gate.js. Change values here, not in code. Each change is reviewed in chat before it is committed.",
+  "repeat_window_days": 14,
+  "entity_overlap_min": 2,
+  "min_total_sources": 2,
+  "min_independent_sources": 1,
+  "forbidden_terms": ["الميزة", "المقابل", "الأثر", "محتوى شريك", "ألدار", "واسل غروب", "طيران الإمارات", "$", "USD", "دولار"],
+  "cc_by_policy": "undecided",
+  "_cc_by_policy_options": "undecided (warn only) | require_on_slide | drop",
+  "computed_check_tolerance": 0.5,
+  "example_words": ["hypothetical", "illustrat", "for example", "for instance", "e.g.", "example"],
+  "example_window_chars": 150
+}
