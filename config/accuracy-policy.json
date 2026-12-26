@@ -4,10 +4,28 @@
   "entity_overlap_min": 2,
   "min_total_sources": 2,
   "min_independent_sources": 1,
-  "forbidden_terms": ["الميزة", "المقابل", "الأثر", "محتوى شريك", "ألدار", "واسل غروب", "طيران الإمارات", "$", "USD", "دولار"],
-  "cc_by_policy": "undecided",
-  "_cc_by_policy_options": "undecided (warn only) | require_on_slide | drop",
+  "forbidden_terms": [
+    "الميزة",
+    "المقابل",
+    "الأثر",
+    "محتوى شريك",
+    "ألدار",
+    "واسل غروب",
+    "طيران الإمارات",
+    "$",
+    "USD",
+    "دولار"
+  ],
+  "cc_by_policy": "drop",
+  "_cc_by_policy_options": "drop (decided 2026-12-27: CC BY photos are not used)",
   "computed_check_tolerance": 0.5,
-  "example_words": ["hypothetical", "illustrat", "for example", "for instance", "e.g.", "example"],
+  "example_words": [
+    "hypothetical",
+    "illustrat",
+    "for example",
+    "for instance",
+    "e.g.",
+    "example"
+  ],
   "example_window_chars": 150
 }

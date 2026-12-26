@@ -61,11 +61,12 @@ test('library photo of a place the story does not name is dropped', () => {
   assert.ok(codes(C.checkVisual(story, policy, newsDomains), 'fail').includes('library_photo_place_unconfirmed'));
 });
 
-test('CC BY photo: warns while the policy is undecided, fails once dropped', () => {
+test('CC BY photo is dropped under the current policy (decided 2026-12-27)', () => {
   const v = { visual: { type: 'photo', kind: 'library', source_domain: 'commons.wikimedia.org', place_confirmed: true, license: 'CC BY 3.0' } };
-  assert.ok(codes(C.checkVisual(v, policy, newsDomains), 'warn').includes('cc_by_decision_pending'));
-  const dropped = { ...policy, cc_by_policy: 'drop' };
-  assert.ok(codes(C.checkVisual(v, dropped, newsDomains), 'fail').includes('cc_by_dropped'));
+  assert.equal(policy.cc_by_policy, 'drop');
+  assert.ok(codes(C.checkVisual(v, policy, newsDomains), 'fail').includes('cc_by_dropped'));
+  const undecided = { ...policy, cc_by_policy: 'undecided' };
+  assert.ok(codes(C.checkVisual(v, undecided, newsDomains), 'warn').includes('cc_by_decision_pending'));
 });
 
 test('a credit shown on the slide fails (25 Dec and 26 Dec logs disagree on this)', () => {

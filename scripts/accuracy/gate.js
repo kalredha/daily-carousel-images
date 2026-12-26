@@ -15,7 +15,7 @@
 //   stories.kept.json       stories that passed (no 'fail' findings), in ranked order
 //   manifest.json           sha256 of every file in the run folder, for the email self-check
 //
-// --commit-ledger appends kept stories to the ledger. Run it only after the batch is approved.
+// --commit-ledger writes kept stories to ledger-entries.jsonl in the run folder (see README).
 // --check-branch confirms origin has the run/<date> branch (needs network and git).
 
 const fs = require('fs');
@@ -138,6 +138,8 @@ function main() {
   fs.writeFileSync(path.join(runDir, 'review.md'), reviewMarkdown(runDate, results, stories));
   fs.writeFileSync(path.join(runDir, 'stories.kept.json'), JSON.stringify(kept, null, 2));
 
+  // --commit-ledger writes the kept stories to --ledger-out (default: <runDir>/ledger-entries.jsonl).
+  // The input ledger (--ledger) is never written, so a run's history is built from main plus run branches.
   if (flag('--commit-ledger')) {
     const entries = kept.map((s) => ({
       date: runDate,
@@ -146,9 +148,9 @@ function main() {
       numbers: [...new Set(C.numbers([s.title || '', ...(s.bullets || [])].join(' ')))],
       keywords_en: s.keywords_en || [],
     }));
-    fs.mkdirSync(path.dirname(ledgerPath), { recursive: true });
-    fs.appendFileSync(ledgerPath, entries.map((e) => JSON.stringify(e)).join('\n') + '\n');
-    console.log(`ledger: appended ${entries.length} entries to ${path.relative(ROOT, ledgerPath)}`);
+    const outPath = path.resolve(opt('--ledger-out', path.join(runDir, 'ledger-entries.jsonl')));
+    fs.writeFileSync(outPath, entries.map((e) => JSON.stringify(e)).join('\n') + (entries.length ? '\n' : ''));
+    console.log(`ledger: wrote ${entries.length} entries to ${path.relative(ROOT, outPath)}`);
   }
 
   // Manifest is written last so it covers the report files too (manifest itself excluded).

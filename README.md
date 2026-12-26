@@ -48,7 +48,7 @@ Run after the slides are built and before anything is emailed:
 
     node scripts/accuracy/gate.js daily-carousel/<YYYY-MM-DD>
 
-It writes check-report.json, review.md (the review sheet), stories.kept.json and manifest.json. Only stories with no FAIL findings are kept. Add `--commit-ledger` only after the batch is approved, so the ledger records what was actually sent. Add `--check-branch` to confirm origin has run/<date>.
+It writes check-report.json, review.md (the review sheet), stories.kept.json and manifest.json. Only stories with no FAIL findings are kept. Add `--commit-ledger` to write the kept stories to `ledger-entries.jsonl` in the run folder. The run commits that file to its run branch. Repeat history is built from `ledger/ledger.jsonl` on main plus every `runs/<date>/ledger-entries.jsonl` from the last 14 days on origin's run branches. Concatenate them into one file and pass it with `--ledger`. Add `--check-branch` to confirm origin has run/<date>.
 
 Tests: `node --test test/accuracy.test.js`. Each golden case is a real failure from the 24–26 Dec 2026 runs.
 
@@ -56,4 +56,4 @@ Tests: `node --test test/accuracy.test.js`. Each golden case is a real failure f
 
 Each story needs: `url`, `domain`, `title`, `bullets`, `keywords_en`, `sources` (each `{url, domain, file}`, with the scraped text saved as `sources/<file>`), and `visual` (`{type, kind, source_domain, credit_read, credit_on_slide, license, place_confirmed}`). Optional: `allow_numbers` (a title figure that rounds a source figure, with the reason in the log), `update` (true for a follow-up with new figures), `chart`.
 
-Policy values (repeat window, independence rules, CC BY policy) live in `config/accuracy-policy.json` and `config/developer-domains.json`. Verifier instructions are in `config/verifier-prompt.md`.
+Policy values (repeat window, independence rules, CC BY policy: drop, decided 2026-12-27) live in `config/accuracy-policy.json` and `config/developer-domains.json`. Verifier instructions are in `config/verifier-prompt.md`.
