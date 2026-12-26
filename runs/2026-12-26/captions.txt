@@ -1,0 +1,166 @@
+@khaled.estates daily carousel draft: run date 2026-12-26 (Dubai), stories kept 10 of 10
+DRAFT ONLY. Nothing posted. No images generated. Ranked order = slide order.
+
+TIME WINDOW
+- Requested window: last 7 days, 19/12/2026 to 26/12/2026 (Dubai).
+- The cdr-filtered search with includeDomains returned no news rows. Fallback used: sources news + web, tbs qdr:w, then kept only items dated 20 to 25 Dec 2026 from the listed outlets. Every kept story is dated inside the window.
+
+SCORING
+- Score = 0.35 x relevance + 0.35 x economic impact + 0.15 x recency + 0.15 x source reliability (each 0 to 5).
+
+======================================================================
+SLIDE 1. Aldar, The Grounds launch
+- Title (AR): المقيمون والمشترون الأجانب يقودون إطلاق The Grounds لشركة Aldar
+- Domain / date: thenationalnews.com / 2026-12-22
+- URL: https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/
+- Score 4.70: relevance 5 (buyers, expatriate residents); economic 5 (AED 5.5bn, 1,575 homes); recency 4 (22 Dec); reliability 4 (developer sales figures carried by TNN).
+- Visual: PHOTO (article lead image, direct download OK).
+  - Photo source: https://www.thenationalnews.com/resizer/v2/523U57VZLRBLLGQY2O7ARZFFQU.jpg
+  - Credit line read: none shown in the scraped text for the lead image. The article's own in-body photos read "Photo: Aldar". Credit not printed on the slide.
+  - FLAG: no credit shown: confirm it is the outlet's own (or Aldar's project render) before publishing.
+- Price check: NO VERIFIED LAUNCH OR UNIT PRICE in the article. Sales total only (AED 5.5bn for 1,575 homes). Stat chart shows the sales total, not a unit price.
+- Recommended archive image: https://www.thenationalnews.com/resizer/v2/523U57VZLRBLLGQY2O7ARZFFQU.jpg (same as slide photo; licence check needed).
+
+======================================================================
+SLIDE 2. Dubai rental law: three-month eviction notice, mandatory lease registration
+- Title (AR): إشعار الإخلاء ينخفض إلى ثلاثة أشهر وتسجيل كل عقود الإيجار إلزامي
+- Domain / date: gulfnews.com / 2026-12-25 (primary URL)
+- URL (primary): https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995
+- Same-news combined story (one slide, four outlets), sources per detail:
+  - Notice period cut from 12 months to 3 months; notice reasons: thenationalnews.com (25 Dec), khaleejtimes.com (25 Dec), arabianbusiness.com (25 Dec), gulfnews.com (25 Dec).
+  - Mandatory registration of tenancy contracts with Dubai Land Department; 3-month registration window: khaleejtimes.com, arabianbusiness.com, thenationalnews.com.
+  - Rental disputes go to the Rental Disputes Center under the Dubai Judicial Council: gulfnews.com, khaleejtimes.com.
+  - Source of the law itself: Dubai Media Office statement (cited by TNN and AB).
+- URLs: https://www.thenationalnews.com/business/property/2026/12/25/dubai-landlords-three-month-rent-eviction-notice/ ; https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices ; https://www.arabianbusiness.com/business/landlords-must-give-tenants-three-month-eviction-notice-under-new-dubai-law
+- Score 4.65: relevance 5 (renters, landlords); economic 4 (notice and registration rules); recency 5 (25 Dec); reliability 5 (official statement).
+- Scope check: Law No. 31 of 2026 takes effect on Official Gazette publication; Law No. 25 of 2026 (Rental Disputes Center) takes effect 1 Jan 2027. Slide does not state dates.
+- Visual: CHART, compare (12 vs 3 months). Figures stated in the articles.
+- Photo: none. Lead images are a generic Dubai skyline (KT), a generic Dubai Marina stock image (GN) and an AB Shutterstock city shot. None is story-specific.
+- Recommended archive image: none recommended (generic stock only).
+
+======================================================================
+SLIDE 3. Dubai rents: new contracts falling while renewals rise
+- Title (AR): إيجارات العقود الجديدة تنخفض بينما تواصل التجديدات الارتفاع في دبي
+- Domain / date: arabianbusiness.com / 2026-12-21
+- URL: https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027
+- Data basis: Property Monitor data via AB, October 2026 medians. Not Dubai Land Department.
+- Score 4.35: relevance 5; economic 4; recency 4 (21 Dec); reliability 4 (Property Monitor via AB).
+- Visual: CHART, compare. Items are the article's own example: AED 87,390 vs AED 68,630 a year for a 1,000 sq ft flat (AED 87.39 and 68.63 per sq ft medians).
+- Photo: none. The AB lead image is Shutterstock-credited and generic (not used).
+- Recommended archive image: https://www.arabianbusiness.com/cloud/2026/12/17/dubai-real-estate.png (credit: Shutterstock per article; licence check; generic).
+
+======================================================================
+SLIDE 4. Dubai weekly transactions: sales lead at AED 7bn (rounded from 6.96)
+- Title (AR): المبيعات تتصدر معاملات دبي الأسبوعية بقيمة 7 مليارات درهم
+- Domain / date: arabianbusiness.com / 2026-12-20
+- URL: https://www.arabianbusiness.com/abnews/dubai-real-estate-sector-recorded-4-5bn-of-transactions-last-week-including-1-7bn-of-gifts
+- Data basis: Dubai Land Department data, 14 to 18 Dec 2026 (AED 16.67bn total; sales AED 6.96bn; mortgages AED 3.31bn; gifts AED 6.38bn; 2,336 sales).
+- Score 4.35: relevance 5; economic 4; recency 3 (20 Dec); reliability 5 (DLD data).
+- COMPARISON FLAG: same-period last-year figure NOT verified on the same DLD/AB basis. Not quoted, no mixed-basis figures used. Slide shows this week only.
+- Dollar figures from the article NOT used (AED only).
+- Visual: CHART, compare (sales, gifts, mortgages).
+- Photo: none (AB Palm Jumeirah lead image is generic; no credit line in the scraped text).
+- Recommended archive image: https://www.arabianbusiness.com/cloud/2026/10/28/Palm-Jumeirah-Dubai.png (generic; licence check).
+
+======================================================================
+SLIDE 5. Mira: UAE AI government concierge
+- Title (AR): Mira: مساعد حكومي بالذكاء الاصطناعي ينجز المعاملات عبر محادثة واحدة
+- Domain / date: khaleejtimes.com / 2026-12-23
+- URL: https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era
+- Score 4.15: relevance 5 (residents' services); economic 3; recency 4 (23 Dec); reliability 5 (government announcement).
+- Visual: PLACEHOLDER. No verified permitted photo and no figures. The KT lead image is a generic stock file (Shutterstock by file name; no credit line in the text). Not used. No AI illustration match.
+- Recommended archive image: https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-23/p44k910n/shutterstock1984609313.jpg (Shutterstock; licence check; generic).
+
+======================================================================
+SLIDE 6. Interest-rate rise and variable-rate mortgages
+- Title (AR): رفع الفائدة الأخير يرفع أقساط القروض العقارية ذات السعر المتغير
+- Domain / date: thenationalnews.com / 2026-12-24
+- URL: https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/
+- Score 4.00: relevance 4 (mortgage holders, buyers); economic 4 (Central Bank base rate); recency 4 (24 Dec); reliability 4 (TNN quoting Central Bank move).
+- Base rate: 3.9 to 4.15 per cent, effective 10 Dec 2026 (Central Bank, per TNN).
+- Mortgage example (Dh209 a month) is the article's own hypothetical: Dh1.5m over 25 years, 4% to 4.25%.
+- Visual: STAT CHART (209 AED a month). No AI illustration (see note below).
+- AI-label note: the AI illustration (images/ai/hf-cb416c2b.png) was matched but NOT used. The story-size builder does not render the required "AI-generated" label, so the slide was switched to the article's figure to keep the slide label-free.
+- Photo: none.
+- Recommended archive image: none recommended. The only in-article photo is of a commentator (credit Pawan Singh / The National).
+
+======================================================================
+SLIDE 7. Naia Island: AED 11bn sales, plot handovers July 2027
+- Title (AR): Naïa Island يتجاوز 11 مليار درهم مبيعات وتسليم الأراضي في يوليو 2027
+- Domain / date: arabianbusiness.com / 2026-12-23
+- URL: https://www.arabianbusiness.com/real-estate/shamals-naia-island-dubai-surpasses-3bn-in-sales
+- Score 3.85: relevance 4 (plot buyers, Jumeirah coast); economic 4 (AED 11bn sales); recency 4 (23 Dec); reliability 3 (developer claims via AB).
+- Launch price: NO VERIFIED LAUNCH OR PLOT PRICE in the article.
+- Visual: PHOTO, article lead image.
+  - Direct download REFUSED (HTTP 403). Page-capture fallback used per run rules.
+  - Screenshot: Firecrawl page screenshot, viewport 1440x1400. Lead photo box 128,442,852,566 (trimmed 3 px inside edges). Pop-up "Subscribe" banner sits above the photo and was not in the crop.
+  - Capture: capture-photo.js, cropped 852x566, upscaled 2x to 1704x1132. File: photos/slide-07-page-capture.jpg.
+  - Credit line read: none shown for the lead image in the article text or the caption (the caption reads "Infrastructure works are scheduled to begin in Q1 2027.").
+  - FLAG: no credit shown: confirm it is the outlet's own (or developer render) before publishing.
+- Recommended archive image: https://www.arabianbusiness.com/cloud/2026/12/23/Naia-Island-Duba.png (no credit shown; licence check).
+
+======================================================================
+SLIDE 8. DAMAC: AED 15.8bn construction contracts, 8,800+ homes handed over
+- Title (AR): DAMAC تسند عقود بناء بقيمة 15.8 مليار درهم وتسلم أكثر من 8800 وحدة
+- Domain / date: zawya.com / 2026-12-24
+- URL: https://www.zawya.com/en/press-release/companies-news/damac-awards-over-aed-15.8-billion-in-construction-contracts-building-strong-momentum-for-2027-3208356
+- SOURCE NOTE: this is a DAMAC Properties press release on Zawya. It may be sponsored or company-issued content. Not labelled as partner content on the slide (per rule). Flagged here.
+- Score 3.65: relevance 3; economic 4 (AED 15.8bn); recency 4 (24 Dec); reliability 4 (developer release; DLD ranking claim is from the release).
+- Launch price: no launch or unit price in the release (contract values and homes handed over only).
+- Visual: STAT CHART (15.8).
+- Photo: none. The Zawya lead image is a contract-signing photo, not used.
+- Recommended archive image: https://media.zawya.com/prod/images/gm_preview/06529bae2912-damac-signed-aed-16-billion-plus-contract-with-china-energy-for-damac-riverside.jpg (credit: Image Courtesy: DAMAC Properties; licence check).
+
+======================================================================
+SLIDE 9. Mallside, Dubai Hills: handover begins on AED 600m integrated development
+- Title (AR): بدء تسليم Mallside في Dubai Hills ضمن مشروع بـ600 مليون درهم
+- Domain / date: zawya.com / 2026-12-23
+- URL: https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341
+- SOURCE NOTE: Royal Development Holding press release on Zawya. Possibly sponsored or company-issued content. Not labelled on the slide. Flagged here.
+- Score 3.50: relevance 4 (Dubai Hills handover); economic 3 (AED 600m project); recency 4 (23 Dec); reliability 3 (developer release).
+- Launch / unit price: NO VERIFIED UNIT PRICE. Release gives the AED 600m development value only.
+- Visual: PHOTO, article lead image (direct download OK).
+  - Photo source: https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg
+  - Credit line read in article text: "Image Courtesy: Royal Development Holding" (developer-supplied press image). Not printed on the slide.
+  - FLAG: developer-supplied image; confirm licence before publishing.
+- Recommended archive image: the same URL above (developer press image; licence check).
+
+======================================================================
+SLIDE 10. Al Mustaqbal Street, WTC corridor: travel time and capacity
+- Title (AR): طريق Al Mustaqbal يقلص زمن الرحلة ويرفع السعة قرب WTC
+- Domain / date: thenationalnews.com / 2026-12-20
+- URL: https://www.thenationalnews.com/news/uae/2026/12/20/travel-time-to-be-shorter-as-work-advances-on-key-dubai-traffic-route/
+- Score 3.30: relevance 3 (WTC and DIFC corridor); economic 3 (traffic capacity, travel time); recency 3 (20 Dec); reliability 5 (RTA official, via TNN).
+- Figures: 85 per cent complete (RTA); journey time expected to fall about 54 per cent; vehicles per hour 6,600 to 8,800 (expected, both directions). All stated in the article.
+- Visual: CHART, compare (vehicles per hour, expected).
+- Photo: none. The TNN lead image is not story-specific (no credit read).
+- Recommended archive image: https://www.thenationalnews.com/resizer/v2/C3CYCAKS2BHWLDN6ZX5CSGN5A4.png (content not checked; licence check).
+
+======================================================================
+VISUAL MIX
+- Data (chart): 6 (slides 2, 3, 4, 6, 8, 10)
+- Photo (article): 3 (slides 1, 7, 9). Of which: page captures 1 (slide 7), library 0.
+- AI illustration: 0 (see slide 6 note)
+- Placeholder: 1 (slide 5)
+- Library photos (Wikimedia Commons): none used.
+- Generic skyline or stock photos: none used.
+
+ISSUES AND OPEN ITEMS
+1. Photo rights conflict: the repo config (config/authorized-sources.json) still says Getty and Shutterstock photos on these sites are NOT covered. The 2026-12-23 decision (commit 1266d4e, pick.js) and this run's instructions permit agency and stock credits. No agency or stock-credited photo was used in this batch, so the conflict did not affect any slide. Owner to reconcile the config note.
+2. Builder change, applied in this run: the feed builder prints the article photo credit under each photo; the rules say credits never appear on a slide. For this run, the credit text was blanked on the article photos (slides 1, 7, 9). Credit text is kept in stories.json (photo.attribution_on_record) and in this file. Shared builder not edited.
+3. AI label: the story-size builder does not render the "AI-generated" label. The AI illustration was therefore not used. Builder fix needed before AI illustrations are used in story format.
+4. Unverified handover prices: slide 1 (Aldar, The Grounds), slide 7 (Naia Island) and slide 9 (Mallside) carry no verified unit or launch price in their sources. Stated as: no verified price found.
+5. Transactions comparison basis: no same-period-last-year figure from the same DLD source was verified; none quoted (slide 4).
+6. Press releases: slides 8 and 9 are developer press releases on zawya.com. Flagged as possibly sponsored; not labelled on slides.
+7. Rounding: slide 4 title rounds AED 6.96bn to 7 billion. Bullets and chart carry 6.96.
+8. No dollar figures in any story. All figures in AED or as stated in the source.
+9. Combined story (slide 2): four outlets, one story. Primary URL is Gulf News; the other three are listed above.
+10. Rejected candidates (not kept): Emirates Giving Coalition AI medical clinics (GN 25 Dec: not a government entity, mostly abroad, score below 2.5); Abu Dhabi TAMM SME insurance (GN: SME-only); UAE Punch-In procurement (GN: no resident impact); fractional ownership explainer and 2027 outlook pieces (TNN, GN, AB, KT: analysis with no new verified figure).
+
+SOURCE OUTLETS
+- No in-window article hits from: emaratalyoum.com, bloomberg.com, arabnews.com (homepage only), wam.ae (one Dubai Finance page; no real-estate or government item used), dubailand.gov.ae (homepage and e-service pages only; no DLD press release in window).
+- Hits used from: gulfnews.com, arabianbusiness.com, thenationalnews.com, khaleejtimes.com, zawya.com.
+
+FIRECRAWL CREDITS (approximate)
+- Searches: 40 credits (as reported per response; 7 empty-first-pass searches cost 0).
+- Scrapes: about 15 (1 each, plus 1 page screenshot). Total about 55.

@@ -1,0 +1,392 @@
+[
+  {
+    "url": "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-22",
+    "title": "المقيمون والمشترون الأجانب يقودون إطلاق The Grounds لشركة Aldar",
+    "bullets": [
+      "بيعت 1575 وحدة عند الإطلاق بقيمة 5.5 مليار درهم، بعد إضافة وحدات إلى الـ1080 الأولى لتلبية الطلب.",
+      "بلغت المبيعات 3.25 مليار درهم في يوم واحد، وهي أعلى قيمة يومية تسجلها الشركة.",
+      "سبعة وثمانون في المئة من المشترين اشتروا من Aldar للمرة الأولى، وخمسة وثمانون في المئة من المبيعات جاءت من المقيمين المغتربين والمشترين من الخارج."
+    ],
+    "keywords_en": [
+      "the grounds",
+      "aldar",
+      "dubai",
+      "off-plan",
+      "expatriates",
+      "overseas buyers",
+      "sales",
+      "launch"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://www.thenationalnews.com/resizer/v2/523U57VZLRBLLGQY2O7ARZFFQU.jpg?auth=42a7f23d2d341efe89211bc7b6a96e44ff900d01242fc35bf340435c83e9b89a&smart=true&width=1200&height=630",
+    "chart": {
+      "type": "stat",
+      "value": "5.5",
+      "label": "مليار درهم مبيعات إطلاق المشروع",
+      "sub": "1575 وحدة سكنية"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://www.thenationalnews.com/resizer/v2/523U57VZLRBLLGQY2O7ARZFFQU.jpg?auth=42a7f23d2d341efe89211bc7b6a96e44ff900d01242fc35bf340435c83e9b89a&smart=true&width=1200&height=630",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
+      "credit_note": "no credit shown: confirm it is the outlet’s own before publishing",
+      "attribution_on_record": "Photo: thenationalnews.com (lead image; credit line not shown in scraped text)"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "article lead image (manual override)"
+  },
+  {
+    "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+    "domain": "gulfnews.com",
+    "published": "2026-12-25",
+    "title": "إشعار الإخلاء ينخفض إلى ثلاثة أشهر وتسجيل كل عقود الإيجار إلزامي",
+    "bullets": [
+      "يلزم القانون المالك بإخطار المستأجر قبل ثلاثة أشهر على الأقل من موعد الإخلاء، بعد أن كانت المدة اثني عشر شهراً، ما لم يتفق الطرفان على غير ذلك.",
+      "يجب تسجيل كل عقود الإيجار وملاحقها لدى Dubai Land Department، ويُمنح الأطراف ثلاثة أشهر لتسجيل العقود غير المسجلة.",
+      "تنتقل نزاعات الإيجار في دبي إلى مركز فض المنازعات الإيجارية التابع للمجلس القضائي."
+    ],
+    "keywords_en": [
+      "dubai",
+      "rent",
+      "eviction",
+      "landlords",
+      "tenants",
+      "rental disputes",
+      "tenancy registration",
+      "dubai land department"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "مدة إشعار الإخلاء قبل التنفيذ (بالشهور)",
+      "items": [
+        {
+          "name": "قبل القانون",
+          "value": 12,
+          "display": "12"
+        },
+        {
+          "name": "بعد القانون",
+          "value": 3,
+          "display": "3"
+        }
+      ],
+      "unit": "شهر"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-21",
+    "title": "إيجارات العقود الجديدة تنخفض بينما تواصل التجديدات الارتفاع في دبي",
+    "bullets": [
+      "بلغ متوسط إيجار العقود الجديدة 87.39 درهم للقدم المربع في أكتوبر، مقابل 68.63 درهم للتجديدات.",
+      "يقارب الفارق بين العقدين سبعة وعشرين في المئة، وقد لا يبرر تكلفة الانتقال دائماً.",
+      "تراجعت إيجارات العقود الجديدة في نحو ثمانية وسبعين في المئة من المجتمعات المدروسة، ومن المقرر تسليم نحو 131 ألف وحدة سكنية في 2027."
+    ],
+    "keywords_en": [
+      "dubai",
+      "rent",
+      "new contracts",
+      "renewals",
+      "tenants",
+      "rental market",
+      "supply",
+      "2027"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "الإيجار السنوي لشقة 1000 قدم مربع (تقديري)",
+      "items": [
+        {
+          "name": "عقد جديد",
+          "value": 87390,
+          "display": "87,390"
+        },
+        {
+          "name": "تجديد",
+          "value": 68630,
+          "display": "68,630"
+        }
+      ],
+      "unit": "درهم"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.arabianbusiness.com/abnews/dubai-real-estate-sector-recorded-4-5bn-of-transactions-last-week-including-1-7bn-of-gifts",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-20",
+    "title": "المبيعات تتصدر معاملات دبي الأسبوعية بقيمة 7 مليارات درهم",
+    "bullets": [
+      "سجل القطاع العقاري في دبي معاملات بقيمة 16.67 مليار درهم بين 14 و18 ديسمبر، حسب Dubai Land Department.",
+      "شملت 2336 صفقة بيع بقيمة 6.96 مليار درهم، وبلغت الرهون العقارية 3.31 مليار درهم.",
+      "بلغت الهبات 6.38 مليار درهم، وأغلى صفقة كانت شقة في Solaya 4 بـ89.7 مليون درهم."
+    ],
+    "keywords_en": [
+      "dubai",
+      "transactions",
+      "sales",
+      "mortgage",
+      "gifts",
+      "dubai land department",
+      "la mer",
+      "solaya"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "قيمة المعاملات حسب النوع",
+      "items": [
+        {
+          "name": "المبيعات",
+          "value": 6.96,
+          "display": "6.96"
+        },
+        {
+          "name": "الهبات",
+          "value": 6.38,
+          "display": "6.38"
+        },
+        {
+          "name": "الرهون العقارية",
+          "value": 3.31,
+          "display": "3.31"
+        }
+      ],
+      "unit": "مليار درهم"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures (manual override)"
+  },
+  {
+    "url": "https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-23",
+    "title": "Mira: مساعد حكومي بالذكاء الاصطناعي ينجز المعاملات عبر محادثة واحدة",
+    "bullets": [
+      "يحدد Mira الخدمة التي يحتاجها المستخدم من كلامه، ويعرف الجهة المختصة ويرشده خطوة بخطوة دون أن يبحث في عدة مواقع أو تطبيقات.",
+      "يبدأ الإطلاق العام في مارس 2027، ومن المتوقع دمج جميع الخدمات الحكومية في المنصة بنهاية 2027.",
+      "تشمل الخدمات الأولى تجديد جواز السفر وبطاقة الهوية الإماراتية وتصاريح الإقامة وأوراق المواليد الجدد وحجز المواعيد الطبية."
+    ],
+    "keywords_en": [
+      "government services",
+      "ai",
+      "residency",
+      "emirates id",
+      "healthcare",
+      "visa",
+      "dubai"
+    ],
+    "visual_hint": "ai",
+    "photo": null,
+    "visual": "none",
+    "photo_reason": "no chart, photo or AI image available: placeholder (manual)"
+  },
+  {
+    "url": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-24",
+    "title": "رفع الفائدة الأخير يرفع أقساط القروض العقارية ذات السعر المتغير",
+    "bullets": [
+      "رفع المصرف المركزي الإماراتي سعر الفائدة الأساسي ربع نقطة مئوية إلى 4.15 نقطة مئوية، ويسري من 10 ديسمبر.",
+      "قد ترتفع أقساط القروض ذات السعر المتغير عند إعادة التسعير، بينما يستفيد غير المدينين من عوائد ادخار أعلى إن رفعتها البنوك.",
+      "في مثال من المقال: قرض عقاري بقيمة 1.5 مليون درهم لمدة 25 سنة يزيد قسطه نحو 209 دراهم شهرياً عند الانتقال من أربعة إلى أربعة وربع في المئة."
+    ],
+    "keywords_en": [
+      "interest rate",
+      "mortgage",
+      "central bank",
+      "loans",
+      "savings",
+      "dubai",
+      "uae"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "209",
+      "label": "درهم زيادة شهرية في قسط قرض 1.5 مليون درهم",
+      "sub": "مثال توضيحي من المقال"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "stat chart from the article (AI label not rendered on story size, so no AI illustration)"
+  },
+  {
+    "url": "https://www.arabianbusiness.com/real-estate/shamals-naia-island-dubai-surpasses-3bn-in-sales",
+    "domain": "arabianbusiness.com",
+    "published": "2026-12-23",
+    "title": "Naïa Island يتجاوز 11 مليار درهم مبيعات وتسليم الأراضي في يوليو 2027",
+    "bullets": [
+      "بيعت وحدات المشروع منذ إطلاقه في أغسطس 2025 بقيمة تتجاوز 11 مليار درهم، منها نحو 4 مليارات درهم خلال 2026.",
+      "اكتمل ردم الأرض، وتبدأ أعمال البنية التحتية في الربع الأول من 2027.",
+      "تستهدف Shamal Holding تسليم قطع الأراضي للمشترين في يوليو 2027، ويُخطط لافتتاح Cheval Blanc في 2030."
+    ],
+    "keywords_en": [
+      "naia island",
+      "jumeirah",
+      "off-plan",
+      "land plots",
+      "handover",
+      "sales",
+      "dubai"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://www.arabianbusiness.com/cloud/2026/12/23/Naia-Island-Duba.png",
+    "chart": {
+      "type": "compare",
+      "label": "مبيعات Naïa Island (مليار درهم)",
+      "items": [
+        {
+          "name": "منذ الإطلاق",
+          "value": 11,
+          "display": "11"
+        },
+        {
+          "name": "خلال 2026",
+          "value": 4,
+          "display": "نحو 4"
+        }
+      ],
+      "unit": "مليار درهم"
+    },
+    "photo": {
+      "kind": "article",
+      "file": "daily-carousel/2026-12-26/photos/slide-07-page-capture.jpg",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/23/Naia-Island-Duba.png",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json); captured from the article page, upscaled 2x",
+      "article_url": "https://www.arabianbusiness.com/real-estate/shamals-naia-island-dubai-surpasses-3bn-in-sales",
+      "credit_note": "no credit shown: confirm it is the outlet’s own before publishing; page capture of the lead image, upscaled 2x",
+      "attribution_on_record": "Photo: arabianbusiness.com"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "authorised article photo (page capture, upscaled 2x)"
+  },
+  {
+    "url": "https://www.zawya.com/en/press-release/companies-news/damac-awards-over-aed-15.8-billion-in-construction-contracts-building-strong-momentum-for-2027-3208356",
+    "domain": "zawya.com",
+    "published": "2026-12-24",
+    "title": "DAMAC تسند عقود بناء بقيمة 15.8 مليار درهم وتسلم أكثر من 8800 وحدة",
+    "bullets": [
+      "أسندت الشركة عقود بناء بأكثر من 15.8 مليار درهم خلال 2026 لمشاريع منها DAMAC Riverside وDAMAC Islands وDAMAC Lagoons وDAMAC Hills وDAMAC Hills 2.",
+      "من أبرز العقود عقد بأكثر من 1.6 مليار درهم لمشروع DAMAC Riverside، وعقد بأكثر من 600 مليون درهم لأبراج ELO في DAMAC Hills 2.",
+      "تصدرت الشركة السوق الأولية (off-plan) في دبي من حيث قيمة المعاملات خلال 2026، حسب بيانات Dubai Land Department."
+    ],
+    "keywords_en": [
+      "damac",
+      "construction contracts",
+      "handover",
+      "off-plan",
+      "dubai",
+      "developers",
+      "riverside"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "stat",
+      "value": "15.8",
+      "label": "مليار درهم عقود بناء أُسندت خلال 2026",
+      "sub": "أكثر من 8800 وحدة سُلّمت في 2026"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures (manual override)"
+  },
+  {
+    "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+    "domain": "zawya.com",
+    "published": "2026-12-23",
+    "title": "بدء تسليم Mallside في Dubai Hills ضمن مشروع بـ600 مليون درهم",
+    "bullets": [
+      "بدأت Royal Development Holding تسليم الوحدات السكنية في Mallside Residence في موعده المحدد.",
+      "يضم المشروع فندقاً ووحدات سكنية بعلامة Curio Collection by Hilton بإجمالي 249 غرفة ووحدة، ضمن Dubai Hills Estate.",
+      "يتصل المشروع مباشرة بـDubai Hills Mall، وسيفتتح فندق Mallside لاحقاً."
+    ],
+    "keywords_en": [
+      "dubai hills",
+      "mallside",
+      "hotel residences",
+      "handover",
+      "curio collection",
+      "dubai hills mall",
+      "branded residences"
+    ],
+    "visual_hint": "photo",
+    "og_image": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+    "photo_credit": "Image Courtesy: Royal Development Holding",
+    "chart": {
+      "type": "stat",
+      "value": "600",
+      "label": "مليون درهم قيمة التطوير المتكامل",
+      "sub": "إجمالي 249 غرفة ووحدة"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+      "attribution": "",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+      "credit_note": "developer-supplied press image; credit line read in article: confirm licence before publishing",
+      "attribution_on_record": "Image Courtesy: Royal Development Holding"
+    },
+    "visual": "photo",
+    "photo_skip": "photo caption does not match the story topic",
+    "photo_reason": "article lead image (manual override)"
+  },
+  {
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/20/travel-time-to-be-shorter-as-work-advances-on-key-dubai-traffic-route/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-20",
+    "title": "طريق Al Mustaqbal يقلص زمن الرحلة ويرفع السعة قرب WTC",
+    "bullets": [
+      "أنجزت هيئة الطرق والمواصلات (RTA) نحو 85 في المئة من مشروع Al Mustaqbal Street الممتد حتى Financial Centre Street.",
+      "يتضمن المشروع 2000 متر من الجسور والأنفاق، ومسار دراجات بطول 4.5 كيلومتر.",
+      "من المتوقع أن تنخفض مدة الرحلة في المنطقة بنحو خمسة وخمسين في المئة بعد اكتمال المشروع."
+    ],
+    "keywords_en": [
+      "dubai",
+      "roads",
+      "infrastructure",
+      "traffic",
+      "world trade centre",
+      "dubai international financial centre",
+      "transport"
+    ],
+    "visual_hint": "data",
+    "chart": {
+      "type": "compare",
+      "label": "عدد المركبات في الساعة بالاتجاهين (متوقع)",
+      "items": [
+        {
+          "name": "قبل المشروع",
+          "value": 6600,
+          "display": "6600"
+        },
+        {
+          "name": "بعد المشروع",
+          "value": 8800,
+          "display": "8800"
+        }
+      ],
+      "unit": "مركبة"
+    },
+    "photo": null,
+    "visual": "data",
+    "photo_reason": "chart from the article figures"
+  }
+]

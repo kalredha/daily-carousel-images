@@ -1,0 +1,153 @@
+[
+  {
+    "slide": 1,
+    "png": "01-aldar-home-sales-dubai-project.png",
+    "article_url": "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://www.thenationalnews.com/resizer/v2/523U57VZLRBLLGQY2O7ARZFFQU.jpg?auth=42a7f23d2d341efe89211bc7b6a96e44ff900d01242fc35bf340435c83e9b89a&smart=true&width=1200&height=630",
+      "sha256": "baed8a16ec6ccca7e53a3bbc1206ddca3aa42563ce7feb93fef5431917e0ab99",
+      "bytes": 176626,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 2,
+    "png": "02-sheikh-mohammed-issues-new-laws-governing-dubai-re.png",
+    "article_url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.9
+  },
+  {
+    "slide": 3,
+    "png": "03-dubai-rents-fall-new-tenants-2027.png",
+    "article_url": "https://www.arabianbusiness.com/real-estate/dubai-rents-fall-new-tenants-2027",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 4,
+    "png": "04-dubai-real-estate-sector-recorded-4-5bn-of-transac.png",
+    "article_url": "https://www.arabianbusiness.com/abnews/dubai-real-estate-sector-recorded-4-5bn-of-transactions-last-week-including-1-7bn-of-gifts",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 5,
+    "png": "05-meet-mira-the-uaes-new-ai-powered-government-era.png",
+    "article_url": "https://www.khaleejtimes.com/business-technology-review/meet-mira-the-uaes-new-ai-powered-government-era",
+    "photo": null,
+    "visual": "placeholder",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": true,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 6,
+    "png": "06-what-uaes-latest-interest-rate-rise-means-for-mort.png",
+    "article_url": "https://www.thenationalnews.com/business/money/2026/12/24/what-uaes-latest-interest-rate-rise-means-for-mortgages-savings-and-business/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 7,
+    "png": "07-shamals-naia-island-dubai-surpasses-3bn-in-sales.png",
+    "article_url": "https://www.arabianbusiness.com/real-estate/shamals-naia-island-dubai-surpasses-3bn-in-sales",
+    "photo": {
+      "id": null,
+      "file": "daily-carousel/2026-12-26/photos/slide-07-page-capture.jpg",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/23/Naia-Island-Duba.png",
+      "sha256": "b705be5cd9e22785073b70540fc8b25c47337484c098cb0e4f67f9f10a9fc8c2",
+      "bytes": 450320,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 8,
+    "png": "08-damac-awards-over-aed-15-8-billion-in-construction.png",
+    "article_url": "https://www.zawya.com/en/press-release/companies-news/damac-awards-over-aed-15.8-billion-in-construction-contracts-building-strong-momentum-for-2027-3208356",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.9
+  },
+  {
+    "slide": 9,
+    "png": "09-royal-development-holding-begins-handover-at-aed-6.png",
+    "article_url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-begins-handover-at-aed-600mln-mallside-hotel-residence-curio-collection-by-hilton-in-dubai-hills-3145341",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://media.zawya.com/prod/images/gm_preview/d608845a2eac-royal-development-holding-begins-handover-at-aed-600-million-mallside-hotel-res.jpg",
+      "sha256": "199abecd7cdc7f8cc32a0584f955c81a995783a16f6f1a3aef1754e737d83959",
+      "bytes": 92118,
+      "attribution": ""
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 10,
+    "png": "10-travel-time-to-be-shorter-as-work-advances-on-key-.png",
+    "article_url": "https://www.thenationalnews.com/news/uae/2026/12/20/travel-time-to-be-shorter-as-work-advances-on-key-dubai-traffic-route/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  }
+]
