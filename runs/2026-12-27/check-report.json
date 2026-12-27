@@ -1,0 +1,53 @@
+{
+  "runDate": "2026-12-27",
+  "stories": [
+    {
+      "index": 1,
+      "title": "دبي تختصر إشعار الإخلاء من اثني عشر شهرًا إلى ثلاثة أشهر",
+      "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "7",
+          "detail": "\"7\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "خط المترو الأزرق سيخدم تسعة أحياء رئيسية في دبي",
+      "url": "https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 3,
+      "title": "يتجه مشترو دبي إلى قدرة الاقتراض لا القسط الشهري في 2027",
+      "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 4,
+      "title": "حدائق جديدة تقرب المساحات الخضراء من سكان الخوانيج",
+      "url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "1",
+          "detail": "\"1\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    }
+  ],
+  "kept": 4,
+  "dropped": 0,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

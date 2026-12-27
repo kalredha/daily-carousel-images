@@ -1,0 +1,237 @@
+[
+  {
+    "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+    "domain": "gulfnews.com",
+    "published": "2026-12-25",
+    "title": "دبي تختصر إشعار الإخلاء من اثني عشر شهرًا إلى ثلاثة أشهر",
+    "bullets": [
+      "يجب على المالك إخطار المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل من موعد الإخلاء، بعد أن كانت المدة اثني عشر شهرًا، ما لم يتفق الطرفان على خلاف ذلك.",
+      "يجب تسجيل كل عقود الإيجار وملاحقها لدى Dubai Land Department، ولا تُقبل المطالبات المالية الناشئة عن عقد غير مسجل.",
+      "تراجع متوسط الإيجارات السكنية في دبي بنسبة -7% على أساس سنوي في الربع الثالث من 2026، وفق تقرير CBRE."
+    ],
+    "keywords_en": [
+      "rental law",
+      "eviction notice",
+      "tenants",
+      "landlords",
+      "dubai land department",
+      "rent decline"
+    ],
+    "update": true,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.thenationalnews.com/business/property/2026/12/25/dubai-landlords-three-month-rent-eviction-notice/",
+        "domain": "thenationalnews.com",
+        "file": "01.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/business/landlords-must-give-tenants-three-month-eviction-notice-under-new-dubai-law",
+        "domain": "arabianbusiness.com",
+        "file": "02.md"
+      },
+      {
+        "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+        "domain": "gulfnews.com",
+        "file": "03.md"
+      },
+      {
+        "url": "https://gulfbusiness.com/en/2026/dubai/dubai-new-rental-laws-eviction-notice-landlords-tenant/",
+        "domain": "gulfbusiness.com",
+        "file": "04.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices",
+        "domain": "khaleejtimes.com",
+        "file": "05.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/business/what-the-shorter-property-eviction-rules-mean-for-dubai-tenants-and-landlords",
+        "domain": "arabianbusiness.com",
+        "file": "06.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "compare",
+      "label": "مدة إشعار الإخلاء بالأشهر",
+      "items": [
+        {
+          "name": "قبل القانون الجديد",
+          "value": 12,
+          "display": "12"
+        },
+        {
+          "name": "بعد القانون الجديد",
+          "value": 3,
+          "display": "3"
+        }
+      ],
+      "unit": "الحد الأدنى للإشعار قبل موعد الإخلاء"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through",
+    "domain": "wam.ae",
+    "published": "2026-12-26",
+    "title": "خط المترو الأزرق سيخدم تسعة أحياء رئيسية في دبي",
+    "bullets": [
+      "وافقت دبي على خط المترو الذهبي بطول 42 كيلومترًا و18 محطة، ومن المقرر افتتاحه في سبتمبر 2032.",
+      "بدأت أعمال الحفر النفقي الرئيسية لخط المترو الأزرق بطول 30 كيلومترًا و14 محطة، تخدم تسعة أحياء رئيسية.",
+      "أقرت دبي مشروع الممر الرابع الجديد بطول نحو 80 كيلومترًا، ويضم 72 جسرًا و17 نفقًا لتحسين النقل والربط بين الإمارات."
+    ],
+    "keywords_en": [
+      "dubai metro",
+      "blue line",
+      "gold line",
+      "new fourth corridor",
+      "infrastructure",
+      "transport"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through",
+        "domain": "wam.ae",
+        "file": "07.md"
+      },
+      {
+        "url": "https://gulfnews.com/uae/government/sheikh-mohammeds-2026-the-billion-dirham-projects-shaping-dubais-future-1.500792934",
+        "domain": "gulfnews.com",
+        "file": "08.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": {
+      "type": "data",
+      "kind": null,
+      "source_domain": null,
+      "credit_read": null,
+      "credit_on_slide": false,
+      "license": null,
+      "place_confirmed": false
+    },
+    "chart": {
+      "type": "compare",
+      "label": "تكلفة خطوط المترو بالمليار درهم",
+      "items": [
+        {
+          "name": "خط المترو الذهبي",
+          "value": 34,
+          "display": "34"
+        },
+        {
+          "name": "خط المترو الأزرق",
+          "value": 20.5,
+          "display": "20.5"
+        }
+      ],
+      "unit": "مليار درهم"
+    },
+    "photo_reason": "chart: library photo commons-87408619 is CC BY 2.0 and is not used",
+    "photo_skip": null
+  },
+  {
+    "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-25",
+    "title": "يتجه مشترو دبي إلى قدرة الاقتراض لا القسط الشهري في 2027",
+    "bullets": [
+      "تتوقع betterhomes أن يركز المشترون على ما يستطيعون اقتراضه لا على القسط الشهري وحده، إذ بلغ التمويل العقاري ستة وخمسين في المئة من مبيعاتها السكنية في الربع الثالث من 2026.",
+      "من المقرر تسليم نحو 136,815 وحدة في دبي خلال 2027، منها واحد وتسعون في المئة شقق، لكن betterhomes تتوقع تسليم 50,000 إلى 60,000 وحدة فقط مع تأجيل مواعيد الإنجاز.",
+      "ارتفعت تسجيلات الإيجار الحر إلى 384,954 خلال أول 11 شهرًا من 2026، بنسبة +6.5% عن الفترة نفسها من العام السابق."
+    ],
+    "keywords_en": [
+      "mortgage",
+      "2027 outlook",
+      "dubai property",
+      "handovers",
+      "rental registrations",
+      "betterhomes"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+        "domain": "khaleejtimes.com",
+        "file": "16.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/real-estate/dubai-property-market-outlook-2027",
+        "domain": "arabianbusiness.com",
+        "file": "17.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/business/what-the-shorter-property-eviction-rules-mean-for-dubai-tenants-and-landlords",
+        "domain": "arabianbusiness.com",
+        "file": "06.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "136,815",
+      "label": "وحدة سكنية مقرر تسليمها في دبي خلال 2027",
+      "sub": "تتوقع betterhomes تسليم 50,000 إلى 60,000 وحدة فقط"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+    "domain": "gulfnews.com",
+    "published": "2026-12-21",
+    "title": "حدائق جديدة تقرب المساحات الخضراء من سكان الخوانيج",
+    "bullets": [
+      "افتتحت بلدية دبي سبع حدائق مجتمعية في الخوانيج 1 و2 بمساحة إجمالية 33,000 متر مربع.",
+      "تضم الحدائق 15 منطقة للعب الأطفال، و1.8 كيلومتر من مسارات المشي والجري، وست مناطق لياقة خارجية، وملعب كرة قدم، وقاعة متعددة الأغراض.",
+      "أصبح في الخوانيج 12 حديقة تخدم نحو 23,000 مقيم، ومن المقرر افتتاح حديقة أخرى في 2027."
+    ],
+    "keywords_en": [
+      "al khawaneej",
+      "community parks",
+      "dubai municipality",
+      "residents",
+      "green spaces"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+        "domain": "gulfnews.com",
+        "file": "15.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/uae/dubai-opens-7-new-community-parks-in-al-khawaneej-with-15-play-areas-jogging-tracks",
+        "domain": "khaleejtimes.com",
+        "file": "21.md"
+      },
+      {
+        "url": "https://gulfbusiness.com/2026/dubai/dubais-al-khawaneej-gets-a-green-makeover-7-new-parks-open-with-another-coming-in-2027/",
+        "domain": "gulfbusiness.com",
+        "file": "23.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "7",
+      "label": "حدائق مجتمعية جديدة في الخوانيج",
+      "sub": "مساحتها الإجمالية 33,000 متر مربع"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  }
+]

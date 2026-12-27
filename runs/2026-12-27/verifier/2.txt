@@ -1,0 +1,14 @@
+TITLE CLAIM: خط المترو الأزرق سيخدم تسعة أحياء رئيسية في دبي
+STATUS: STATED  EVIDENCE: the 30-kilometre Blue Line, which will feature 14 stations serving nine major districts [07.md]
+BULLET 1 CLAIM: وافقت دبي على خط المترو الذهبي بطول 42 كيلومترًا و18 محطة، ومن المقرر افتتاحه في سبتمبر 2032.
+STATUS: STATED  EVIDENCE: approved the 42-kilometre Dubai Metro Gold Line with 18 stations [07.md] | scheduled to open in September 2032 [08.md]
+BULLET 2 CLAIM: بدأت أعمال الحفر النفقي الرئيسية لخط المترو الأزرق بطول 30 كيلومترًا و14 محطة، تخدم تسعة أحياء رئيسية.
+STATUS: STATED  EVIDENCE: began major tunnelling works on the 30-kilometre Blue Line, which will feature 14 stations serving nine major districts [07.md]
+BULLET 3 CLAIM: أقرت دبي مشروع الممر الرابع الجديد بطول نحو 80 كيلومترًا، ويضم 72 جسرًا و17 نفقًا لتحسين النقل والربط بين الإمارات.
+STATUS: STATED  EVIDENCE: approved its New Fourth Corridor project, stretching about 80 kilometres and featuring 72 bridges and 17 tunnels to improve transport, logistics and inter-emirate connectivity [07.md]
+CHART 34 CLAIM: 34 (Gold Line cost, Dh34 billion)
+STATUS: STATED  EVIDENCE: approved the Dh34 billion Dubai Metro Gold Line [08.md]
+CHART 20.5 CLAIM: 20.5 (Blue Line cost, Dh20.5 billion)
+STATUS: STATED  EVIDENCE: He also inaugurated the main tunnelling works for the Dh20.5 billion Dubai Metro Blue Line [08.md]
+VERDICT: PASS
+NOT FOUND: 0  DERIVED: 0

@@ -1,0 +1,10 @@
+TITLE CLAIM: حدائق جديدة تقرب المساحات الخضراء من سكان الخوانيج
+STATUS: STATED  EVIDENCE: bring more green spaces and recreational facilities closer to residents [15.md]
+BULLET 1 CLAIM: افتتحت بلدية دبي سبع حدائق مجتمعية في الخوانيج 1 و2 بمساحة إجمالية 33,000 متر مربع.
+STATUS: STATED  EVIDENCE: Dubai Municipality has opened seven new community parks in Al Khawaneej 1 and 2, covering a combined area of 33,000 square metres [15.md]
+BULLET 2 CLAIM: تضم الحدائق 15 منطقة للعب الأطفال، و1.8 كيلومتر من مسارات المشي والجري، وست مناطق لياقة خارجية، وملعب كرة قدم، وقاعة متعددة الأغراض.
+STATUS: STATED  EVIDENCE: The parks feature 15 children's play areas, 1.8 kilometres of walking and jogging tracks, six outdoor fitness areas, a football pitch and a multipurpose hall. [15.md]
+BULLET 3 CLAIM: أصبح في الخوانيج 12 حديقة تخدم نحو 23,000 مقيم، ومن المقرر افتتاح حديقة أخرى في 2027.
+STATUS: STATED  EVIDENCE: With the latest openings, Al Khawaneej now has 12 parks serving around 23,000 residents. Another community park is expected to open in 2027 [15.md]
+VERDICT: PASS
+NOT FOUND: 0  DERIVED: 0

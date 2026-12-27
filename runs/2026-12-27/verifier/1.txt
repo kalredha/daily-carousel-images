@@ -1,0 +1,10 @@
+TITLE CLAIM: دبي تختصر إشعار الإخلاء من اثني عشر شهرًا إلى ثلاثة أشهر
+STATUS: STATED  EVIDENCE: Prior to the new law, landlords were required to give tenants 12 months notice before eviction for reasons such as personal use, selling the unit, demolition or reconstruction and major renovation. | Landlords must notify tenants of the reasons for eviction at least three months before the scheduled eviction date, unless otherwise agreed by both parties. [02.md]
+BULLET 1 CLAIM: يجب على المالك إخطار المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل من موعد الإخلاء، بعد أن كانت المدة اثني عشر شهرًا، ما لم يتفق الطرفان على خلاف ذلك.
+STATUS: STATED  EVIDENCE: Landlords must notify tenants of the reasons for eviction at least three months before the scheduled eviction date, unless otherwise agreed by both parties. | Prior to the new law, landlords were required to give tenants 12 months notice before eviction ... [02.md]
+BULLET 2 CLAIM: يجب تسجيل كل عقود الإيجار وملاحقها لدى Dubai Land Department، ولا تُقبل المطالبات المالية الناشئة عن عقد غير مسجل.
+STATUS: STATED  EVIDENCE: All tenancy contracts, including any annexes and amendments, must be registered with the Dubai Land Department, the statement said. | Claims for payments or compensation arising from unregistered tenancy contracts are not permitted, it added. [02.md]
+BULLET 3 CLAIM: تراجع متوسط الإيجارات السكنية في دبي بنسبة -7% على أساس سنوي في الربع الثالث من 2026، وفق تقرير CBRE.
+STATUS: STATED  EVIDENCE: Average residential rents in Dubai declined 7 per cent year-on-year during the third quarter of 2026 across all properties, it said. | CBRE said in its UAE Real Estate Market Review Q3 2026 report. [06.md]
+VERDICT: PASS
+NOT FOUND: 0  DERIVED: 0

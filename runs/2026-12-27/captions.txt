@@ -1,0 +1,98 @@
+@khaled.estates daily carousel, run date 2026-12-27 (Dubai). DRAFT ONLY. Nothing posted. No images generated.
+
+TIME WINDOW
+12/20/2026 to 12/27/2026 (Dubai time), last 7 days. Firecrawl search with the cdr window; the outlet-domain filter returned nothing, so the search was re-run with news and web sources and filtered by hand to the listed outlets.
+
+STORIES (ranked)
+
+1. دبي تختصر إشعار الإخلاء من اثني عشر شهرًا إلى ثلاثة أشهر
+   Source domain: gulfnews.com
+   URL: https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995
+   Published: 2026-12-25
+   Score: 4.65. Direct effect on tenants and landlords; government regulation; dated within the window. Score is editorial judgment, not a formula output.
+   Repeat status: UPDATE. This URL is in the repeat history (2026-12-26). New figures not in that history entry: notice period cut from 12 months to 3 months; CBRE rent decline of -7% year on year; single-judge threshold of Dh100,000; Law No. 25 effective 1 January 2027. Source 06 (arabianbusiness) gives the +6.5% figure, which is noted below.
+   Visual: chart (comparison bars, 12 vs 3 months). No photo.
+   Figures to check: the -7% CBRE figure and the Dh100,000 threshold come from the listed sources. The +6.5% figure appears in Arabian Business and Khaleej Times. Gate WARN example_figure on "7" (source 06, "7 per cent" is a stated fact). Please confirm.
+
+2. خط المترو الأزرق سيخدم تسعة أحياء رئيسية في دبي
+   Source domain: wam.ae
+   URL: https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through
+   Published: 2026-12-26
+   Score: 3.8. Transport infrastructure with footfall and property impact; official source (WAM) plus Gulf News. Score is editorial judgment.
+   Visual: chart (comparison bars, Gold Line Dh34bn vs Blue Line Dh20.5bn). No photo.
+   Single-source figures: Dh34bn (Gold Line), Dh20.5bn (Blue Line), and the September 2032 Gold Line date come from Gulf News only (source 08). WAM (source 07) does not state them.
+   Photo note: pick.js assigned a library photo (commons-87408619, CC BY 2.0). Not used, per the CC BY rule. The slide uses the chart.
+   Title correction: the first draft said "two new metro lines". The verifier failed it because WAM names only the Blue Line for nine districts. Title changed to the Blue Line wording. Re-verified: PASS.
+
+3. يتجه مشترو دبي إلى قدرة الاقتراض لا القسط الشهري في 2027
+   Source domain: khaleejtimes.com
+   URL: https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027
+   Published: 2026-12-25
+   Score: 3.85. Buyer affordability and 2027 supply outlook; outlook piece from the window. Score is editorial judgment.
+   Repeat status: not a repeat. Mira and the Gulf News 2027 delivery item were blocked as repeats (see below).
+   Visual: stat tile "136,815" (units scheduled for delivery in Dubai in 2027), sub-line betterhomes forecast of 50,000 to 60,000 units.
+   Figures: 136,815 and the 56% share appear in Khaleej Times and Arabian Business (source 17). The 50,000 to 60,000 forecast is betterhomes' own estimate and is labelled as a forecast on the slide. Treat as a single-developer/consultancy figure; the betterhomes outlook counts as one source.
+   Title correction: the first draft said affordability "will decide" the market. The verifier failed it as overstated certainty. Changed to "is moving toward" wording. Re-verified: PASS.
+
+4. حدائق جديدة تقرب المساحات الخضراء من سكان الخوانيج
+   Source domain: gulfnews.com
+   URL: https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481
+   Published: 2026-12-21
+   Score: 2.95. Quality-of-life impact for residents of Al Khawaneej; dated 21 December, inside the window. Lowest score kept. Score is editorial judgment.
+   Visual: stat tile "7" (new community parks in Al Khawaneej), sub-line 33,000 sq m total.
+   Gate WARN example_figure on "1" (names "Al Khawaneej 1 and 2"). Checked as stated names, not a figure.
+   Sources: Gulf News, Khaleej Times, Gulf Business (three listed outlets; all three agree on seven parks).
+
+PHOTOS AND CREDITS
+- Article photos retrieved: 0. The scrape metadata returned no lead image (ogImage) for any of the four stories, so every slide uses a chart. Page capture was not attempted; the prompt triggers it only for a download failure.
+- Library photos used: 0. The only library candidate (metro story) is CC BY and excluded.
+- AI illustrations used: 0.
+- Placeholders: 0.
+- Photo credit lines on slides: none (policy).
+
+ARCHIVE IMAGE (one recommended per story)
+No verified permitted image was found in the run. Recommended for manual sourcing:
+1. Rental law: use a licensed or agency photo of a Dubai residential building; not a skyline (policy).
+2. Metro: a licensed photo of the Dubai Metro Blue Line station or route, only if the article or agency names the place.
+3. Market outlook: a licensed photo of a Dubai residential handover or construction site.
+4. Parks: a licensed photo of the Al Khawaneej community park, only if the source names it.
+Each must be checked for CC BY status before use. None was verified in this run.
+
+UNVERIFIED PRICES AND BASES
+- No handover or launch price was in the kept stories. No "no verified price" line is needed.
+- No year-to-date vs full-year comparison is shown. The Arabian Business weekly transaction figure (AED 16.67bn total, AED 6.96bn sales, 2,336 sales, 14 to 18 December) was not used: it is a repeat and has no same-period-last-year comparison in the listed sources.
+
+SINGLE-SOURCE FIGURES
+- Story 2: Dh34bn, Dh20.5bn, September 2032 (Gulf News only).
+- Story 3: 50,000 to 60,000 betterhomes forecast (single consultancy estimate).
+- Story 1: the Dh100,000 single-judge threshold and the 1 January 2027 effective date (listed outlets agree, but no official source was scraped).
+
+EXCLUDED CANDIDATES
+Repeats (already in the 12-24, 12-25 or 12-26 ledger, no new development):
+- Dubai rents falling (Arabian Business, 3 prior entries)
+- Mira (Khaleej Times, 2 prior entries)
+- Gulf News 2027 delivery (1 prior entry)
+- Arabian Business weekly transactions (1 prior entry)
+- DAMAC Dh15.8bn (Gulf News; same news as a Zawya press release already in the history)
+Out of window:
+- Dubai Land Department Q1 2026 rental release (dated 19 April 2026)
+Fewer than two listed outlets (minimum-source rule):
+- IRTH / Rove Managed Living (Gulf Business only)
+- American buyers in Dubai (Khaleej Times only)
+- Fractional ownership explainer (The National only)
+Not used:
+- Articles from outlets outside the listed set (for example emirates247, gulftoday, timeoutdubai, tradearabia) were not used.
+
+VERIFIER HISTORY
+Pass 1: FAIL on story 2 title (conflated two metro lines) and story 3 title (overstated certainty). Both were fixed in the writer pass. Pass 2 on final text: PASS for all 4 (no NOT FOUND or DERIVED lines).
+Note: the verifier was run by the same agent that wrote the stories. It was not a separate agent.
+
+GATE
+Kept 4 of 4. Dropped 0. Gate exit 0. Repeat-blocked: 5 (see above).
+
+FIRECRAWL CREDITS
+Approximate. The searches and scrapes reported creditsUsed values; the total was not tracked precisely in this run.
+
+SOURCES WITH NO RESULTS
+- Domain-filtered news searches (includeDomains with the listed outlets) returned nothing; the fallback unfiltered search was used.
+- WAM parks page (c3ui55a) returned navigation only and was discarded.

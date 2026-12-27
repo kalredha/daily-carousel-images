@@ -1,0 +1,62 @@
+[
+  {
+    "slide": 1,
+    "png": "01-sheikh-mohammed-issues-new-laws-governing-dubai-re.png",
+    "article_url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.75
+  },
+  {
+    "slide": 2,
+    "png": "02-17leo9a-uae-advances-national-development-through.png",
+    "article_url": "https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": {
+      "type": "data",
+      "kind": null,
+      "source_domain": null,
+      "credit_read": null,
+      "credit_on_slide": false,
+      "license": null,
+      "place_confirmed": false
+    },
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 3,
+    "png": "03-dubai-property-market-key-trends-real-estate-2027.png",
+    "article_url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.7
+  },
+  {
+    "slide": 4,
+    "png": "04-dubai-adds-seven-new-parks-to-al-khawaneej-neighbo.png",
+    "article_url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.8
+  }
+]

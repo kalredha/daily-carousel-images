@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-27",
+  "summary": {
+    "candidates": 4,
+    "kept": 4,
+    "dropped": 0,
+    "photo_ok": 0,
+    "photo_failed": 0,
+    "portrayed_as_photo": 0,
+    "charts": 4,
+    "placeholders": 0,
+    "reasons": {
+      "no_lead_image": 4
+    }
+  },
+  "rows": [
+    {
+      "id": "2026-12-27-S01",
+      "rank": 1,
+      "title": "دبي تختصر إشعار الإخلاء من اثني عشر شهرًا إلى ثلاثة أشهر",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-27-S02",
+      "rank": 2,
+      "title": "خط المترو الأزرق سيخدم تسعة أحياء رئيسية في دبي",
+      "domain": "wam.ae",
+      "url": "https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart: library photo commons-87408619 is CC BY 2.0 and is not used",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-27-S03",
+      "rank": 3,
+      "title": "يتجه مشترو دبي إلى قدرة الاقتراض لا القسط الشهري في 2027",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-27-S04",
+      "rank": 4,
+      "title": "حدائق جديدة تقرب المساحات الخضراء من سكان الخوانيج",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/environment/dubai-adds-seven-new-parks-to-al-khawaneej-neighbourhoods-1.500790481",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    }
+  ]
+}
