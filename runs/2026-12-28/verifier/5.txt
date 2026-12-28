@@ -1,0 +1,13 @@
+CLAIM: "جسور أبوظبي بقيمة 872 مليون درهم تفتح في 2027" (title)
+STATUS: STATED
+EVIDENCE: "Abu Dhabi to open Dh872 million bridge network linking two islands in 2027" (08.md)
+CLAIM: "تضم شبكة جزيرتي رمحان وجبيل سبعة جسور وثلاثة أنفاق ومقاطعاً رئيسياً يربطها بشارع خليفة بن زايد السريع (E12)، بتكلفة Dh872 مليون." (bullet 1)
+STATUS: STATED
+EVIDENCE: "The development comprises seven bridges, three tunnels and a major interchange connecting Ramhan and Jubail islands with Sheikh Khalifa bin Zayed Highway (E12)." (08.md)
+CLAIM: "أعلنت دائرة البلديات والنقل في أكتوبر 2026 أن شبكة جسور جزيرة رمحان تُفتتح في الربع الثاني من 2027." (bullet 2)
+STATUS: STATED
+EVIDENCE: "Abu Dhabi's Department of Municipalities and Transport (DMT) announced in October 2026 that the Ramhan Island bridge network is scheduled to open in the second quarter of 2027." (08.md)
+CLAIM: "صُممت الشبكة لزيادة سعة الطرق وتحسين انسيابية المرور." (bullet 3)
+STATUS: STATED
+EVIDENCE: "designed to increase road capacity and improve traffic flow" (08.md)
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,74 @@
+{
+  "runDate": "2026-12-28",
+  "stories": [
+    {
+      "index": 1,
+      "title": "دبي: إشعار إخلاء ثلاثة أشهر وقضاء متخصص للإيجارات",
+      "url": "https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares rental law, eviction notice, dubai land department with https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995 (2026-12-27)"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "DAMAC تتعاقد على 15.8 مليار درهم وتخطط لـ55,000 وحدة",
+      "url": "https://www.khaleejtimes.com/business/property/damac-homes-2027-pipeline-construction-contracts-top-dh158-billion-2026",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 3,
+      "title": "فنادق الإمارات تحقق 12.5 مليار درهم في حملة الشتاء",
+      "url": "https://www.zawya.com/en/economy/uae-records-3.4bln-in-hotel-revenues-targets-40-mln-guests-by-2031-3085690",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "سعة شارع الصفا تتضاعف عند اكتمال النفق الجديد",
+      "url": "https://gulfnews.com/uae/transport/dubai-traffic-diversions-in-place-on-al-wasl-road-as-new-tunnel-construction-begins-1.500794754",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "جسور أبوظبي بقيمة 872 مليون درهم تفتح في 2027",
+      "url": "https://gulfnews.com/living-in-uae/ask-us/uae-megaprojects-2027-major-projects-opening-completion-1.500791385",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    }
+  ],
+  "kept": 2,
+  "dropped": 3,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

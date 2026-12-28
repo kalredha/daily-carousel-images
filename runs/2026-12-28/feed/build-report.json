@@ -1,0 +1,42 @@
+[
+  {
+    "slide": 1,
+    "png": "01-dubai-new-tenancy-law-landlords-tenants-legal-expe.png",
+    "article_url": "https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/65f31f3f-6989-4be6-b03d-e4117fce8f08-org.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=115,0,971,647",
+      "sha256": "2bbe5f5cba3fd00f31320b3575b4a8d9b1b3f7a165ff990766d416ab7641c59c",
+      "bytes": 21598,
+      "attribution": null
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.95
+  },
+  {
+    "slide": 2,
+    "png": "02-damac-homes-2027-pipeline-construction-contracts-t.png",
+    "article_url": "https://www.khaleejtimes.com/business/property/damac-homes-2027-pipeline-construction-contracts-top-dh158-billion-2026",
+    "photo": {
+      "id": null,
+      "file": null,
+      "url": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/cy916fPmVhBZ-yvs86lnEoDEv6g.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,2248,1499",
+      "sha256": "90306555bd8ff5b1ef0b004302de02e64481fcaa9d99bafb4ac31da16262a52e",
+      "bytes": 83934,
+      "attribution": null
+    },
+    "visual": "photo",
+    "fallback_from": null,
+    "chart": null,
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-28",
+  "summary": {
+    "candidates": 5,
+    "kept": 2,
+    "dropped": 3,
+    "photo_ok": 2,
+    "photo_failed": 0,
+    "portrayed_as_photo": 2,
+    "charts": 0,
+    "placeholders": 0,
+    "reasons": {
+      "dropped_by_gate": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "2026-12-28-S01",
+      "rank": 1,
+      "title": "دبي: إشعار إخلاء ثلاثة أشهر وقضاء متخصص للإيجارات",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/65f31f3f-6989-4be6-b03d-e4117fce8f08-org.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=115,0,971,647",
+      "photo_reason": "lead image fallback (caption not checked)",
+      "retrieval": "ok",
+      "portrayed": "yes",
+      "visual_shown": "photo",
+      "reason_code": null,
+      "reason": "Photo retrieved and shown: lead image fallback (caption not checked)",
+      "remedy": null,
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-28-S02",
+      "rank": 2,
+      "title": "DAMAC تتعاقد على 15.8 مليار درهم وتخطط لـ55,000 وحدة",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/property/damac-homes-2027-pipeline-construction-contracts-top-dh158-billion-2026",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/cy916fPmVhBZ-yvs86lnEoDEv6g.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,2248,1499",
+      "photo_reason": "lead image fallback (caption not checked)",
+      "retrieval": "ok",
+      "portrayed": "yes",
+      "visual_shown": "photo",
+      "reason_code": null,
+      "reason": "Photo retrieved and shown: lead image fallback (caption not checked)",
+      "remedy": null,
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-28-S03",
+      "rank": 3,
+      "title": "فنادق الإمارات تحقق 12.5 مليار درهم في حملة الشتاء",
+      "domain": "zawya.com",
+      "url": "https://www.zawya.com/en/economy/uae-records-3.4bln-in-hotel-revenues-targets-40-mln-guests-by-2031-3085690",
+      "gate": "dropped",
+      "gate_codes": [
+        "too_few_sources"
+      ],
+      "candidate_photo": null,
+      "photo_reason": "matched topic airport (score 2)",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: too_few_sources",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-28-S04",
+      "rank": 4,
+      "title": "سعة شارع الصفا تتضاعف عند اكتمال النفق الجديد",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/transport/dubai-traffic-diversions-in-place-on-al-wasl-road-as-new-tunnel-construction-begins-1.500794754",
+      "gate": "dropped",
+      "gate_codes": [
+        "too_few_sources"
+      ],
+      "candidate_photo": "https://media.assettype.com/gulfnews%2F2026-12-24%2F5zbb0xmz%2Fbanner-en.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "photo_reason": "lead image fallback (caption not checked)",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: too_few_sources",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-28-S05",
+      "rank": 5,
+      "title": "جسور أبوظبي بقيمة 872 مليون درهم تفتح في 2027",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/living-in-uae/ask-us/uae-megaprojects-2027-major-projects-opening-completion-1.500791385",
+      "gate": "dropped",
+      "gate_codes": [
+        "too_few_sources"
+      ],
+      "candidate_photo": null,
+      "photo_reason": "no chart, photo or AI image available: placeholder",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: too_few_sources",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    }
+  ]
+}

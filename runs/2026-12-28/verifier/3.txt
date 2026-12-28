@@ -1,0 +1,13 @@
+CLAIM: "فنادق الإمارات تحقق 12.5 مليار درهم في حملة الشتاء" (title)
+STATUS: STATED
+EVIDENCE: "the sixth World's Coolest Winter campaign generating AED12.5 billion ($3.4 billion) in hotel revenues" (06.md)
+CLAIM: "حققت حملة الشتاء السادسة إيرادات فنادق بلغت 12.5 مليار درهم، واستقبلت نحو خمسة ملايين ضيف." (bullet 1)
+STATUS: STATED
+EVIDENCE: "generating AED12.5 billion ($3.4 billion) in hotel revenues, attracting around five million guests" (06.md)
+CLAIM: "ارتفع عدد الضيوف بنسبة +5% وزاد الإشغال بنقطتين مئويتين مقارنة بالحملة السابقة." (bullet 2)
+STATUS: STATED
+EVIDENCE: "Guest numbers rose 5 per cent, while occupancy increased by two percentage points compared with the previous edition." (06.md)
+CLAIM: "استقبل مطار دبي الدولي 50.4 مليون مسافر في الأشهر التسعة الأولى من 2026، ويُتوقع أن يتجاوز 70 مليون مسافر سنوياً." (bullet 3)
+STATUS: STATED
+EVIDENCE: "Dubai International Airport handled 50.4 million passengers in the first nine months of 2026, with annual traffic projected to exceed 70 million." (06.md)
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

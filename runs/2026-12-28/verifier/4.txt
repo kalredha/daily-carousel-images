@@ -1,0 +1,13 @@
+CLAIM: "سعة شارع الصفا تتضاعف عند اكتمال النفق الجديد" (title)
+STATUS: STATED
+EVIDENCE: "RTA expects the improvements to double the road's capacity from 6,000 to 12,000 vehicles per hour in both directions" (07.md)
+CLAIM: "نفق بطول 750 متراً عند تقاطع شارع الوصل مع شارع الصفا، ويُقدّر أن يستوعب 6,400 مركبة في الساعة." (bullet 1)
+STATUS: STATED
+EVIDENCE: "The 750-metre tunnel will have two lanes in each direction and accommodate an estimated 6,400 vehicles per hour once completed." and "traffic diversions are in place to allow construction of a new tunnel at its intersection with Al Safa Street" (07.md)
+CLAIM: "تتوقع هيئة الطرق والمواصلات ارتفاع سعة شارع الصفا من 6,000 إلى 12,000 مركبة في الساعة، وانخفاض وقت الرحلة من 12 دقيقة إلى ثلاث دقائق." (bullet 2)
+STATUS: STATED
+EVIDENCE: "RTA expects the improvements to double the road's capacity from 6,000 to 12,000 vehicles per hour in both directions and reduce journey times from 12 minutes to three minutes." (07.md)
+CLAIM: "بدأت التحويلات المرورية في 20 ديسمبر، وتشمل دورانات عكسية جديدة أثناء أعمال الإنشاء." (bullet 3)
+STATUS: STATED
+EVIDENCE: "The diversions, which came into effect on December 20, include new U-turns to accommodate traffic while construction is underway." (07.md)
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,13 @@
+CLAIM: "DAMAC تتعاقد على 15.8 مليار درهم وتخطط لـ55,000 وحدة" (title)
+STATUS: STATED
+EVIDENCE: "Damac Properties awarded over Dh15.8 billion in construction contracts this year" (05.md); "a pipeline of more than 55,000 homes" (05.md)
+CLAIM: "تعاقدت DAMAC خلال عام 2026 على أعمال بناء بقيمة تتجاوز 15.8 مليار درهم، وتشمل عقد Damac Riverside بقيمة 1.6 مليار درهم." (bullet 1)
+STATUS: STATED
+EVIDENCE: "Damac Properties awarded over Dh15.8 billion in construction contracts this year" (05.md); "Damac Riverside, with a Dh1.6 billion contract given to China Energy Engineering Group" (05.md; also 09.md "a contract worth more than Dh1.6 billion ... for DAMAC Riverside")
+CLAIM: "تعتزم المطورة في 2027 تطوير خط مشاريع يضم أكثر من 55,000 وحدة، على مساحة تتجاوز 100 مليون قدم مربعة." (bullet 2)
+STATUS: STATED
+EVIDENCE: "In 2027, Damac said it will concentrate on progressing a pipeline of more than 55,000 homes and over 100 million sq. ft. of project area" (05.md)
+CLAIM: "سلّمت المطورة أكثر من 8,800 وحدة خلال 2026، وأنهت العام ببيع كامل لمشروع Lilac المكون من 288 وحدة." (bullet 3)
+STATUS: STATED
+EVIDENCE: "along with the handover of 8,800 homes" (05.md); "capped off 2026 with the sell-out launch of the 288-unit Lilac" (05.md); "handed over more than 8,800 homes during the year" (09.md)
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

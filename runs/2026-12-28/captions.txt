@@ -1,0 +1,49 @@
+@khaled.estates — run 2026-12-28 (DRAFT ONLY: nothing posted, no images generated)
+
+RESULT: 2 of 10 target stories kept. 5 candidates evaluated, 3 dropped (too_few_sources). Batch is short of 10; sending what passed the gate.
+
+TIME WINDOW: 2026-12-21 to 2026-12-28 (Dubai). Date-range filter (cdr) attempted; fallback qdr:w (past week) used.
+
+KEPT STORIES
+
+1) Real estate / tenancy law (update: true)
+   Title: دبي: إشعار إخلاء ثلاثة أشهر وقضاء متخصص للإيجارات
+   Source domain: khaleejtimes.com
+   URL: https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract
+   Published: Mon 28 Dec 2026
+   Supporting sources: https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices (25 Dec 2026), https://gulfbusiness.com/en/2026/dubai/dubai-new-rental-laws-eviction-notice-landlords-tenant/, https://www.arabianbusiness.com/business/what-the-shorter-property-eviction-rules-mean-for-dubai-tenants-and-landlords (26 Dec 2026)
+   Score: ~4.3 (real estate relevance; residents, landlords and tenants)
+   Repeat check: same topic published 2026-12-27 (gulfnews). Kept as update with new figures (Dh100,000 single-judge threshold, three judges above, half of registration fee refunded on settlement). Gate flag: possible_repeat (WARN). Not blocked.
+   Visual: article photo, lead image from khaleejtimes (og image). Credit recorded here only: "Photo: KT File". No credit on slide.
+   Figures used: 3 months (notice), 3-month registration window, Dh100,000, three judges, half fee refund. All present in sources.
+
+2) Developer / DAMAC (update: true)
+   Title: DAMAC تتعاقد على 15.8 مليار درهم وتخطط لـ55,000 وحدة
+   Source domain: khaleejtimes.com
+   URL: https://www.khaleejtimes.com/business/property/damac-homes-2027-pipeline-construction-contracts-top-dh158-billion-2026
+   Supporting source: https://gulfnews.com/business/property/damac-awards-dh158-billion-in-construction-contracts-in-2026-1.500795176 (24 Dec 2026)
+   Score: ~3.0 (developer news; derived from company announcement)
+   Repeat check: DAMAC covered 2026-12-26 (zawya press release). Kept as update: new figures (55,000 units, 100m sq ft, 8,800 handovers, Lilac 288 units).
+   Visual: article photo, credit recorded here only: "Supplied photo". No credit on slide.
+   Discrepancy (NOT used): gulfnews gives Bora Bora contract as Dh954.5m; khaleejtimes gives Dh54.5m. Figure excluded from slide.
+
+DROPPED STORIES (not published; reasons)
+- Hotel revenues (zawya.com, 21 Dec 2026, AED12.5bn): single allowed-outlet source. Second-source searches returned only non-listed outlets. Dropped: too_few_sources.
+- Al Wasl / Al Safa tunnel (gulfnews.com, 24 Dec 2026): single allowed-outlet source. Dropped: too_few_sources.
+- Abu Dhabi bridges Dh872m (gulfnews.com, 21 Dec 2026): single source; Abu Dhabi, low Dubai relevance. Dropped: too_few_sources.
+
+COVERAGE GAPS
+- Monthly rent-payment service (DLD + Emirates NBD): found only on non-listed sites (Instagram, Facebook, other). Not used.
+- Gulf Business amendment article returned 404 on scrape. Not used.
+
+PLACEHOLDERS: none on kept slides. (Dropped stories used placeholder/library visuals; not published.)
+AI ILLUSTRATIONS: none used.
+PHOTO FAILURES: none. Both article image URLs confirmed reachable (curl).
+CC BY photos: none used.
+CREDITS ON SLIDES: none (all credit lines suppressed in feed and story slides; credits recorded here only).
+
+FIRECRAWL: ~50 credits used across searches and scrapes (approximate; exact total in run logs). No failures causing a stop.
+
+LIBRARY STORY VISUALS: not applicable (no library photos on kept stories).
+
+REVIEW: verifier pass by in-session check (all claims STATED, verdict PASS 5/0). Note: this was not an independent agent.

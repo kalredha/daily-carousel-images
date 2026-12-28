@@ -1,0 +1,13 @@
+CLAIM: "دبي: إشعار إخلاء ثلاثة أشهر وقضاء متخصص للإيجارات" (title)
+STATUS: STATED
+EVIDENCE: "allowing landlords to notify tenants of the reasons behind evicting them at least three months before the scheduled eviction date" (02.md); "Rental Disputes Center ... will now be adjudicated exclusively by judges" (02.md)
+CLAIM: "يُلزم القانون الجديد المؤجر بإخطار المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل من موعده، ما لم يتفق الطرفان على غير ذلك." (bullet 1)
+STATUS: STATED
+EVIDENCE: "On evictions, landlords must notify tenants of the reasons for eviction at least three months before the scheduled eviction date, unless both parties agree otherwise." (02.md)
+CLAIM: "لا تُقبل مطالبات مالية من عقود إيجار غير مسجلة، ولأطراف العقود القائمة ثلاثة أشهر لتسجيلها." (bullet 2)
+STATUS: STATED
+EVIDENCE: "Claims for payments or compensation arising from unregistered tenancy contracts will no longer be permitted." and "All parties have three months from the law's effective date to bring their arrangements into compliance, including registering any unregistered leases in the Real Property Register." (02.md)
+CLAIM: "يتولى Rental Disputes Center النزاعات بقضاة: قاضٍ منفرد للمطالبات حتى Dh100,000، وثلاثة قضاة فوق ذلك، ويُرد نصف رسوم تسجيل الدعوى عند التسوية." (bullet 3)
+STATUS: STATED
+EVIDENCE: "All disputes falling under the RDC's jurisdiction will now be adjudicated exclusively by judges"; "single-judge tribunals will hear disputes valued at Dh100,000 or less. Three-judge tribunals will handle claims exceeding Dh100,000"; "When both parties reach an agreement ... Half of the prescribed case registration fee will also be refunded." (02.md)
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)
