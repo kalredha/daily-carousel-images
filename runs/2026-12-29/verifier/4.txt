@@ -1,0 +1,13 @@
+CLAIM: TITLE: المواطنون يتابعون البناء والقرض من منصة واحدة
+STATUS: STATED
+EVIDENCE: "Emiratis can follow the construction of their homes, check their remaining housing loan balance and view their payment history on a single new platform."
+CLAIM: B1: منصة Housing Pulse تجمع خدمات الإسكان للمواطنين من فتح ملف المساعدة حتى سداد القرض
+STATUS: STATED
+EVIDENCE: "integrate housing services for citizens, from opening a housing assistance file to fully repaying their housing loans"
+CLAIM: B2: الهدف: إجراء واحد بدلا من 24، وزيارة حضورية واحدة بدلا من 4، حسب Khaleej Times
+STATUS: STATED
+EVIDENCE: "The ministry aims to reduce the number of procedures from 24 to one and in-person visits from four to one." (figures are targets)
+CLAIM: B3: لوحة شخصية عبر UAE Pass تعرض نسبة إنجاز البناء ومواعيد التسليم ورصيد القرض
+STATUS: STATED
+EVIDENCE: "personalised dashboard ... monitor home construction progress, view completion rates ... handover timelines ... accessible through UAE Pass"; "outstanding balances"
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,108 @@
+{
+  "runDate": "2026-12-29",
+  "stories": [
+    {
+      "index": 1,
+      "title": "إشعار الإخلاء في دبي: ثلاثة أشهر بدلا من 12 لبعض الحالات",
+      "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares eviction notice, rental disputes centre with https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract (2026-12-28)"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares eviction notice, tenants, landlords with https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995 (2026-12-27)"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "المستأجرون يفاوضون: 73 في المئة من عقود الإيجار الجديدة أقل من 2025",
+      "url": "https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 3,
+      "title": "المصرف المركزي يتوقع نمو الاقتصاد +9.4% في 2027",
+      "url": "https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 4,
+      "title": "المواطنون يتابعون البناء والقرض من منصة واحدة",
+      "url": "https://www.zawya.com/en/business/uae-ministry-of-energy-and-infrastructure-launches-housing-pulse-platform-3229402",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "24",
+          "detail": "\"24\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "ميزانية الشارقة لعام 2027 ترتفع +16% إلى Dh53.786bn",
+      "url": "https://www.zawya.com/en/economy/sharjah-ruler-approves-14.65bln-budget-for-2027-3298777",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 6,
+      "title": "51 مشروعا قيد البناء قرب خط المترو الأزرق في دبي",
+      "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Tessera: 80 منزلا في دبي الجنوب بسعر يبدأ من Dh2.1m",
+      "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "دبي تعتمد أكبر ميزانية في تاريخها: Dh403.493bn لـ2027 إلى 2029",
+      "url": "https://gulfnews.com/uae/government/sheikh-mohammed-approves-dubais-largest-ever-budget-with-dh4035-billion-in-spending-1.500782009",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    }
+  ],
+  "kept": 5,
+  "dropped": 3,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

@@ -1,0 +1,363 @@
+[
+  {
+    "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+    "domain": "gulfnews.com",
+    "published": "2026-12-28",
+    "title": "إشعار الإخلاء في دبي: ثلاثة أشهر بدلا من 12 لبعض الحالات",
+    "bullets": [
+      "حسب Gulf News: على المالك إبلاغ المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل، ما لم يتفق الطرفان على غير ذلك",
+      "حسب Khaleej Times: كان القانون السابق يلزم المالك بإشعار 12 شهرا في حالات منها البيع أو السكن الذاتي",
+      "حسب Gulf News: مهلة الاستئناف على أحكام نزاعات الإيجار 15 يوما"
+    ],
+    "keywords_en": [
+      "dubai rental law",
+      "eviction notice",
+      "tenants",
+      "landlords",
+      "rental disputes centre",
+      "ejari"
+    ],
+    "update": true,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+        "domain": "gulfnews.com",
+        "file": "01.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract",
+        "domain": "khaleejtimes.com",
+        "file": "02.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "compare",
+      "label": "إشعار الإخلاء بالأشهر",
+      "items": [
+        {
+          "name": "القانون السابق (بعض الحالات)",
+          "value": 12,
+          "display": "12"
+        },
+        {
+          "name": "القانون الجديد",
+          "value": 3,
+          "display": "3"
+        }
+      ],
+      "unit": "أشهر"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225",
+    "domain": "gulfnews.com",
+    "published": "2026-12-29",
+    "title": "المستأجرون يفاوضون: 73 في المئة من عقود الإيجار الجديدة أقل من 2025",
+    "bullets": [
+      "من أغسطس إلى أكتوبر: 73 في المئة من عقود الإيجار الجديدة كانت أقل من مستواها في 2025، حسب fäm Properties",
+      "شقق دبي: انخفضت الإيجارات الفصلية بنسبة -4% في الربع الثالث، حسب Colliers"
+    ],
+    "keywords_en": [
+      "dubai rents",
+      "new leases",
+      "tenants",
+      "colliers",
+      "fam properties",
+      "rental market 2027"
+    ],
+    "update": true,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225",
+        "domain": "gulfnews.com",
+        "file": "03.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+        "domain": "khaleejtimes.com",
+        "file": "04.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "share",
+      "value": 73,
+      "label": "من عقود الإيجار الجديدة (أغسطس إلى أكتوبر) أقل من مستوى 2025",
+      "part_label": "أقل من 2025",
+      "rest_label": "غير ذلك"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766",
+    "domain": "zawya.com",
+    "published": "2026-12-28",
+    "title": "المصرف المركزي يتوقع نمو الاقتصاد +9.4% في 2027",
+    "bullets": [
+      "الناتج المحلي الحقيقي: +9.4% متوقع في 2027، مقابل +1.3% تقديرا لعام 2026",
+      "الأنشطة غير النفطية +6.2% في 2027، والأنشطة الهيدروكربونية +19%",
+      "النمو الفعلي في النصف الأول من 2026 كان +0.4% على أساس سنوي"
+    ],
+    "keywords_en": [
+      "uae economy",
+      "central bank",
+      "gdp forecast",
+      "2027",
+      "non-oil growth"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766",
+        "domain": "zawya.com",
+        "file": "05.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/finance/economy/uae-economy-forecast-2027",
+        "domain": "arabianbusiness.com",
+        "file": "06.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "compare",
+      "label": "نمو الناتج المحلي الحقيقي",
+      "items": [
+        {
+          "name": "2026 (تقدير)",
+          "value": 1.3,
+          "display": "+1.3%"
+        },
+        {
+          "name": "2027 (توقع)",
+          "value": 9.4,
+          "display": "+9.4%"
+        }
+      ],
+      "unit": "مراجعة اقتصادية فصلية للمصرف المركزي، ديسمبر 2026"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures (AI illustration dropped: the builder adds an on-slide AI label, which the decision in force rules out)"
+  },
+  {
+    "url": "https://www.zawya.com/en/business/uae-ministry-of-energy-and-infrastructure-launches-housing-pulse-platform-3229402",
+    "domain": "zawya.com",
+    "published": "2026-12-25",
+    "title": "المواطنون يتابعون البناء والقرض من منصة واحدة",
+    "bullets": [
+      "منصة Housing Pulse تجمع خدمات الإسكان للمواطنين من فتح ملف المساعدة حتى سداد القرض",
+      "الهدف: إجراء واحد بدلا من 24، وزيارة حضورية واحدة بدلا من 4، حسب Khaleej Times",
+      "لوحة شخصية عبر UAE Pass تعرض نسبة إنجاز البناء ومواعيد التسليم ورصيد القرض"
+    ],
+    "keywords_en": [
+      "housing pulse",
+      "emiratis",
+      "home loans",
+      "uae pass",
+      "ministry of energy and infrastructure"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/business/uae-ministry-of-energy-and-infrastructure-launches-housing-pulse-platform-3229402",
+        "domain": "zawya.com",
+        "file": "09.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/uae/housing-pulse-emiratis-track-home-construction-loans-service-time-cut",
+        "domain": "khaleejtimes.com",
+        "file": "10.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "compare",
+      "label": "عدد الإجراءات لخدمة الإسكان",
+      "items": [
+        {
+          "name": "الوضع الحالي",
+          "value": 24,
+          "display": "24"
+        },
+        {
+          "name": "الهدف",
+          "value": 1,
+          "display": "1"
+        }
+      ],
+      "unit": "إجراء"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.zawya.com/en/economy/sharjah-ruler-approves-14.65bln-budget-for-2027-3298777",
+    "domain": "zawya.com",
+    "published": "2026-12-28",
+    "title": "ميزانية الشارقة لعام 2027 ترتفع +16% إلى Dh53.786bn",
+    "bullets": [
+      "إجمالي الإنفاق المعتمد لحكومة الشارقة لعام 2027 نحو Dh53.786bn، حسب Zawya",
+      "الزيادة +16% عن ميزانية 2026، حسب Zawya وKhaleej Times",
+      "تستهدف الميزانية إسكان المواطنين وتطوير البنية التحتية للسياحة، حسب Zawya"
+    ],
+    "keywords_en": [
+      "sharjah",
+      "budget 2027",
+      "government spending",
+      "housing",
+      "tourism infrastructure"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/economy/sharjah-ruler-approves-14.65bln-budget-for-2027-3298777",
+        "domain": "zawya.com",
+        "file": "07.md"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/uae/sharjah-ruler-approve-dh5378-billion-budget-2027",
+        "domain": "khaleejtimes.com",
+        "file": "08.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "+16",
+      "label": "زيادة ميزانية الشارقة لعام 2027 عن 2026 (%)",
+      "sub": "نحو Dh53.786bn إجمالي الإنفاق"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+    "domain": "zawya.com",
+    "published": "2026-12-28",
+    "title": "51 مشروعا قيد البناء قرب خط المترو الأزرق في دبي",
+    "bullets": [
+      "11823 وحدة في 51 مشروعا على بعد كيلومتر من مسار الخط، حسب عد Realton",
+      "Dubai Creek Harbour وحده فيه 4852 وحدة في 12 مشروعا",
+      "الخط مقرر فتحه في 9 سبتمبر 2029"
+    ],
+    "keywords_en": [
+      "dubai metro blue line",
+      "off-plan",
+      "creek harbour",
+      "realton",
+      "dubai real estate"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+        "domain": "zawya.com",
+        "file": "11.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "photo",
+    "photo": {
+      "kind": "archive",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/21/dubai-real-estate.png",
+      "attribution": "Photo: arabianbusiness.com (2026-12-21)",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+      "credit_note": "no credit shown: confirm it is the outlet's own before publishing",
+      "archive_id": "ab-2026-12-21-offplan"
+    },
+    "photo_reason": "archive photo ab-2026-12-21-offplan (2026-12-21)"
+  },
+  {
+    "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+    "domain": "gulfnews.com",
+    "published": "2026-12-24",
+    "title": "Tessera: 80 منزلا في دبي الجنوب بسعر يبدأ من Dh2.1m",
+    "bullets": [
+      "المشروع من Al Ghurair Development فيه 80 منزلا فقط",
+      "الأسعار تبدأ من Dh2.1m بخطة دفع 35/65 والتسليم في 2028",
+      "شقق بغرفتي نوم ومنازل مزدوجة وبثلاث غرف، بمداخل منفصلة وتراسات مطلة على الخارج"
+    ],
+    "keywords_en": [
+      "tessera",
+      "dubai south",
+      "al ghurair development",
+      "off-plan",
+      "launch"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+        "domain": "gulfnews.com",
+        "file": "12.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "photo",
+    "photo": {
+      "kind": "archive",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/21/dubai-real-estate.png",
+      "attribution": "Photo: arabianbusiness.com (2026-12-21)",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+      "credit_note": "no credit shown: confirm it is the outlet's own before publishing",
+      "archive_id": "ab-2026-12-21-offplan"
+    },
+    "photo_reason": "archive photo ab-2026-12-21-offplan (2026-12-21)"
+  },
+  {
+    "url": "https://gulfnews.com/uae/government/sheikh-mohammed-approves-dubais-largest-ever-budget-with-dh4035-billion-in-spending-1.500782009",
+    "domain": "gulfnews.com",
+    "published": "2026-12-13",
+    "title": "دبي تعتمد أكبر ميزانية في تاريخها: Dh403.493bn لـ2027 إلى 2029",
+    "bullets": [
+      "إجمالي الإنفاق 403.493 مليار درهم لدورة 2027 إلى 2029",
+      "الاقتصاد والبنية التحتية والنقل 54 في المئة من إنفاق 2027، حسب Gulf News",
+      "الإنفاق المتوقع لعام 2027 هو 119.1 مليار درهم"
+    ],
+    "keywords_en": [
+      "dubai budget",
+      "2027-2029",
+      "government spending",
+      "infrastructure"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/uae/government/sheikh-mohammed-approves-dubais-largest-ever-budget-with-dh4035-billion-in-spending-1.500782009",
+        "domain": "gulfnews.com",
+        "file": "13.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "none",
+    "photo": null,
+    "photo_reason": "no chart, photo or AI image available: placeholder"
+  }
+]

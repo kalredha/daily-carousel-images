@@ -1,0 +1,100 @@
+@khaled.estates daily carousel draft, 2026-12-29 (Dubai time). DRAFT ONLY: nothing posted, no images generated.
+
+TIME WINDOW
+Last 7 days, Dubai time: 12/22/2026 to 12/29/2026.
+Search filter: tbs "cdr:1,cd_min:12/22/2026,cd_max:12/29/2026" (news, with the listed domains only).
+The "X days ago" labels on search results were not reliable (a DLD release dated 11 December was labelled "7 days ago"), so every story was dated from its article text.
+
+SCORING AND SELECTION
+Score = relevance 0.35 + economic impact 0.35 + recency 0.15 + source reliability 0.15 (0-5 each). Threshold 2.5.
+Kept: 5 of 8 candidates written. Only 5 stories were written because the window had few items with two dated in-window sources; the rest were not written (see the list at the end).
+
+KEPT STORIES (ranked)
+
+1. إشعار الإخلاء في دبي: ثلاثة أشهر بدلا من 12 لبعض الحالات
+   Score 4.15: relevance 5 (renters, landlords), economic 3, recency 4 (28 Dec), reliability 5 (new law, two outlets).
+   Sources: gulfnews.com, published 2026-12-28, https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089
+            khaleejtimes.com, published 2026-12-28, https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract
+   UPDATE: yes. Same news as the 26-28 Dec repeat-history entries. New figures not in the history: three-month eviction notice (Gulf News); 15-day appeal deadline (Gulf News); 12-month notice under the previous law for some cases (Khaleej Times, from a legal expert's reading of the old law).
+   Visual: chart (compare bars: 12 vs 3 months, labelled "some cases" for the old rule).
+   Recommended archive image (Gulf News lead): https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg
+
+2. المستأجرون يفاوضون: 73 في المئة من عقود الإيجار الجديدة أقل من 2025
+   Score 4.0: relevance 5 (renters, buyers, investors), economic 3, recency 5 (29 Dec), reliability 3 (research-firm figures, syndicated analysis).
+   Sources: gulfnews.com, last updated 2026-12-29, https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225
+            khaleejtimes.com, published 2026-12-24, https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027 (context only)
+   UPDATE: yes. The second source is in the repeat history (27 Dec entry). New figures: 73% of new leases Aug-Oct below 2025 levels (fäm Properties, DLD contracts); -4% quarterly apartment rent fall in Q3 (Colliers); -15% median reduction, Burj Khalifa and Downtown (fäm Properties). Bullet 3 (median 15%) was removed because the article does not state the metric beyond "median 15% reduction" in its rental section.
+   Comparison basis: 73% is against 2025 levels for the same months (Aug-Oct), as stated. The -4% is a quarter-on-quarter fall (Q3), as stated by Colliers.
+   Visual: chart (share bar, 73%).
+   Lead image (Gulf News, recommended archive): https://media.assettype.com/gulfnews%2F2024-11-18%2Fogz32xs1%2FStock___Dubai_property___Dubai_rent___Dubai_apartments___Dubai_skyline_18a41524342_original_ratio.jpg
+   Note: a stock skyline photo is the article's lead image. Not used, because no generic skyline photos are allowed.
+
+3. المصرف المركزي يتوقع نمو الاقتصاد +9.4% في 2027
+   Score 3.8: relevance 3, economic 4, recency 4 (28 Dec), reliability 5 (central bank; WAM and Arabian Business).
+   Sources: zawya.com, published 2026-12-28, https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766
+            arabianbusiness.com, published 2026-12-28, https://www.arabianbusiness.com/finance/economy/uae-economy-forecast-2027
+   Conflict note: Khaleej Times (search snippet, not used on the slide) quotes an IMF forecast of 7.3% for UAE 2027 growth. It is a different forecaster and is not on the slide. The 9.4% figure is the central bank's own number.
+   Visual: chart (compare bars: +1.3% in 2026 estimate vs +9.4% in 2027 forecast). pick.js had chosen an AI illustration here; it was replaced with the chart because the builder adds an on-slide "AI-generated illustration" label, and the decision in force says AI illustrations carry no on-slide label.
+   Lead image (Zawya, recommended archive): https://media.zawya.com/prod/images/gm_preview/48626b71a769-xvs011ln1k812wipn-jpg.webp
+
+4. المواطنون يتابعون البناء والقرض من منصة واحدة
+   Score 3.45: relevance 3 (citizens only; Housing Pulse is for Emirati citizens), economic 3, recency 4 (25 Dec), reliability 5 (ministry, WAM text via Zawya).
+   Sources: zawya.com, published 2026-12-25, https://www.zawya.com/en/business/uae-ministry-of-energy-and-infrastructure-launches-housing-pulse-platform-3229402
+            khaleejtimes.com, published 2026-12-25, https://www.khaleejtimes.com/uae/housing-pulse-emiratis-track-home-construction-loans-service-time-cut
+   The WAM page itself returned only navigation text when scraped, so WAM is cited through the Zawya copy of the WAM text.
+   Figures 24 to 1 procedures and 4 to 1 visits are ministry targets; the bullet says so.
+   Visual: chart (compare bars: 24 current, 1 target).
+   Lead image (Khaleej Times, recommended archive): https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-25/bpdyzve6/Screenshot-2026-12-25-160028.png
+
+5. ميزانية الشارقة لعام 2027 ترتفع +16% إلى Dh53.786bn
+   Score 3.1: relevance 2 (government budget, indirect), economic 3, recency 4 (28 Dec), reliability 5 (ruler's law; Zawya carries the WAM text).
+   Sources: zawya.com, published 2026-12-28, https://www.zawya.com/en/economy/sharjah-ruler-approves-14.65bln-budget-for-2027-3298777
+            khaleejtimes.com, published 2026-12-28, https://www.khaleejtimes.com/uae/sharjah-ruler-approve-dh5378-billion-budget-2027
+   Figures written exactly as sources state them (AED53.786 billion, up 16%). No rounding in the bullets. The title keeps 53.786 unrounded for the same reason.
+   Visual: stat chart (+16, subtitle Dh53.786bn).
+   Lead image (Khaleej Times, recommended archive): https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-28/hq60vphh/Sharjah-Ruler.jpeg
+
+PHOTOS AND VISUALS
+- Article photos used on slides: 0. Photos retrieved: 0 (dashboard reports 0 photos retrieved, 0 portrayed).
+- Page captures (2x): 0. Not needed; no photo was used.
+- Library photos used: 0.
+- AI illustrations used on slides: 0 (the one pick.js chose was replaced; see story 3).
+- Placeholders on kept slides: 0.
+- Chart slides: 5 (stories 1-5).
+
+UNVERIFIED HANDOVER PRICES
+None kept. Tessera (Dh2.1m from price) is dropped; see below. The price is stated by Gulf News only.
+
+COMPARISON BASES
+- Story 2: 73% compares Aug-Oct 2026 with 2025 levels, as stated by the source.
+- Story 2: -4% is a quarter-on-quarter fall in Q3 2026 (Colliers, as stated).
+- No transaction or year-to-date figure is on any kept slide, so no mixed-basis figure was quoted.
+
+SINGLE-SOURCE FIGURES
+- Story 2: 73%, -4% and -15% come from research firms via one outlet (Gulf News).
+- Story 4: the 24 procedures and 4 visits come from Khaleej Times only (Zawya gives no figures for them). Single-source; the bullet says they are targets.
+- Story 1 (rental law): the three-month notice and 15-day appeal come from Gulf News only; the 12-month previous notice comes from Khaleej Times only. Each figure is single-source; the story has two sources.
+- Story 3 and Story 5: each headline figure appears in both sources.
+
+FIGURE CHECKS
+- Every figure on the slides was matched to a sentence in sources/NN.md (verifier files in verifier/).
+- Titles that round a source figure: none on kept slides. The gate's allow_numbers list is empty for all kept stories.
+
+DROPPED OR NOT BUILT (reasons)
+- 6. 51 مشروعا قيد البناء قرب خط المترو الأزرق في دبي (Zawya, Realton count, 28 Dec): one source only; gate fails too_few_sources. No second dated in-window source found.
+- 7. Tessera: 80 منزلا في دبي الجنوب (Gulf News, 24 Dec): one source only; gate fails too_few_sources. Zawya has a 2026 Al Ghurair press release on the same project, but it is not dated inside the window, so it was not used.
+- 8. دبي تعتمد أكبر ميزانية في تاريخها (Gulf News, last updated 13 Dec): outside the window; also one source only. Gate fails too_few_sources.
+- Not written: Dubai International Airport 7 million passengers in December (Gulf Business and WAM, forecast): the article date falls before the window (the forecast day was 19 Dec); not written.
+- Not written: DLD GITEX 2026 release (dated 11 Dec, outside window); DLD Smart Rent Index (Feb 2025) and DLD Q1 2026 rental release (April 2026): outside window.
+- Not written: RTA "Shape this Place" (Gulf News, 25 Dec): score about 2.1, below 2.5.
+- Not written: Mira, Mallside, Naia Island, Damac awards, Aldar, Wasl/Emirates housing: already in the repeat history with no new figure.
+- Not written: Al Ghurair / Pantheon / Major Developments / Zoya launches: developer press releases; one source or below threshold.
+- Not written: DLD "developers to pay registration fees within 60 days": page scrape failed; date not confirmed.
+- Scrape failed: DLD GITEX 2026 release (first attempt) and DLD developer fee page.
+
+REPEAT HISTORY
+- Repeat check against ledger entries for 14 days (main branch ledger plus run/2026-12-27 and run/2026-12-28 entries). Stories 1 and 2 are updates with new figures listed above.
+- Stories 3-5 do not overlap the history.
+
+FIRECRAWL CREDITS
+Approximately 60 credits used (estimate: about 25 searches at 2 each, about 20 page scrapes at about 1 each, one batch of 5 searches at 10). Exact balance not checked.

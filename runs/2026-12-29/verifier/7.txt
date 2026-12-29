@@ -1,0 +1,13 @@
+CLAIM: TITLE: Tessera: 80 منزلا في دبي الجنوب بسعر يبدأ من Dh2.1m
+STATUS: STATED
+EVIDENCE: "Tessera, features just 80 homes, with prices starting from Dh2.1 million."
+CLAIM: B1: المشروع من Al Ghurair Development فيه 80 منزلا فقط
+STATUS: STATED
+EVIDENCE: "Its latest development, Tessera, features just 80 homes"
+CLAIM: B2: الأسعار تبدأ من Dh2.1m بخطة دفع 35/65 والتسليم في 2028
+STATUS: STATED
+EVIDENCE: "prices starting from Dh2.1 million. The project offers a 35/65 payment plan, with completion scheduled for 2028."
+CLAIM: B3: شقق بغرفتي نوم ومنازل مزدوجة وبثلاث غرف، بمداخل منفصلة وتراسات مطلة على الخارج
+STATUS: STATED
+EVIDENCE: "two-bedroom lateral homes, two-bedroom duplexes and three-bedroom residences, with separate entrances, outward-facing terraces"
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

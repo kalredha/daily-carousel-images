@@ -1,0 +1,13 @@
+CLAIM: TITLE: إشعار الإخلاء في دبي: ثلاثة أشهر بدلا من 12 لبعض الحالات
+STATUS: STATED
+EVIDENCE: Gulf News: "Landlords must inform tenants of the grounds for eviction at least three months in advance"; Khaleej Times: "landlords were required to give tenants at least 12 months' notice if they wanted to sell their property, move into it themselves"
+CLAIM: B1: على المالك إبلاغ المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل، ما لم يتفق الطرفان على غير ذلك
+STATUS: STATED
+EVIDENCE: "at least three months in advance, unless both parties agree otherwise."
+CLAIM: B2: كان القانون السابق يلزم المالك بإشعار 12 شهرا في حالات منها البيع أو السكن الذاتي
+STATUS: STATED
+EVIDENCE: "Under the previous legislation, landlords were required to give tenants at least 12 months' notice if they wanted to sell their property, move into it themselves"
+CLAIM: B3: مهلة الاستئناف على أحكام نزاعات الإيجار 15 يوما
+STATUS: STATED
+EVIDENCE: "The appeal deadline is 15 days, calculated from the day after judgment"
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

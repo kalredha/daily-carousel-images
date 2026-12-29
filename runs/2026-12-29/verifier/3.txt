@@ -1,0 +1,13 @@
+CLAIM: TITLE: المصرف المركزي يتوقع نمو الاقتصاد +9.4% في 2027
+STATUS: STATED
+EVIDENCE: "the CBUAE expects non-oil GDP"; "real gross domestic product (GDP) will grow by 9.4 percent in 2027"
+CLAIM: B1: الناتج المحلي الحقيقي: +9.4% متوقع في 2027، مقابل +1.3% تقديرا لعام 2026
+STATUS: STATED
+EVIDENCE: "will grow by 9.4 percent in 2027, compared with an estimated 1.3 percent in 2026"
+CLAIM: B2: الأنشطة غير النفطية +6.2% في 2027، والأنشطة الهيدروكربونية +19%
+STATUS: STATED
+EVIDENCE: "non-oil GDP to grow by 6.2 percent in 2027"; "hydrocarbon GDP is projected to expand by 19 percent next year"
+CLAIM: B3: النمو الفعلي في النصف الأول من 2026 كان +0.4% على أساس سنوي
+STATUS: STATED
+EVIDENCE: "The UAE’s real GDP grew by 0.4 percent year-on-year in the first half of 2026."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,13 @@
+CLAIM: TITLE: ميزانية الشارقة لعام 2027 ترتفع +16% إلى Dh53.786bn
+STATUS: STATED
+EVIDENCE: "The budget sets total expenditures at roughly AED53.786 billion, up 16% from the 2026 budget."
+CLAIM: B1: إجمالي الإنفاق المعتمد لحكومة الشارقة لعام 2027 نحو Dh53.786bn، حسب Zawya
+STATUS: STATED
+EVIDENCE: "total expenditures at roughly AED53.786 billion"
+CLAIM: B2: الزيادة +16% عن ميزانية 2026، حسب Zawya وKhaleej Times
+STATUS: STATED
+EVIDENCE: "up 16% from the 2026 budget" (Zawya); "a 16 per cent increase over the 2026 budget" (Khaleej Times)
+CLAIM: B3: تستهدف الميزانية إسكان المواطنين وتطوير البنية التحتية للسياحة، حسب Zawya
+STATUS: STATED
+EVIDENCE: "targets adequate housing for citizens throughout Sharjah and upgrades to tourism infrastructure"
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

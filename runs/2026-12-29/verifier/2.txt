@@ -1,0 +1,10 @@
+CLAIM: TITLE: المستأجرون يفاوضون: 73 في المئة من عقود الإيجار الجديدة أقل من 2025
+STATUS: STATED
+EVIDENCE: "Analysis by fäm Properties shows 73% of new leases between August and October were below 2025 levels." (subhead: "Tenants find room to negotiate")
+CLAIM: B1: من أغسطس إلى أكتوبر: 73 في المئة من عقود الإيجار الجديدة كانت أقل من مستواها في 2025، حسب fäm Properties
+STATUS: STATED
+EVIDENCE: "73% of new leases between August and October were below 2025 levels"
+CLAIM: B2: شقق دبي: انخفضت الإيجارات الفصلية بنسبة -4% في الربع الثالث، حسب Colliers
+STATUS: STATED
+EVIDENCE: "Colliers reports a 4% quarterly fall in apartment rents during the third quarter."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,67 @@
+[
+  {
+    "slide": 1,
+    "png": "01-dubai-new-rental-laws-eviction-ejari-disputes-1-50.png",
+    "article_url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 2,
+    "png": "02-dubai-and-abu-dhabi-property-outlook-2027-where-ar.png",
+    "article_url": "https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "share",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 3,
+    "png": "03-cbuae-forecasts-uae-economy-to-grow-9-4-in-2027-32.png",
+    "article_url": "https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 4,
+    "png": "04-uae-ministry-of-energy-and-infrastructure-launches.png",
+    "article_url": "https://www.zawya.com/en/business/uae-ministry-of-energy-and-infrastructure-launches-housing-pulse-platform-3229402",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 5,
+    "png": "05-sharjah-ruler-approves-14-65bln-budget-for-2027-32.png",
+    "article_url": "https://www.zawya.com/en/economy/sharjah-ruler-approves-14.65bln-budget-for-2027-3298777",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  }
+]

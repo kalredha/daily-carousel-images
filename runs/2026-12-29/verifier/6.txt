@@ -1,0 +1,13 @@
+CLAIM: TITLE: 51 مشروعا قيد البناء قرب خط المترو الأزرق في دبي
+STATUS: STATED
+EVIDENCE: "Fifty-one off-plan projects with 11,823 units are under way within one kilometre of the Dubai Metro Blue Line track"
+CLAIM: B1: 11823 وحدة في 51 مشروعا على بعد كيلومتر من مسار الخط، حسب عد Realton
+STATUS: STATED
+EVIDENCE: "according to a count by Realton"
+CLAIM: B2: Dubai Creek Harbour وحده فيه 4852 وحدة في 12 مشروعا
+STATUS: STATED
+EVIDENCE: "Dubai Creek Harbour has the most units, with 4,852 in 12 projects."
+CLAIM: B3: الخط مقرر فتحه في 9 سبتمبر 2029
+STATUS: STATED
+EVIDENCE: "The Blue Line is due to open on September 9, 2029."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

@@ -1,0 +1,13 @@
+CLAIM: TITLE: دبي تعتمد أكبر ميزانية في تاريخها: Dh403.493bn لـ2027 إلى 2029
+STATUS: STATED
+EVIDENCE: "approved Dubai’s general budget cycle for 2027–2029, the largest in the emirate’s history, with total expenditure of Dh403.493 billion"
+CLAIM: B1: إجمالي الإنفاق 403.493 مليار درهم لدورة 2027 إلى 2029
+STATUS: STATED
+EVIDENCE: "total expenditure of Dh403.493 billion"
+CLAIM: B2: الاقتصاد والبنية التحتية والنقل 54 في المئة من إنفاق 2027، حسب Gulf News
+STATUS: STATED
+EVIDENCE: "accounting for 54 per cent of the annual budget"
+CLAIM: B3: الإنفاق المتوقع لعام 2027 هو 119.1 مليار درهم
+STATUS: STATED
+EVIDENCE: "government expenditure is projected at Dh119.1 billion"
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)
