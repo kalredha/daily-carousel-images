@@ -1,0 +1,5 @@
+CLAIM: "Dubai Land Department أوقفت 106 مكاتب عقارية بسبب الإعلانات المخالفة" | STATUS: STATED | EVIDENCE: "Dubai Land Department (DLD) has suspended 106 real estate offices for violating property advertising requirements"
+CLAIM: "منذ بداية 2026 أوقفت الدائرة 106 مكاتب عقارية وأصدرت 1228 إنذارا لمخالفات الإعلانات" | STATUS: STATED | EVIDENCE: "suspended 106 real estate offices for breaching advertising regulations since the beginning of 2026" / "issued 1,228 warnings"
+CLAIM: "الوسيط الذي لا يزيل إعلانا مخالفا بعد الإنذار قد يواجه غرامة 50,000 درهم وإيقافا لثلاثة أشهر" | STATUS: STATED | EVIDENCE: "could face fines of Dh50,000 and a three-month suspension"
+CLAIM: "الدائرة تراقب يوميا الإعلانات على Instagram وTikTok، ورفعت الامتثال إلى تسعة وتسعين في المئة بالذكاء الاصطناعي" | STATUS: STATED | EVIDENCE: "DLD conducts daily inspections of property advertisements published across social media platforms, including Instagram and TikTok." / "helping raise compliance with regulatory requirements to 99 per cent."
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

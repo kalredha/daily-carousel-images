@@ -1,0 +1,5 @@
+CLAIM: "أبوظبي: زيادة الإيجار عند التجديد تبدأ من يناير وتصل إلى عشرين في المئة" | STATUS: STATED | EVIDENCE: "Up to 20 per cent: If the rent is more than 40 per cent below the index." / "which comes into effect on January 1"
+CLAIM: "لا زيادة إذا كان الإيجار الحالي يساوي المؤشر أو يفوقه، أو يقل عنه بخمسة في المئة كحد أقصى" | STATUS: STATED | EVIDENCE: "No increase: If the current rent is at or above the index, or up to 5 per cent below it."
+CLAIM: "تتدرج الزيادة القصوى من خمسة إلى عشرين في المئة، بحسب مدى انخفاض الإيجار الحالي عن المؤشر" | STATUS: STATED | EVIDENCE: "the maximum increase will be determined by comparing a tenant's existing rent with the prices recorded for similar properties." / "Up to 5 per cent: If the rent is more than 5 per cent but up to 15 per cent below the index."
+CLAIM: "المؤشر يحل محل سقف الزيادة البالغ خمسة في المئة في الإمارة، ويُحتسب من عقود مسجلة لعقارات مماثلة" | STATUS: STATED | EVIDENCE: "The index will replace the 5 per cent rent cap across the emirate" / "calculated using rental data from comparable tenancy contracts registered with Adrec"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

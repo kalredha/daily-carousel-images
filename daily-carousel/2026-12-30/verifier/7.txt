@@ -1,0 +1,5 @@
+CLAIM: "Tessera في Dubai South: 80 منزلا بأسعار تبدأ من 2.1 مليون درهم" | STATUS: STATED | EVIDENCE: "Its latest development, Tessera, features just 80 homes, with prices starting from Dh2.1 million."
+CLAIM: "الأسعار تبدأ من 2.1 مليون درهم، بخطة سداد 35/65 واستلام مقرر في 2028" | STATUS: STATED | EVIDENCE: "The project offers a 35/65 payment plan, with completion scheduled for 2028."
+CLAIM: "المشروع يضم منازل أفقية بغرفتين، ودوبلكس بغرفتين، وإقامات بثلاث غرف، مع مداخل منفصلة وتراسات" | STATUS: STATED | EVIDENCE: "The development features two-bedroom lateral homes, two-bedroom duplexes and three-bedroom residences, with separate entrances, outward-facing terraces"
+CLAIM: "يبعد نحو 15 دقيقة عن مطار آل مكتوم الدولي، الذي يُخطط توسيعه باستثمار 128 مليار درهم" | STATUS: STATED | EVIDENCE: "Tessera is located approximately 15 minutes from the airport" / "the planned Dh128 billion expansion of Al Maktoum International Airport"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

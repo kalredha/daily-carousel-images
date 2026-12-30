@@ -1,0 +1,138 @@
+{
+  "runDate": "2026-12-30",
+  "stories": [
+    {
+      "index": 1,
+      "title": "إقامة من سنتين إلى عشر سنوات لمستثمري العقارات في دبي",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 2,
+      "title": "قانونان جديدان للإيجار في دبي: إشعار إخلاء قبل ثلاثة أشهر",
+      "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+      "failed": true,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "same_outlet_only",
+          "where": "sources",
+          "detail": "all sources are from one domain"
+        },
+        {
+          "level": "fail",
+          "code": "repeat_same_url",
+          "where": "story",
+          "detail": "same URL kept on 2026-12-29 (run 2026-12-29) with no new figure"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares landlords, tenants with https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995 (2026-12-27)"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "أبوظبي: زيادة الإيجار عند التجديد تبدأ من يناير وتصل إلى عشرين في المئة",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 4,
+      "title": "11823 وحدة قيد الإنشاء قرب خط المترو الأزرق قبل افتتاحه",
+      "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "number_not_in_source",
+          "where": "bullet 3",
+          "detail": "\"36\" not found in any source text"
+        },
+        {
+          "level": "warn",
+          "code": "may_be_derived",
+          "where": "bullet 3",
+          "detail": "\"36\" is close to a ratio of 12 to 33; confirm the article states it"
+        },
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Dubai Land Department أوقفت 106 مكاتب عقارية بسبب الإعلانات المخالفة",
+      "url": "https://gulfbusiness.com/en/2026/real-estate-2/dubai-real-estate-crackdown-106-offices-suspended-1228-warnings-issued/",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "106",
+          "detail": "\"106\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "قدرة الاقتراض عبر الرهن من أبرز اتجاهات سوق دبي في 2027",
+      "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "number_not_in_source",
+          "where": "chart",
+          "detail": "\"50\" not found in any source text"
+        },
+        {
+          "level": "warn",
+          "code": "may_be_derived",
+          "where": "chart",
+          "detail": "\"50\" is close to a ratio of 30 to 60; confirm the article states it"
+        },
+        {
+          "level": "fail",
+          "code": "repeat_same_url",
+          "where": "story",
+          "detail": "same URL kept on 2026-12-27 (run 2026-12-27) with no new figure"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Tessera في Dubai South: 80 منزلا بأسعار تبدأ من 2.1 مليون درهم",
+      "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "رقم حكومي موحد 04-600 يجمع أربع جهات في دبي",
+      "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+      "failed": false,
+      "findings": []
+    }
+  ],
+  "kept": 4,
+  "dropped": 4,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}
