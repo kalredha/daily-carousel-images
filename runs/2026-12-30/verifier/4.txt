@@ -1,0 +1,5 @@
+CLAIM: "11823 وحدة قيد الإنشاء قرب خط المترو الأزرق قبل افتتاحه" | STATUS: STATED | EVIDENCE: "Fifty-one off-plan projects with 11,823 units are under way within one kilometre of the Dubai Metro Blue Line track" / "The Blue Line is due to open on September 9, 2029."
+CLAIM: "51 مشروعا قيد التنفيذ فيها 11823 وحدة، منها 6679 وحدة في 27 مشروعا على بعد 500 متر من المسار أو أقل" | STATUS: STATED | EVIDENCE: "Fifty-one off-plan projects with 11,823 units are under way within one kilometre" / "Of these, 27 projects with 6,679 units are within 500 metres."
+CLAIM: "دبي كريك هاربور تتصدر بـ4852 وحدة في 12 مشروعا، تليها International City وWarsan بـ3839 وحدة" | STATUS: STATED | EVIDENCE: "Dubai Creek Harbour has the most units, with 4,852 in 12 projects. International City and Warsan follow with 3,839 units in 28 projects."
+CLAIM: "الخط مقرر افتتاحه في 9 سبتمبر 2029، وتسجل 36 مشروعا فيه 8754 وحدة لإنجازها قبل نهاية سبتمبر 2029" | STATUS: STATED | EVIDENCE: "The Blue Line is due to open on September 9, 2029." / "Thirty-six projects, with 8,754 units, are registered for completion between now and the end of that month."
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

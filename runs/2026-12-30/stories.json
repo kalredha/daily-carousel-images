@@ -1,0 +1,365 @@
+[
+  {
+    "rank": 1,
+    "score": 4.5,
+    "score_reason": "Official residency service for property investors (DLD and GDRFA, Dubai Media Office); two outlets agree on the three categories; published 30 Dec.",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-30",
+    "title": "إقامة من سنتين إلى عشر سنوات لمستثمري العقارات في دبي",
+    "bullets": [
+      "الإقامة لمدة سنتين لمن يملك عقاره بالكامل، وعشر سنوات لمن يملك عقارات مؤهلة بقيمة 2 مليون درهم أو أكثر",
+      "التقديم إلكترونيا خلال أقل من خمس دقائق، مع إمكانية كفالة الأسرة في المسارات الثلاثة",
+      "المتقاعدون من عمر 55 عاما فأكثر بعقارات في دبي واستثمارات عقارية بقيمة مليون درهم فأكثر يمكنهم التقديم لإقامة خمس سنوات"
+    ],
+    "keywords_en": [
+      "taskeen",
+      "residency",
+      "property investors",
+      "golden visa",
+      "dubai land department",
+      "gdrfa"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/",
+        "domain": "thenationalnews.com",
+        "file": "01.md"
+      },
+      {
+        "url": "https://gulfnews.com/uae/dubai/dubai-property-investors-get-residency-in-under-five-minutes-today-1.500799624",
+        "domain": "gulfnews.com",
+        "file": "02.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "5",
+      "label": "دقائق أو أقل لتقديم طلب الإقامة إلكترونيا",
+      "sub": "مسارات مستثمري العقارات عبر منصة تسكين"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 2,
+    "score": 4.4,
+    "score_reason": "Two new Dubai rental laws affect every landlord and tenant; Gulf News explainer and official coverage; laws announced 25 Dec, inside the window.",
+    "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+    "domain": "gulfnews.com",
+    "published": "2026-12-28",
+    "title": "قانونان جديدان للإيجار في دبي: إشعار إخلاء قبل ثلاثة أشهر",
+    "bullets": [
+      "المالك ملزم بإبلاغ المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل، إلا إذا اتفق الطرفان على غير ذلك",
+      "لا يحق لأي طرف المطالبة بمدفوعات أو تعويضات عن عقد إيجار غير مسجل",
+      "أمام الطرفين ثلاثة أشهر لتسجيل عقود الإيجار القائمة في Ejari، ويمكن تمديد المهلة ثلاثة أشهر أخرى"
+    ],
+    "keywords_en": [
+      "rental laws",
+      "eviction",
+      "ejari",
+      "landlords",
+      "tenants",
+      "rental disputes centre"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+        "domain": "gulfnews.com",
+        "file": "04.md"
+      },
+      {
+        "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+        "domain": "gulfnews.com",
+        "file": "03.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "3",
+      "label": "أشهر إشعار إخلاء مسبق من المالك",
+      "sub": "ما لم يتفق الطرفان على غير ذلك"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 3,
+    "score": 4.2,
+    "score_reason": "Rent-increase cap changes for renewals from 1 Jan 2027 in Abu Dhabi; official regulator figures; covered by The National and Arabian Business on 29 Dec.",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-29",
+    "title": "أبوظبي: زيادة الإيجار عند التجديد تبدأ من يناير وتصل إلى عشرين في المئة",
+    "bullets": [
+      "لا زيادة إذا كان الإيجار الحالي يساوي المؤشر أو يفوقه، أو يقل عنه بخمسة في المئة كحد أقصى",
+      "تتدرج الزيادة القصوى من خمسة إلى عشرين في المئة، بحسب مدى انخفاض الإيجار الحالي عن المؤشر",
+      "المؤشر يحل محل سقف الزيادة البالغ خمسة في المئة في الإمارة، ويُحتسب من عقود مسجلة لعقارات مماثلة"
+    ],
+    "keywords_en": [
+      "abu dhabi",
+      "rental index",
+      "rent increase",
+      "adrec",
+      "adgm",
+      "renewal"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+        "domain": "thenationalnews.com",
+        "file": "13.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/real-estate/abu-dhabi-rent-increase-rules-2027-new-limits-for-landlords-and-tenants",
+        "domain": "arabianbusiness.com",
+        "file": "12.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "20",
+      "label": "في المئة: أقصى زيادة عند تجديد عقد الإيجار",
+      "sub": "خمس شرائح حسب المؤشر، من يناير 2027"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 4,
+    "score": 4.1,
+    "score_reason": "Off-plan units beside the Dubai Metro Blue Line are a buyer and investor supply signal; one syndicated source (Realton count, DLD register at 25 Dec); published 28 Dec.",
+    "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+    "domain": "zawya.com",
+    "published": "2026-12-28",
+    "title": "11823 وحدة قيد الإنشاء قرب خط المترو الأزرق قبل افتتاحه",
+    "bullets": [
+      "51 مشروعا قيد التنفيذ فيها 11823 وحدة، منها 6679 وحدة في 27 مشروعا على بعد 500 متر من المسار أو أقل",
+      "دبي كريك هاربور تتصدر بـ4852 وحدة في 12 مشروعا، تليها International City وWarsan بـ3839 وحدة",
+      "الخط مقرر افتتاحه في 9 سبتمبر 2029، وتسجل 36 مشروعا فيه 8754 وحدة لإنجازها قبل نهاية سبتمبر 2029"
+    ],
+    "keywords_en": [
+      "blue line",
+      "off-plan",
+      "dubai creek harbour",
+      "realton",
+      "metro",
+      "units"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+        "domain": "zawya.com",
+        "file": "07.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "11823",
+      "label": "وحدة في 51 مشروعا قرب خط المترو الأزرق",
+      "sub": "إحصاء Realton من سجل Dubai Land Department"
+    },
+    "photo_reason": "chart from the article figures (planner photo rejected: generic archive image, not from this article)"
+  },
+  {
+    "rank": 5,
+    "score": 4,
+    "score_reason": "Regulator enforcement on property advertising aimed at buyers and investors; official figures from DLD via Gulf Business and Emarat Al Youm enquiry; published 29 Dec.",
+    "url": "https://gulfbusiness.com/en/2026/real-estate-2/dubai-real-estate-crackdown-106-offices-suspended-1228-warnings-issued/",
+    "domain": "gulfbusiness.com",
+    "published": "2026-12-29",
+    "title": "Dubai Land Department أوقفت 106 مكاتب عقارية بسبب الإعلانات المخالفة",
+    "bullets": [
+      "منذ بداية 2026 أوقفت الدائرة 106 مكاتب عقارية وأصدرت 1228 إنذارا لمخالفات الإعلانات",
+      "الوسيط الذي لا يزيل إعلانا مخالفا بعد الإنذار قد يواجه غرامة 50,000 درهم وإيقافا لثلاثة أشهر",
+      "الدائرة تراقب يوميا الإعلانات على Instagram وTikTok، ورفعت الامتثال إلى تسعة وتسعين في المئة بالذكاء الاصطناعي"
+    ],
+    "keywords_en": [
+      "dubai land department",
+      "real estate advertising",
+      "brokers",
+      "instagram",
+      "tiktok",
+      "compliance"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfbusiness.com/en/2026/real-estate-2/dubai-real-estate-crackdown-106-offices-suspended-1228-warnings-issued/",
+        "domain": "gulfbusiness.com",
+        "file": "05.md"
+      },
+      {
+        "url": "https://gulfnews.com/business/property/dubai-brokers-face-dh50000-fine-three-month-suspension-over-inappropriate-ads-1.500798563",
+        "domain": "gulfnews.com",
+        "file": "16.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "106",
+      "label": "مكتبا عقاريا موقوفا منذ بداية 2026",
+      "sub": "بسبب مخالفات الإعلانات"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 6,
+    "score": 3.9,
+    "score_reason": "Market outlook for 2027 with Dubai Land Department figures on deliveries and rental registrations; two outlets on the same Betterhomes analysis, combined into one story; published 24 Dec.",
+    "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-24",
+    "title": "قدرة الاقتراض عبر الرهن من أبرز اتجاهات سوق دبي في 2027",
+    "bullets": [
+      "تمويل الرهن شكّل ستة وخمسين في المئة من مبيعات betterhomes السكنية في الربع الثالث من 2026",
+      "تسليم 136815 وحدة مقرر في 2027 حسب Dubai Land Department، وتتوقع betterhomes أن يكون الفعلي بين 50,000 و60,000 وحدة",
+      "تسجيلات الإيجار على الملكية الحرة بلغت 384954 خلال أول 11 شهرا من 2026، بزيادة ستة فاصلة خمسة في المئة عن الفترة نفسها من العام السابق"
+    ],
+    "keywords_en": [
+      "dubai 2027 outlook",
+      "mortgage",
+      "deliveries",
+      "freehold rental registrations",
+      "betterhomes",
+      "dubai land department"
+    ],
+    "update": true,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://www.khaleejtimes.com/business/property/dubai-property-market-key-trends-real-estate-2027",
+        "domain": "khaleejtimes.com",
+        "file": "11.md"
+      },
+      {
+        "url": "https://www.arabianbusiness.com/real-estate/dubai-property-market-outlook-2027",
+        "domain": "arabianbusiness.com",
+        "file": "15.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "136815",
+      "label": "وحدة سكنية مقرر تسليمها في 2027",
+      "sub": "وتتوقع betterhomes تسليم 50 ألف إلى 60 ألف وحدة فقط"
+    },
+    "photo_reason": "chart from the article figures (planner photo rejected: generic archive image, not from this article)"
+  },
+  {
+    "rank": 7,
+    "score": 3.7,
+    "score_reason": "New launch in Dubai South with a stated starting price; one source (Gulf News, developer-sourced); published 24 Dec.",
+    "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+    "domain": "gulfnews.com",
+    "published": "2026-12-24",
+    "title": "Tessera في Dubai South: 80 منزلا بأسعار تبدأ من 2.1 مليون درهم",
+    "bullets": [
+      "الأسعار تبدأ من 2.1 مليون درهم، بخطة سداد 35/65 واستلام مقرر في 2028",
+      "المشروع يضم منازل أفقية بغرفتين، ودوبلكس بغرفتين، وإقامات بثلاث غرف، مع مداخل منفصلة وتراسات",
+      "يبعد نحو 15 دقيقة عن مطار آل مكتوم الدولي، الذي يُخطط توسيعه باستثمار 128 مليار درهم"
+    ],
+    "keywords_en": [
+      "tessera",
+      "dubai south",
+      "launch",
+      "starting price",
+      "payment plan",
+      "al maktoum airport"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/business/property/al-ghurair-development-backs-low-density-living-in-dubai-south-1.500795097",
+        "domain": "gulfnews.com",
+        "file": "06.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "2.1",
+      "label": "مليون درهم: سعر البداية للوحدات",
+      "sub": "80 منزلا · تسليم مقرر في 2028"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  },
+  {
+    "rank": 8,
+    "score": 2.6,
+    "score_reason": "Government service consolidation with a single contact number; resident benefit but no direct property or economic impact; one source; published 24 Dec.",
+    "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+    "domain": "gulfnews.com",
+    "published": "2026-12-24",
+    "title": "رقم حكومي موحد 04-600 يجمع أربع جهات في دبي",
+    "bullets": [
+      "يتيح الرقم الموحد التواصل مع الجهات المشاركة عبر الهاتف والقنوات الرقمية",
+      "المرحلة الأولى تضم أربع جهات، بينها Dubai Airports والنيابة العامة في دبي، وعالجت أكثر من 90,000 مكالمة خلال التجربة",
+      "المتعاملون يمكنهم متابعة طلباتهم وتقديم الشكاوى وإنجاز بعض الخدمات رقميا"
+    ],
+    "keywords_en": [
+      "unified contact centre",
+      "04-600",
+      "dubai government",
+      "services 360",
+      "dubai airports"
+    ],
+    "update": false,
+    "allow_numbers": [],
+    "sources": [
+      {
+        "url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+        "domain": "gulfnews.com",
+        "file": "10.md"
+      },
+      {
+        "url": "https://www.wam.ae/en/article/c3wvvqm-dubai-finance-announces-official-start-operations",
+        "domain": "wam.ae",
+        "file": "17.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "90000",
+      "label": "مكالمة خلال فترة تجربة الرقم الموحد",
+      "sub": "أكثر من هذا العدد حسب دائرة المالية في دبي"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  }
+]

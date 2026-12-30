@@ -1,0 +1,5 @@
+CLAIM: "رقم حكومي موحد 04-600 يجمع أربع جهات في دبي" | STATUS: STATED | EVIDENCE: "Four government entities join first phase" / "single number, 04-600" (gulfnews) ; "Customers can reach participating government entities by calling 600-04" (WAM)
+CLAIM: "يتيح الرقم الموحد التواصل مع الجهات المشاركة عبر الهاتف والقنوات الرقمية" | STATUS: STATED | EVIDENCE: "communicate with participating government entities through a single contact number (600-04) and digital communication channels"
+CLAIM: "المرحلة الأولى تضم أربع جهات، بينها Dubai Airports والنيابة العامة في دبي، وعالجت أكثر من 90,000 مكالمة خلال التجربة" | STATUS: STATED | EVIDENCE: "Dubai Airports and Dubai Public Prosecution." (gulfnews) / "had handled more than 90,000 calls and 30,000 online chats" (WAM)
+CLAIM: "المتعاملون يمكنهم متابعة طلباتهم وتقديم الشكاوى وإنجاز بعض الخدمات رقميا" | STATUS: STATED | EVIDENCE: "track the progress of their applications, submit feedback and complaints, and complete eligible services digitally"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

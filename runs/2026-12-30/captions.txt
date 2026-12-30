@@ -1,0 +1,51 @@
+@khaled.estates daily carousel draft, 2026-12-30 (Dubai time). DRAFT ONLY: nothing posted. Approve by reply.
+
+TIME WINDOW
+Last 7 days, Dubai time: 2026-12-23 to 2026-12-30 (firecrawl_search tbs cdr:1,cd_min:12/23/2026,cd_max:12/30/2026). Results returned, so no qdr:w fallback was needed.
+
+KEPT STORIES (4 of 8 candidates; fewer than 10 qualified)
+
+1. إقامة من سنتين إلى عشر سنوات لمستثمري العقارات في دبي
+   Source: thenationalnews.com | https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/ | published 2026-12-30
+   Second source: gulfnews.com | https://gulfnews.com/uae/dubai/dubai-property-investors-get-residency-in-under-five-minutes-today-1.500799624
+   Score 4.5: official residency service for property investors (GDRFA with Dubai Land Department, Dubai Media Office). Two outlets agree.
+   Visual: slide 1, chart (stat: 5 minutes). No article photo: the lead image is a generic TheNational resizer graphic, unverified content.
+   Recommended archive image: https://www.thenationalnews.com/resizer/v2/72HRPLJXIFGZ5DTKGTBIPXVGL4.jpg (unverified content; check before use)
+
+2. أبوظبي: زيادة الإيجار عند التجديد تبدأ من يناير وتصل إلى عشرين في المئة
+   Source: thenationalnews.com | https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/ | published 2026-12-29
+   Second source: arabianbusiness.com | https://www.arabianbusiness.com/real-estate/abu-dhabi-rent-increase-rules-2027-new-limits-for-landlords-and-tenants
+   Score 4.2: rent-increase cap for renewals from 1 Jan 2027, regulator figures (Adrec, ADGM Registration Authority).
+   Visual: slide 2, chart (stat: 20 per cent). Article lead image is a Shutterstock photo (excluded).
+   Recommended archive image: none usable (lead image is Shutterstock-licensed).
+
+3. Dubai Land Department أوقفت 106 مكاتب عقارية بسبب الإعلانات المخالفة
+   Source: gulfbusiness.com | https://gulfbusiness.com/en/2026/real-estate-2/dubai-real-estate-crackdown-106-offices-suspended-1228-warnings-issued/ | published 2026-12-29
+   Second source: gulfnews.com | https://gulfnews.com/business/property/dubai-brokers-face-dh50000-fine-three-month-suspension-over-inappropriate-ads-1.500798563 | published 2026-12-28
+   Score 4.0: DLD enforcement on property advertising; figures are DLD figures given to Emarat Al Youm.
+   Visual: slide 3, chart (stat: 106). Gulf Business lead image is marked Getty Images, illustrative (excluded).
+   Recommended archive image: none usable (lead image is Getty-licensed).
+
+4. رقم حكومي موحد 04-600 يجمع أربع جهات في دبي
+   Source: gulfnews.com | https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304 | published 2026-12-24
+   Second source: wam.ae | https://www.wam.ae/en/article/c3wvvqm-dubai-finance-announces-official-start-operations | dated 24 December 2026
+   Score 2.6: government service consolidation (single number 04-600). Resident benefit; no direct property impact. Kept at the threshold.
+   Visual: slide 4, chart (stat: 90000 calls). Lead image is a generic Dubai Marina stock photo (not used: skyline).
+   Recommended archive image: none usable (generic skyline).
+
+Figures cross-checked across two outlets: all kept stories have two sources, and the figures match in both.
+Single-source figures: none among the kept stories.
+Unverified handover prices: none. No launch or handover story was kept.
+Unverified comparison bases: none. No transaction statistics were kept.
+AI illustrations: none used.
+Partner or sponsored content: none identified in kept stories.
+Story 1 "update": false. Story 4 is partly from a WAM release (official). No article photos were used; all four slides are charts.
+
+DROPPED CANDIDATES (not built)
+- قانونان جديدان للإيجار في دبي (gulfnews.com, 2026-12-28): repeat. The same URL was kept on 2026-12-29 with no new figure.
+- 11823 وحدة قيد الإنشاء قرب خط المترو الأزرق (zawya.com, 2026-12-28): single outlet. TradeArabia carries the same text but is not an allowed outlet. The "36 projects" figure is not in digits in the source.
+- قدرة الاقتراض عبر الرهن من أبرز اتجاهات سوق دبي في 2027 (khaleejtimes.com, 2026-12-24; with arabianbusiness.com outlook): repeat. The same URL was kept on 2026-12-27 with no new figure accepted by the gate.
+- Tessera في Dubai South (gulfnews.com, 2026-12-24): single outlet. No second allowed outlet found in the window (other hits were social posts and listing sites, not allowed outlets).
+- Not scraped or out of window: Khaleej Times rent-fall story (published 13 Nov 2026, outside window); Mallside handover (Zawya, date not confirmed inside window); RTA New Year hours (score below 2.5: temporary holiday timings); Mira work-permit service (employer-facing, not resident-facing).
+
+Note for the approver: fewer than 10 stories qualified this run (4 kept). Sources with no in-window results from the allowed list: none on the search queries used.

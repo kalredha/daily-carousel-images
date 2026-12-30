@@ -1,0 +1,54 @@
+[
+  {
+    "slide": 1,
+    "png": "01-dubai-unveils-three-new-residency-options-for-prop.png",
+    "article_url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 2,
+    "png": "02-abu-dhabi-announces-new-rental-index-allowing-rent.png",
+    "article_url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 3,
+    "png": "03-dubai-real-estate-crackdown-106-offices-suspended-.png",
+    "article_url": "https://gulfbusiness.com/en/2026/real-estate-2/dubai-real-estate-crackdown-106-offices-suspended-1228-warnings-issued/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 4,
+    "png": "04-dubai-launches-unified-government-contact-centre-t.png",
+    "article_url": "https://gulfnews.com/uae/government/dubai-launches-unified-government-contact-centre-to-streamline-public-services-1.500795304",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  }
+]

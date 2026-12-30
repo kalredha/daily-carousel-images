@@ -1,0 +1,5 @@
+CLAIM: "قدرة الاقتراض عبر الرهن من أبرز اتجاهات سوق دبي في 2027" | STATUS: STATED | EVIDENCE: "Betterhomes expects borrowing power, cash buying, and off-plan properties to be among the key trends next year"
+CLAIM: "تمويل الرهن شكّل ستة وخمسين في المئة من مبيعات betterhomes السكنية في الربع الثالث من 2026" | STATUS: STATED | EVIDENCE: "Mortgage finance accounted for 56 per cent of betterhomes' residential sales in the third quarter of 2026"
+CLAIM: "تسليم 136815 وحدة مقرر في 2027 حسب Dubai Land Department، وتتوقع betterhomes أن يكون الفعلي بين 50,000 و60,000 وحدة" | STATUS: STATED | EVIDENCE: "Dubai has 136,815 homes scheduled for delivery in 2027" / "according to Dubai Land Department data" / "betterhomes expects actual deliveries to be lower, at around 50,000 to 60,000 homes"
+CLAIM: "تسجيلات الإيجار على الملكية الحرة بلغت 384954 خلال أول 11 شهرا من 2026، بزيادة ستة فاصلة خمسة في المئة عن الفترة نفسها من العام السابق" | STATUS: STATED | EVIDENCE: "Freehold rental registrations reached 384,954 in the first 11 months of 2026, up 6.5 per cent from the same period last year"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

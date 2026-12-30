@@ -1,0 +1,5 @@
+CLAIM: "قانونان جديدان للإيجار في دبي: إشعار إخلاء قبل ثلاثة أشهر" | STATUS: STATED | EVIDENCE: "[Two newly issued laws introduce important changes to Dubai’s rental regulations]" / "1\. Three-month eviction notice"
+CLAIM: "المالك ملزم بإبلاغ المستأجر بأسباب الإخلاء قبل ثلاثة أشهر على الأقل، إلا إذا اتفق الطرفان على غير ذلك" | STATUS: STATED | EVIDENCE: "Landlords must inform tenants of the grounds for eviction at least three months in advance, unless both parties agree otherwise."
+CLAIM: "لا يحق لأي طرف المطالبة بمدفوعات أو تعويضات عن عقد إيجار غير مسجل" | STATUS: STATED | EVIDENCE: "Neither party can claim payments or compensation arising from an unregistered agreement."
+CLAIM: "أمام الطرفين ثلاثة أشهر لتسجيل عقود الإيجار القائمة في Ejari، ويمكن تمديد المهلة ثلاثة أشهر أخرى" | STATUS: STATED | EVIDENCE: "Landlords and tenants subject to the legislation have three months from its commencement to comply with its requirements, including registering outstanding tenancy contracts (ejari)." / "The DLD director general can grant a further three-month extension if necessary."
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)
