@@ -1,0 +1,75 @@
+[
+  {
+    "slide": 1,
+    "png": "01-dubai-launches-5-minute-online-visa-applications-f.png",
+    "article_url": "https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.7
+  },
+  {
+    "slide": 2,
+    "png": "02-dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billio.png",
+    "article_url": "https://www.khaleejtimes.com/business/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  },
+  {
+    "slide": 3,
+    "png": "03-dubai-property-tokenisation-expands-as-stake-compl.png",
+    "article_url": "https://www.arabianbusiness.com/real-estate/dubai-property-tokenisation-expands-as-stake-completes-first-deal-involving-two-city-walk-apartments",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.8
+  },
+  {
+    "slide": 4,
+    "png": "04-dubai-airports-see-over-72-million-travellers-janu.png",
+    "article_url": "https://www.khaleejtimes.com/business/aviation/dubai-airports-see-over-72-million-travellers-january-2027",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": {
+      "type": "data",
+      "kind": null,
+      "source_domain": null,
+      "credit_read": null,
+      "credit_on_slide": false,
+      "license": null,
+      "place_confirmed": false
+    },
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.8
+  },
+  {
+    "slide": 5,
+    "png": "05-no-forms-no-follow-ups-how-abu-dhabis-tamm-is-tran.png",
+    "article_url": "https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "compare",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.85
+  }
+]

@@ -1,0 +1,8 @@
+CLAIM: "TAMM AutoGov ينجز الخدمات قبل أن يطلبها المتعامل في أبوظبي" | STATUS: STATED | EVIDENCE: 08.md "an AI feature on the TAMM platform that completes government services for people before they have to ask"; 07.md "Abu Dhabi Department of Government Empowerment has won the ‘Best Government Innovation’ award"
+CLAIM: "فازت خدمة TAMM AutoGov بجائزة أفضل ابتكار حكومي في UAE Innovates 2026" | STATUS: STATED | EVIDENCE: 08.md "TAMM AutoGov wins Best Government Innovation Award at UAE Innovates 2026"
+CLAIM: "تكمل الخدمة المعاملة تلقائياً وفق الأهلية والموافقة المسبقة" | STATUS: STATED | EVIDENCE: 08.md "AutoGov delivers services proactively and carries them out automatically, based on the customer’s eligibility and prior consent."
+CLAIM: "فلا يحتاج المتعامل إلى تقديم طلب أو متابعة" | STATUS: STATED | EVIDENCE: 08.md "which reduces the need to submit applications and follow up on transactions"
+CLAIM: "أنجزت الخدمة أكثر من 73,000 معاملة منذ إطلاقها في أكتوبر 2025" | STATUS: STATED | EVIDENCE: 08.md "More than 73,000 transactions completed since launch in October 2025, with 207,000+ more scheduled for their due dates"
+CLAIM: "ويستفيد منها أكثر من 110,000 متعامل" | STATUS: STATED | EVIDENCE: 08.md "More than 110,000 customers have benefited, with a satisfaction rate of around 94 per cent"
+NOTE: 73,000 and 110,000 figures appear only in the government press release (08.md); no second outlet carries them (single-source).
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

@@ -1,0 +1,59 @@
+{
+  "runDate": "2026-12-31",
+  "stories": [
+    {
+      "index": 1,
+      "title": "طلب إقامة المستثمرين العقاريين عبر Taskeen في أقل من خمس دقائق",
+      "url": "https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "1",
+          "detail": "\"1\" appears near example wording in the source; confirm it is a stated fact"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares taskeen, property investors, residency, golden visa, dubai land department, gdrfa with https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/ (2026-12-30)"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "نمو دبي الحقيقي +0.5% في الربع الثالث.. والعقارات -2.1%",
+      "url": "https://www.khaleejtimes.com/business/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 3,
+      "title": "العقارات المرمّزة في دبي قد تبلغ 60 مليار درهم بحلول 2033",
+      "url": "https://www.arabianbusiness.com/real-estate/dubai-property-tokenisation-expands-as-stake-completes-first-deal-involving-two-city-walk-apartments",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 4,
+      "title": "مطار دبي يتوقع 7.2 مليون مسافر في يناير 2027",
+      "url": "https://www.khaleejtimes.com/business/aviation/dubai-airports-see-over-72-million-travellers-january-2027",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 5,
+      "title": "TAMM AutoGov ينجز الخدمات قبل أن يطلبها المتعامل في أبوظبي",
+      "url": "https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001",
+      "failed": false,
+      "findings": []
+    }
+  ],
+  "kept": 5,
+  "dropped": 0,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

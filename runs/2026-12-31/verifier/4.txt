@@ -1,0 +1,8 @@
+CLAIM: "مطار دبي يتوقع 7.2 مليون مسافر في يناير 2027" | STATUS: STATED | EVIDENCE: 01.md "with 7.2 million passengers expected to travel through its terminals in January 2027"; 02.md "expected to welcome more than 7.2 million guests in January"
+CLAIM: "أكثر من 3 ملايين مسافر متوقعين في أول 12 يوماً من يناير وحدها" | STATUS: STATED | EVIDENCE: 01.md "More than 3 million travellers are expected to pass through DXB in the first 12 days alone"
+CLAIM: "بحسب Dubai Airports" | STATUS: STATED | EVIDENCE: 02.md "its operator Dubai Airports said"
+CLAIM: "متوسط يومي متوقع 232,000 مسافر" | STATUS: STATED | EVIDENCE: 02.md "Daily traffic is projected to average 232,000 guests, peaking at approximately 265,000 on Sunday, January 3."
+CLAIM: "مع ذروة قرب 265,000 يوم الأحد 3 يناير" | STATUS: STATED | EVIDENCE: 02.md "peaking at approximately 265,000 on Sunday, January 3"
+CLAIM: "توقّع المطار في ديسمبر 2026 نحو 7 ملايين مسافر" | STATUS: STATED | EVIDENCE: 02.md "In December, Dubai Airports said it expected to handle seven million passengers"
+CLAIM: "وعادت شركات كبرى مثل British Airways وAir France وLufthansa إلى DXB خلال الشهرين الماضيين" | STATUS: STATED | EVIDENCE: 02.md "Several major airlines have resumed their flight operations in the past two months to DXB ... These include British Airways, Air France, Lufthansa, Eurowings, Aegean and Philippine Airlines."
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

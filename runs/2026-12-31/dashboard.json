@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-31",
+  "summary": {
+    "candidates": 5,
+    "kept": 5,
+    "dropped": 0,
+    "photo_ok": 0,
+    "photo_failed": 0,
+    "portrayed_as_photo": 0,
+    "charts": 5,
+    "placeholders": 0,
+    "reasons": {
+      "no_lead_image": 5
+    }
+  },
+  "rows": [
+    {
+      "id": "2026-12-31-S01",
+      "rank": 1,
+      "title": "طلب إقامة المستثمرين العقاريين عبر Taskeen في أقل من خمس دقائق",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-31-S02",
+      "rank": 2,
+      "title": "نمو دبي الحقيقي +0.5% في الربع الثالث.. والعقارات -2.1%",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-31-S03",
+      "rank": 3,
+      "title": "العقارات المرمّزة في دبي قد تبلغ 60 مليار درهم بحلول 2033",
+      "domain": "arabianbusiness.com",
+      "url": "https://www.arabianbusiness.com/real-estate/dubai-property-tokenisation-expands-as-stake-completes-first-deal-involving-two-city-walk-apartments",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-31-S04",
+      "rank": 4,
+      "title": "مطار دبي يتوقع 7.2 مليون مسافر في يناير 2027",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/aviation/dubai-airports-see-over-72-million-travellers-january-2027",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart used: the article lead photo carries a Photo credit line that the slide builder prints, and credits never appear on slides",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2026-12-31-S05",
+      "rank": 5,
+      "title": "TAMM AutoGov ينجز الخدمات قبل أن يطلبها المتعامل في أبوظبي",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "no_candidate",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_lead_image",
+      "reason": "No lead image found in the scrape, and no archive or library photo matched.",
+      "remedy": {
+        "label": "No lead image in scrape",
+        "fix": "Capture the page screenshot and crop the lead photo (capture-photo.js), per the prompt step 8."
+      },
+      "placeholder": false
+    }
+  ]
+}

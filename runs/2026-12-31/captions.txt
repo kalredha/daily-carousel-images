@@ -1,0 +1,96 @@
+@khaled.estates daily carousel log, run date 2026-12-31 (Dubai time). DRAFT ONLY: nothing posted; awaiting your approval by reply.
+
+TIME WINDOW
+- 2026-12-24 to 2026-12-31 (last 7 days, Dubai time). Search: firecrawl_search, tbs cdr:1,cd_min:12/24/2026,cd_max:12/31/2026, includeDomains limited to the permitted outlets. The date-filtered search returned results, so no qdr:w fallback was used.
+
+KEPT STORIES (ranked)
+
+1. طلب إقامة المستثمرين العقاريين عبر Taskeen في أقل من خمس دقائق
+   - Source domain: khaleejtimes.com; second source gulfnews.com
+   - URL: https://www.khaleejtimes.com/business/dubai-launches-5-minute-online-visa-applications-for-property-investors
+   - Also: https://gulfnews.com/uae/dubai/dubai-property-investors-get-residency-in-under-five-minutes-today-1.500799624
+   - Published: 2026-12-29
+   - Score 4.15: relevance 5 (property investors' residency and family sponsorship), impact 3, recency 5, reliability 4 (GDRFA and DLD service; two outlets).
+   - UPDATE: true. Earlier run on 2026-12-30 (thenationalnews) covered this service. New figures in this version: "less than five minutes" processing time; thresholds of Dh400,000 (joint ownership share), Dh1 million (retired investor, five-year) and Dh2 million (ten-year Golden residency), all from Khaleej Times. Not in the 30 Dec entry.
+   - allow_numbers: none. Title and bullets use "خمس دقائق" as words, matching "less than five minutes".
+   - Visual: chart (stat) "5", label "دقائق أو أقل لتقديم طلب الإقامة".
+   - Single-source figure: the Dh400,000, Dh1 million and Dh2 million thresholds appear only in Khaleej Times.
+
+2. نمو دبي الحقيقي +0.5% في الربع الثالث.. والعقارات -2.1%
+   - Source domain: khaleejtimes.com; second source wam.ae
+   - URL: https://www.khaleejtimes.com/business/dubais-gdp-grows-28-in-2026-q3-to-hit-dh251-billion
+   - Also: https://www.wam.ae/en/article/c40ghlf-dubai%E2%80%99s-economy-sustains-growth-strengthens
+   - Published: 2026-12-30
+   - Score 3.95: relevance 3 (real estate contracted 2.1% in real terms), impact 4 (GDP about Dh251bn at current prices), recency 5, reliability 5 (official WAM and Dubai Data and Statistics Establishment figures).
+   - Basis: WAM states the +2.8% growth is at current prices and +0.5% is real. The Khaleej Times headline reads "grows 2.8%" without the basis; the slide uses the WAM basis.
+   - Visual: chart (stat) "-2.1%", label "نشاط العقارات بالأسعار الحقيقية، الربع الثالث 2026".
+
+3. العقارات المرمّزة في دبي قد تبلغ 60 مليار درهم بحلول 2033
+   - Source domain: arabianbusiness.com; second source zawya.com (developer press release from Driven | Forbes Global Properties)
+   - URL: https://www.arabianbusiness.com/real-estate/dubai-property-tokenisation-expands-as-stake-completes-first-deal-involving-two-city-walk-apartments
+   - Also: https://www.zawya.com/en/press-release/companies-news/driven-forbes-global-properties-supports-stakes-first-tokenized-property-transaction-as-digital-ownership-reshapes-dubai-real-estate-investment-3298562
+   - Published: 2026-12-29
+   - Score 3.65: relevance 4 (investors), impact 3 (projection of AED60bn by 2033, about 7% of transactions), recency 4, reliability 4.
+   - Single-source figure (independent outlet): the AED60bn by 2033 and 7% projection are attributed to Dubai Land Department projections in arabianbusiness and the developer press release. The press release counts as one source, so this figure has no second independent outlet.
+   - Dollar figure in source ($16.3bn) is not used; the slide uses AED only.
+   - Visual: chart (stat) "60", label "مليار درهم: قيمة العقارات المرمّزة المتوقعة بحلول 2033".
+
+4. مطار دبي يتوقع 7.2 مليون مسافر في يناير 2027
+   - Source domain: khaleejtimes.com; second source gulfnews.com
+   - URL: https://www.khaleejtimes.com/business/aviation/dubai-airports-see-over-72-million-travellers-january-2027
+   - Also: https://gulfnews.com/business/aviation/flying-from-dubai-in-january-2027-dxb-issues-travel-advisory-ahead-of-passenger-rush-1.500800466
+   - Published: 2026-12-30
+   - Score 3.6: relevance 2 (airport traffic, indirect link to residents and property), impact 4 (passenger footfall and tourism), recency 5, reliability 5 (operator forecast, stated as a forecast).
+   - Figures are forecasts from Dubai Airports, stated as "expected"; not actuals.
+   - Photo decision: the Khaleej Times lead photo has a credit line "Photo: Dubai Airports". The slide builder prints that line on the slide, and credits never appear on slides, so the photo was not used. Credit recorded here only.
+   - Visual: chart (stat) "7.2", label "مليون مسافر متوقع عبر مطار دبي الدولي في يناير 2027".
+
+5. TAMM AutoGov ينجز الخدمات قبل أن يطلبها المتعامل في أبوظبي
+   - Source domain: gulfnews.com; second source zawya.com (government press release)
+   - URL: https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001
+   - Also: https://www.zawya.com/en/press-release/government-news/tamm-autogov-wins-best-government-innovation-award-at-uae-innovates-2026-3298555
+   - Published: 2026-12-28
+   - Score 2.95: relevance 3 (government services for Abu Dhabi residents), impact 2, recency 4, reliability 4.
+   - Note: the service is an award story about a feature launched October 2025, not a new service.
+   - Single-source figures: 73,000 transactions completed, 207,000+ scheduled and more than 110,000 customers are in the government press release only.
+   - Visual: chart (compare) "معاملات AutoGov منذ إطلاقه في أكتوبر 2025": منجزة 73,000; مجدولة أكثر من 207,000.
+   - Lead image on the Gulf News article is an Abu Dhabi skyline; not used (generic skyline).
+
+VISUAL MIX
+- Chart: 5 (stat 4, compare 1). Photo: 0. AI illustration: 0. Placeholder: 0.
+- No photo credits or captions on any slide.
+- Page captures: none.
+- Library photos: none used.
+
+REPEAT CHECK
+- Repeat history: 14 days from main ledger plus run branches (2026-12-24 to 2026-12-30). Story 1 is the only repeat; marked update with new figures listed above.
+- Items skipped as repeats (already run in the window): Abu Dhabi rent index (thenationalnews 2026-12-29), Dubai rental law and 3-month eviction (gulfnews, khaleejtimes, thenationalnews, 2026-12-25 to 12-29), Dubai Land Department brokers suspended (gulfbusiness 2026-12-30), Housing Pulse (zawya 2026-12-29), DAMAC Dh15.8bn contracts (zawya 2026-12-26), 136,815 homes in 2027 (khaleejtimes 2026-12-27), Mira (khaleejtimes 2026-12-24).
+
+CANDIDATES NOT KEPT (not built)
+- Dubai property sales and mortgage totals Dh638bn for 11 months of 2026 and Abu Dhabi Dh213bn (gulfnews 2026-12-29): only one outlet found; combined sales and mortgage basis; no same-period 2025 comparison, so not verifiable on one basis.
+- Blue Line: 11,823 off-plan units within 1 km of the Metro Blue Line (zawya 2026-12-28): one outlet; count from Realton, a platform for agents.
+- Five most expensive Dubai apartment sales in 2026, combined Dhs1.41bn (gulfbusiness 2026-12-30): one outlet.
+- Capella Hotels Dubai Peninsula, 115 rooms, opening 2030 (arabianbusiness 2026-12-30): one outlet.
+- UAE FDI Dh177.3bn in 2025 (gulfnews 2026-12-28): one outlet; 2025 data.
+- Registered tenancy contracts 2025 up 6% in volume and 17% in value, 1.38 million contracts worth Dh126.4bn (khaleejtimes 2026-12-30): one outlet.
+- Khaleej Times American buyers story, residential sales down 40.1% year on year in November (khaleejtimes 2026-12-25): the 40.1% figure has no second outlet and its basis (UAE or Dubai) is unclear.
+- Dubai NYE metro and road closures: temporary, no property or resident impact beyond the night.
+
+HANDOVER PRICES
+- None of the kept stories is a handover or launch story. No unverified launch price.
+
+UNVERIFIED COMPARISON BASES
+- None kept. The Dubai sales story was dropped for this reason.
+
+ARCHIVE IMAGE (one recommended per story; none is verified for reuse)
+1. https://media.assettype.com/gulfnews%2F2026-12-29%2Fx6quqwvq%2FWhatsApp_Image_2026_12_29_at_12_07_13_PM.jpeg (gulfnews lead image; content not checked, may be a screenshot)
+2. none suitable (khaleejtimes lead is a generic BreakingNewsDefault placeholder; WAM lead https://assets.wam.ae/resource/anp0a4271ka1lt7pd.jpg content not checked)
+3. https://www.arabianbusiness.com/cloud/2026/12/28/Dubai-real-estate-stake.jpg (content not checked)
+4. https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-15/6sa9pdt1/Dubai-airport-Winter-Peak.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=235,0,2538,1692 (credit: Photo: Dubai Airports; credit must not appear on the slide)
+5. none suitable (gulfnews lead is an Abu Dhabi skyline; zawya press release has no lead image)
+
+EXCLUDED FOR REPEAT OR CC BY
+- No CC BY photo was considered. No AI illustration generated; none in the repo was matched.
+
+FIRECRAWL CREDITS
+- About 42 search credits (21 searches at 2 each), plus 11 page scrapes. No low-balance or failed-call stop.

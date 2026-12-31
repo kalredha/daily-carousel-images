@@ -1,0 +1,9 @@
+CLAIM: "نمو دبي الحقيقي +0.5% في الربع الثالث" | STATUS: STATED | EVIDENCE: 04.md "real GDP grew by 0.5% to reach AED239 billion"
+CLAIM: "والعقارات -2.1%" | STATUS: STATED | EVIDENCE: 04.md "Real Estate also recorded a slight decline of 2.1%"
+CLAIM: "بلغ الناتج المحلي بالأسعار الجارية نحو 251 مليار درهم في الربع الثالث من 2026" | STATUS: STATED | EVIDENCE: 04.md "GDP at current prices reaching approximately AED251 billion"
+CLAIM: "بنمو +2.8%" | STATUS: STATED | EVIDENCE: 04.md "representing growth of 2.8%"
+CLAIM: "الناتج الحقيقي بلغ 239 مليار درهم بنمو +0.5%" | STATUS: STATED | EVIDENCE: 04.md "real GDP grew by 0.5% to reach AED239 billion"
+CLAIM: "وتصدّرت الكهرباء والمياه (+13.1%) والخدمات المالية (+9.4%) النمو" | STATUS: STATED | EVIDENCE: 04.md "Electricity and Water topped the fastest-growing sectors" ; "The Financial Services sector maintained its strong performance, recording 9.4% real growth"; 04.md "The sector topped the list of fastest-growing economic activities, recording 13.1% growth"
+CLAIM: "تراجع نشاط العقارات بنسبة -2.1% بالأسعار الحقيقية" | STATUS: STATED | EVIDENCE: 04.md "Some economic activities recorded real declines during Q3 2026, most notably Accommodation and Food, and Wholesale and Retail Trade. Real Estate also recorded a slight decline of 2.1%"
+CLAIM: "بينما نمت الإنشاءات +3.9%" | STATUS: STATED | EVIDENCE: 04.md "The Construction sector recorded 3.9% real growth"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

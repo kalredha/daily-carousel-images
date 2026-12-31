@@ -1,0 +1,11 @@
+CLAIM: "طلب إقامة المستثمرين العقاريين عبر Taskeen في أقل من خمس دقائق" | STATUS: STATED | EVIDENCE: 10.md "a new digital service that promises to complete applications in less than five minutes"; 11.md "submit their residency applications in less than five minutes"
+CLAIM: "ثلاثة مسارات: سنتان لمن يملك العقار باسمه" | STATUS: STATED | EVIDENCE: 11.md "Individuals who own qualifying property in Dubai in their own name can apply without a minimum property valuation requirement"
+CLAIM: "وخمس سنوات للمستثمر المتقاعد من عمر 55 عاماً فأكثر" | STATUS: STATED | EVIDENCE: 11.md "Property owners aged 55 and above may qualify for renewable five-year residency"
+CLAIM: "وعشر سنوات للإقامة الذهبية" | STATUS: STATED | EVIDENCE: 10.md "The service offers three options: a two-year property investor residency, a five-year retired investor residency and a 10-year golden residency for real estate investors."
+CLAIM: "حصة ملكية مشتركة لا تقل عن 400,000 درهم" | STATUS: STATED | EVIDENCE: 11.md "For jointly owned properties, an applicant’s ownership share must be worth at least Dh400,000."
+CLAIM: "عقارات لا تقل عن 1 مليون درهم للمتقاعد" | STATUS: STATED | EVIDENCE: 11.md "Property owners aged 55 and above may qualify for renewable five-year residency if they hold eligible real estate investments worth at least Dh1 million"
+CLAIM: "عقار واحد على الأقل بقيمة 2 مليون درهم للإقامة الذهبية" | STATUS: STATED | EVIDENCE: 11.md "Real estate investors owning one or more qualifying properties valued at a minimum of Dh2 million can apply for renewable ten-year residency."
+CLAIM: "تُقدَّم الطلبات إلكترونياً عبر Taskeen في أقل من خمس دقائق" | STATUS: STATED | EVIDENCE: 11.md "submit their residency applications in less than five minutes"
+CLAIM: "مع كفالة الأسرة في الفئات الثلاث" | STATUS: STATED | EVIDENCE: 10.md "Family sponsorship is available under all three residency categories, subject to the applicable regulations."
+CLAIM: "وأطلقتها GDRFA Dubai بالتعاون مع Dubai Land Department" | STATUS: STATED | EVIDENCE: 10.md "launched by the General Directorate of Identity and Foreigners Affairs – Dubai (GDRFA) in collaboration with the Dubai Land Department (DLD)"
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)

@@ -1,0 +1,8 @@
+CLAIM: "العقارات المرمّزة في دبي قد تبلغ 60 مليار درهم بحلول 2033" | STATUS: STATED | EVIDENCE: 05.md "tokenised real estate could reach AED60bn ($16.3bn) by 2033"
+CLAIM: "أتمت Stake أول صفقة مرمّزة لها، شملت شقتين في City Walk" | STATUS: STATED | EVIDENCE: 05.md "Stake completed its first tokenised property transaction involving two apartments in City Walk"
+CLAIM: "وفّرتهما Driven | Forbes Global Properties" | STATUS: STATED | EVIDENCE: 05.md "Driven \| Forbes Global Properties sourced the residential properties for Stake"
+CLAIM: "تتوقع دائرة الأراضي والأملاك في دبي أن تبلغ العقارات المرمّزة 60 مليار درهم بحلول 2033" | STATUS: STATED | EVIDENCE: 05.md "Dubai Land Department projections indicate that tokenised real estate could reach AED60bn ($16.3bn) by 2033"
+CLAIM: "بما يعادل نحو سبعة في المئة من تصرفات العقارات في الإمارة" | STATUS: STATED | EVIDENCE: 05.md "representing around 7 per cent of property transactions in the emirate"
+CLAIM: "يمنح النموذج المستثمر حصة جزئية في العقار وحصة من دخل الإيجار المناظر" | STATUS: STATED | EVIDENCE: 05.md "investors acquire a fractional interest in a property and receive a corresponding share of its rental income"
+CLAIM: "وترى الشركتان أنه قد يخفض حواجز الدخول أمام المستثمرين الجدد والدوليين" | STATUS: STATED | EVIDENCE: 05.md "The companies said the approach could lower barriers to entry for first-time and international investors."
+VERDICT: PASS (NOT FOUND: 0, DERIVED: 0)
