@@ -1,0 +1,7 @@
+CLAIM: "قانون الإيجار الجديد يلزم المالك بإخطار المستأجر قبل ثلاثة أشهر" | STATUS: STATED | EVIDENCE: "Landlords must inform tenants of the grounds for eviction at least three months in advance, unless both parties agree otherwise."
+CLAIM: "يسري قانون مركز نزاعات الإيجار ابتداءً من 1 يناير 2027" | STATUS: STATED | EVIDENCE: "Law No. (25) of 2026 concerning the Rental Disputes Centre comes into effect on January 1, 2027."
+CLAIM: "وتُقبل الاستئنافات على الأحكام الابتدائية التي تتجاوز قيمة المطالبة فيها 100 ألف درهم" | STATUS: STATED | EVIDENCE: "First-instance rulings can be appealed for claims exceeding Dh100,000."
+CLAIM: "يملك المالك والمستأجر ثلاثة أشهر منذ بدء السريان لتسجيل العقود غير المسجلة" | STATUS: STATED | EVIDENCE: "Landlords and tenants subject to the legislation have three months from its commencement to comply with its requirements, including registering outstanding tenancy contracts (ejari)."
+CLAIM: "ولا يحق لأي منهما المطالبة بمدفوعات بموجب عقد غير مسجل" | STATUS: STATED | EVIDENCE: "Neither party can claim payments or compensation arising from an unregistered agreement."
+CLAIM: "تُرَد نصف رسوم تسجيل الدعوى عند التوصل إلى تسوية ناجحة بالوساطة بعد توقيعها من الطرفين وتصديق القاضي عليها" | STATUS: STATED | EVIDENCE: "Successful mediation results in a binding settlement once signed by both parties and approved by the supervising judge. Half the case registration fee will also be refunded."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

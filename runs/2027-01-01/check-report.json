@@ -1,0 +1,105 @@
+{
+  "runDate": "2027-01-01",
+  "stories": [
+    {
+      "index": 1,
+      "title": "قانون الإيجار الجديد يلزم المالك بإخطار المستأجر قبل ثلاثة أشهر",
+      "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "1",
+          "detail": "\"1\" appears near example wording in the source; confirm it is a stated fact"
+        },
+        {
+          "level": "warn",
+          "code": "same_outlet_only",
+          "where": "sources",
+          "detail": "all sources are from one domain"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares eviction notice, rental disputes centre with https://www.khaleejtimes.com/uae/legal/dubai-new-tenancy-law-landlords-tenants-legal-expert-eviction-period-rental-contract (2026-12-28)"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares eviction notice, tenants with https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995 (2026-12-27)"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "أبوظبي تحدد سقوف زيادة الإيجار عند التجديد ابتداءً من يناير 2027",
+      "url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares abu dhabi, rental index, rent increase, adrec, adgm, renewal with https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/ (2026-12-30)"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "أكثر من 11 ألف وحدة قيد الإنشاء قرب مسار المترو الأزرق",
+      "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        },
+        {
+          "level": "warn",
+          "code": "possible_repeat",
+          "where": "story",
+          "detail": "shares dubai metro, blue line with https://www.wam.ae/en/article/17leo9a-uae-advances-national-development-through (2026-12-27)"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "أغلى خمس شقق بيعت في دبي خلال 2026 بإجمالي 1.41 مليار درهم",
+      "url": "https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "2026",
+          "detail": "\"2026\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "مبيعات الخارطة تتراجع بنحو الربع في تسعة أشهر والأسعار تستقر",
+      "url": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "same_outlet_only",
+          "where": "sources",
+          "detail": "all sources are from one domain"
+        }
+      ]
+    }
+  ],
+  "kept": 4,
+  "dropped": 1,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

@@ -1,0 +1,5 @@
+CLAIM: "أغلى خمس شقق بيعت في دبي خلال 2026 بإجمالي 1.41 مليار درهم" | STATUS: STATED | EVIDENCE: "Dubai’s five most expensive apartment sales in 2026 reached a combined value of Dhs1.41bn"
+CLAIM: "أعلى صفقة كانت لشقة بست غرف في Aman Residences بقيمة 422 مليون درهم" | STATUS: STATED | EVIDENCE: "A six-bedroom apartment at Aman Residences, Dubai, developed by H&H Development on Dubai Peninsula in Jumeirah 2, topped the ranking with a sale price of Dhs422m."
+CLAIM: "ثلاث من الصفقات الخمس في مشروعات H&H Development، وجميعها بيعت على الخارطة" | STATUS: STATED | EVIDENCE: "All five apartments were sold off-plan across four developments by three developers: H&H Development, OMNIYAT and Binghatti." / "H&H Development’s Dubai Peninsula in Jumeirah 2 accounted for three of the five transactions"
+CLAIM: "تراوح سعر القدم المربع بين 7,199 و13,525 درهماً وفق تحليل Al Masdar Al Aqaari لبيانات دائرة الأراضي والأملاك" | STATUS: STATED | EVIDENCE: "with prices ranging from Dhs7,199 to Dhs13,525 per sq ft." / "according to an analysis of Dubai Land Department (DLD) sales data by Al Masdar Al Aqaari."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

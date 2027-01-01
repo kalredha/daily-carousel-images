@@ -1,0 +1,201 @@
+[
+  {
+    "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+    "domain": "gulfnews.com",
+    "published": "2026-12-29",
+    "title": "قانون الإيجار الجديد يلزم المالك بإخطار المستأجر قبل ثلاثة أشهر",
+    "bullets": [
+      "يسري قانون مركز نزاعات الإيجار ابتداءً من 1 يناير 2027، وتُقبل الاستئنافات على الأحكام الابتدائية التي تتجاوز قيمة المطالبة فيها 100 ألف درهم",
+      "يملك المالك والمستأجر ثلاثة أشهر منذ بدء السريان لتسجيل العقود غير المسجلة، ولا يحق لأي منهما المطالبة بمدفوعات بموجب عقد غير مسجل",
+      "تُرَد نصف رسوم تسجيل الدعوى عند التوصل إلى تسوية ناجحة بالوساطة بعد توقيعها من الطرفين وتصديق القاضي عليها"
+    ],
+    "keywords_en": [
+      "dubai rental law",
+      "eviction notice",
+      "ejari",
+      "rental disputes centre",
+      "tenants"
+    ],
+    "update": true,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+        "domain": "gulfnews.com",
+        "file": "06.md"
+      },
+      {
+        "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+        "domain": "gulfnews.com",
+        "file": "11.md"
+      }
+    ],
+    "og_image": "https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "3",
+      "label": "أشهر إشعار مسبق قبل الإخلاء"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg",
+      "attribution": "Photo: gulfnews.com",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+      "credit_note": "lead image, caption not checked: review before publishing"
+    },
+    "photo_override": "planner chose none photo (lead image fallback (caption not checked)); overridden to chart: photo is generic or not topic-matched"
+  },
+  {
+    "url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+    "domain": "khaleejtimes.com",
+    "published": "2026-12-29",
+    "title": "أبوظبي تحدد سقوف زيادة الإيجار عند التجديد ابتداءً من يناير 2027",
+    "bullets": [
+      "لا زيادة إذا كان الإيجار الحالي يعادل مؤشر الإيجار أو يقل عنه بنسبة لا تتجاوز خمسة في المئة",
+      "يرتفع السقف تدريجياً من خمسة في المئة إلى عشرين في المئة كلما ابتعد الإيجار الحالي عن مؤشر الإيجار إلى الأسفل",
+      "يُحسب السقف عبر حاسبة مؤشر الإيجار على موقعي Adrec وADGM باستخدام رقم العقد وتاريخ الانتهاء والقيمة الحالية"
+    ],
+    "keywords_en": [
+      "abu dhabi",
+      "rental index",
+      "rent increase",
+      "adrec",
+      "adgm",
+      "renewal"
+    ],
+    "update": true,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+        "domain": "khaleejtimes.com",
+        "file": "05.md"
+      },
+      {
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+        "domain": "thenationalnews.com",
+        "file": "10.md"
+      }
+    ],
+    "og_image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-29/6fccc8j5/ADGM-Abu-Dhabis-International-Financial-Centre.jpg",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "20",
+      "label": "أعلى سقف زيادة مسموح به عند التجديد"
+    },
+    "photo": {
+      "kind": "article",
+      "url": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-29/6fccc8j5/ADGM-Abu-Dhabis-International-Financial-Centre.jpg",
+      "attribution": "Photo: khaleejtimes.com",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+      "credit_note": "lead image, caption not checked: review before publishing"
+    },
+    "photo_override": "planner chose none photo (lead image fallback (caption not checked)); overridden to chart: photo is generic or not topic-matched"
+  },
+  {
+    "url": "https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/",
+    "domain": "gulfbusiness.com",
+    "published": "2026-12-30",
+    "title": "أغلى خمس شقق بيعت في دبي خلال 2026 بإجمالي 1.41 مليار درهم",
+    "bullets": [
+      "أعلى صفقة كانت لشقة بست غرف في Aman Residences بقيمة 422 مليون درهم",
+      "ثلاث من الصفقات الخمس في مشروعات H&H Development، وجميعها بيعت على الخارطة",
+      "تراوح سعر القدم المربع بين 7,199 و13,525 درهماً وفق تحليل Al Masdar Al Aqaari لبيانات دائرة الأراضي والأملاك"
+    ],
+    "keywords_en": [
+      "dubai luxury apartments",
+      "off-plan",
+      "aman residences",
+      "dubai land department",
+      "h&h development"
+    ],
+    "update": false,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/",
+        "domain": "gulfbusiness.com",
+        "file": "01.md"
+      },
+      {
+        "url": "https://www.zawya.com/en/press-release/companies-news/dubais-5-most-expensive-apartment-sales-of-2026-revealed-3383889",
+        "domain": "zawya.com",
+        "file": "02.md"
+      }
+    ],
+    "og_image": "https://media.gulfbusiness.com/2026/12/dubai-apartment-1024x575.webp",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "1.41",
+      "label": "مليار درهم إجمالي أغلى خمس صفقات"
+    },
+    "photo": {
+      "kind": "archive",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/21/dubai-real-estate.png",
+      "attribution": "Photo: arabianbusiness.com (2026-12-21)",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+      "credit_note": "no credit shown: confirm it is the outlet's own before publishing",
+      "archive_id": "ab-2026-12-21-offplan"
+    },
+    "photo_override": "planner chose none photo (archive photo ab-2026-12-21-offplan (2026-12-21)); overridden to chart: photo is generic or not topic-matched"
+  },
+  {
+    "url": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+    "domain": "gulfnews.com",
+    "published": "2026-12-29",
+    "title": "مبيعات الخارطة تتراجع بنحو الربع في تسعة أشهر والأسعار تستقر",
+    "bullets": [
+      "بلغت المبيعات السكنية على الخارطة في الأشهر التسعة الأولى 268.9 مليار درهم وفق Colliers",
+      "تراجعت هذه المبيعات بنحو الربع خلال الفترة نفسها",
+      "تراجعت أسعار الشقق بنحو أربعة في المئة في الربع الثالث قبل أن تستقر إلى حد كبير"
+    ],
+    "keywords_en": [
+      "off-plan",
+      "dubai property sales",
+      "colliers",
+      "apartment prices",
+      "dubai property"
+    ],
+    "update": true,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+        "domain": "gulfnews.com",
+        "file": "08.md"
+      },
+      {
+        "url": "https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225",
+        "domain": "gulfnews.com",
+        "file": "12.md"
+      }
+    ],
+    "og_image": "https://media.assettype.com/gulfnews%2F2026-10-19%2F83wpnihr%2Fnewsml_afp_com_20261019T150030Z_doc_d3qr777.jpeg",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "268.9",
+      "label": "مليار درهم مبيعات الخارطة، تسعة أشهر"
+    },
+    "photo": {
+      "kind": "archive",
+      "url": "https://www.arabianbusiness.com/cloud/2026/12/21/dubai-real-estate.png",
+      "attribution": "Photo: arabianbusiness.com (2026-12-21)",
+      "licence_basis": "Written permission on file (config/authorized-sources.json)",
+      "article_url": "https://www.arabianbusiness.com/real-estate/dubai-real-estate-market-generates-68-billion-in-2026",
+      "credit_note": "no credit shown: confirm it is the outlet's own before publishing",
+      "archive_id": "ab-2026-12-21-offplan"
+    },
+    "photo_override": "planner chose none photo (archive photo ab-2026-12-21-offplan (2026-12-21)); overridden to chart: photo is generic or not topic-matched"
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "date": "2027-01-01",
+  "summary": {
+    "candidates": 5,
+    "kept": 4,
+    "dropped": 1,
+    "photo_ok": 0,
+    "photo_failed": 0,
+    "portrayed_as_photo": 0,
+    "charts": 4,
+    "placeholders": 0,
+    "reasons": {
+      "no_visual_source": 4,
+      "dropped_by_gate": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "2027-01-01-S01",
+      "rank": 1,
+      "title": "قانون الإيجار الجديد يلزم المالك بإخطار المستأجر قبل ثلاثة أشهر",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg",
+      "photo_reason": "",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_visual_source",
+      "reason": "No photo was used: picker made no photo choice.",
+      "remedy": {
+        "label": "No chart, photo or AI image",
+        "fix": "Source gap: add a figure from the article, or pick a library image only if the place is named."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-01-S02",
+      "rank": 2,
+      "title": "أبوظبي تحدد سقوف زيادة الإيجار عند التجديد ابتداءً من يناير 2027",
+      "domain": "khaleejtimes.com",
+      "url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-29/6fccc8j5/ADGM-Abu-Dhabis-International-Financial-Centre.jpg",
+      "photo_reason": "",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_visual_source",
+      "reason": "No photo was used: picker made no photo choice.",
+      "remedy": {
+        "label": "No chart, photo or AI image",
+        "fix": "Source gap: add a figure from the article, or pick a library image only if the place is named."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-01-S03",
+      "rank": 3,
+      "title": "أكثر من 11 ألف وحدة قيد الإنشاء قرب مسار المترو الأزرق",
+      "domain": "zawya.com",
+      "url": "https://www.zawya.com/en/business/uae-realty-market/11823-units-rising-along-dubais-blue-line-3298352",
+      "gate": "dropped",
+      "gate_codes": [
+        "too_few_sources"
+      ],
+      "candidate_photo": null,
+      "photo_reason": "",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: too_few_sources",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-01-S04",
+      "rank": 4,
+      "title": "أغلى خمس شقق بيعت في دبي خلال 2026 بإجمالي 1.41 مليار درهم",
+      "domain": "gulfbusiness.com",
+      "url": "https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://media.gulfbusiness.com/2026/12/dubai-apartment-1024x575.webp",
+      "photo_reason": "",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_visual_source",
+      "reason": "No photo was used: picker made no photo choice.",
+      "remedy": {
+        "label": "No chart, photo or AI image",
+        "fix": "Source gap: add a figure from the article, or pick a library image only if the place is named."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-01-S05",
+      "rank": 5,
+      "title": "مبيعات الخارطة تتراجع بنحو الربع في تسعة أشهر والأسعار تستقر",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://media.assettype.com/gulfnews%2F2026-10-19%2F83wpnihr%2Fnewsml_afp_com_20261019T150030Z_doc_d3qr777.jpeg",
+      "photo_reason": "",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "no_visual_source",
+      "reason": "No photo was used: picker made no photo choice.",
+      "remedy": {
+        "label": "No chart, photo or AI image",
+        "fix": "Source gap: add a figure from the article, or pick a library image only if the place is named."
+      },
+      "placeholder": false
+    }
+  ]
+}

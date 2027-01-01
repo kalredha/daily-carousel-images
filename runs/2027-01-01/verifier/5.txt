@@ -1,0 +1,5 @@
+CLAIM: "مبيعات الخارطة تتراجع بنحو الربع في تسعة أشهر والأسعار تستقر" | STATUS: STATED | EVIDENCE: "residential sales for the first nine months fell by around a quarter to Dh268.9 billion according to Colliers." / "Apartment prices slipped about 4% in the third quarter before broadly stabilising."
+CLAIM: "بلغت المبيعات السكنية على الخارطة في الأشهر التسعة الأولى 268.9 مليار درهم وفق Colliers" | STATUS: STATED | EVIDENCE: "where residential sales for the first nine months fell by around a quarter to Dh268.9 billion according to Colliers."
+CLAIM: "تراجعت هذه المبيعات بنحو الربع خلال الفترة نفسها" | STATUS: STATED | EVIDENCE: "residential sales for the first nine months fell by around a quarter"
+CLAIM: "تراجعت أسعار الشقق بنحو أربعة في المئة في الربع الثالث قبل أن تستقر إلى حد كبير" | STATUS: STATED | EVIDENCE: "Apartment prices slipped about 4% in the third quarter before broadly stabilising."
+VERDICT: PASS (0 NOT FOUND, 0 DERIVED)

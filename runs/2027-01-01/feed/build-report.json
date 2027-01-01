@@ -1,0 +1,54 @@
+[
+  {
+    "slide": 1,
+    "png": "01-dubai-new-rental-laws-eviction-ejari-disputes-1-50.png",
+    "article_url": "https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 0.9
+  },
+  {
+    "slide": 2,
+    "png": "02-abu-dhabi-sets-residential-rent-hike-rules-based-o.png",
+    "article_url": "https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 3,
+    "png": "03-revealed-dubais-five-most-expensive-apartments-sol.png",
+    "article_url": "https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  },
+  {
+    "slide": 4,
+    "png": "04-uae-property-market-poised-for-growth-in-2027-1-50.png",
+    "article_url": "https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332",
+    "photo": null,
+    "visual": "data",
+    "fallback_from": null,
+    "chart": "stat",
+    "placeholder": false,
+    "photo_error": null,
+    "fits": true,
+    "font_scale": 1
+  }
+]

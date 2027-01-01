@@ -1,0 +1,83 @@
+@khaled.estates daily carousel log, run date 2027-01-01 (Dubai time). DRAFT ONLY: nothing posted; awaiting your approval by reply.
+
+TIME WINDOW
+- 2026-12-25 to 2027-01-01 (last 7 days, Dubai time). Search: firecrawl_search, news, tbs cdr:1,cd_min:12/25/2026,cd_max:1/1/2027, includeDomains limited to the permitted outlets. The date-filtered search returned results, so no qdr:w fallback was used.
+
+RESULT
+- Only 4 of 10 target stories qualified. The rest of the window held no permitted-outlet story that passed the repeat, source and relevance checks. Four kept stories, all of them charts (no photos).
+
+KEPT STORIES (ranked)
+
+1. قانون الإيجار الجديد يلزم المالك بإخطار المستأجر قبل ثلاثة أشهر
+   - Source domain: gulfnews.com (two Gulf News articles: 27 Dec government announcement and 29 Dec explainer)
+   - URL: https://gulfnews.com/living-in-uae/housing/dubai-new-rental-laws-eviction-ejari-disputes-1.500798089
+   - Also: https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995
+   - Published: 2026-12-29 (laws announced 2026-12-25)
+   - Score 4.20: relevance 5 (tenants and landlords), impact 4, recency 3 (announced 25 Dec, in force 1 Jan 2027), reliability 4 (official laws; both sources Gulf News, so same-outlet only).
+   - UPDATE: true. Covered in the 27, 28 and 29 Dec runs. New in this version, not in those entries: the 50 per cent (half) case-fee refund on mediated settlement, and the 1 January 2027 commencement of Law No. (25) of 2026.
+   - Visual: chart (stat) "3", label "أشهر إشعار مسبق قبل الإخلاء" (source: landlords must give three months' notice before eviction, unless both sides agree otherwise).
+   - Recommended archive image (not used on slide): https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg (generic Dubai Marina skyline; not a fit for this topic)
+   - WARN example_figure "1" in the gate report: the "1" is the stated effective date (1 January 2027), not an example.
+
+2. أبوظبي تحدد سقوف زيادة الإيجار عند التجديد ابتداءً من يناير 2027
+   - Source domains: khaleejtimes.com and thenationalnews.com (two outlets; the National article is the fuller version)
+   - URL: https://www.khaleejtimes.com/business/property/abu-dhabi-sets-residential-rent-hike-rules-based-on-rental-index-from-jan-2027
+   - Also: https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/
+   - Published: 2026-12-29
+   - Score 4.15: relevance 4 (Abu Dhabi renters; not Dubai), impact 4, recency 4 (29 Dec), reliability 5 (Adrec and ADGM Registration Authority official framework).
+   - UPDATE: true. The National covered it on 30 Dec. New in this version: the five-tier cap schedule (5, 10, 15 and 20 per cent) and the calculator inputs (contract number, expiry date, current contract value); the 30 Dec entry had no numbers recorded.
+   - Visual: chart (stat) "20", label "أعلى سقف زيادة مسموح به عند التجديد".
+   - Recommended archive image (not used on slide): https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-29/6fccc8j5/ADGM-Abu-Dhabis-International-Financial-Centre.jpg (ADGM building, not a fit for the rental index)
+
+3. أغلى خمس شقق بيعت في دبي خلال 2026 بإجمالي 1.41 مليار درهم
+   - Source domains: gulfbusiness.com (Gulf Business article, 30 Dec) and zawya.com (Zawya press release, 31 Dec). Both carry the same Al Masdar Al Aqaari analysis of DLD data. Counted as ONE source in substance (a press release and its rewrite), but the gate counted two.
+   - URL: https://gulfbusiness.com/en/2026/real-estate-2/revealed-dubais-five-most-expensive-apartments-sold-in-2026/
+   - Also: https://www.zawya.com/en/press-release/companies-news/dubais-5-most-expensive-apartment-sales-of-2026-revealed-3383889
+   - Published: 2026-12-30 (Zawya 2026-12-31)
+   - Score 3.65: relevance 4 (buyer and investor market signal), impact 3, recency 5, reliability 3 (one analysis, DLD data, via a property-data platform).
+   - Single-source caveat: the AED 1.41bn total and the per-sq-ft range come from one analysis. Not a repeat: not in the history ledger.
+   - Visual: chart (stat) "1.41", label "مليار درهم إجمالي أغلى خمس صفقات".
+   - Recommended archive image (not used on slide): https://media.gulfbusiness.com/2026/12/dubai-apartment-1024x575.webp (caption "Image: Supplied", likely a developer or marketing image; confirm before any use)
+
+4. مبيعات الخارطة تتراجع بنحو الربع في تسعة أشهر والأسعار تستقر
+   - Source domain: gulfnews.com (two Gulf News articles; same Colliers figures in both)
+   - URL: https://gulfnews.com/business/property/uae-property-market-poised-for-growth-in-2027-1.500799332
+   - Also: https://gulfnews.com/business/property/dubai-and-abu-dhabi-property-outlook-2027-where-are-prices-and-rents-headed-1.500798225
+   - Published: 2026-12-29
+   - Score 3.50: relevance 4 (off-plan buyers and investors), impact 3, recency 4, reliability 3 (Colliers data reported by one outlet).
+   - UPDATE: true. The 29 Dec entry for the second article did not record the 268.9 figure in its numbers. New figure for this run: Dh268.9bn for residential off-plan sales in the first nine months.
+   - UNVERIFIED COMPARISON BASIS: the source says residential off-plan sales "fell by around a quarter" over the first nine months. It does not name the comparison period (for example the same period of 2025). The slide says "بنحو الربع خلال الفترة نفسها" and quotes no year-on-year base. Confirm the basis before posting.
+   - Not used: the Gulf News figure of Dh638bn in property sales and mortgage transactions for the first 11 months of 2026 (no comparison basis in the article, and mixed with a nine-month figure). Not quoted.
+   - Visual: chart (stat) "268.9", label "مليار درهم مبيعات الخارطة، تسعة أشهر".
+   - Recommended archive image (not used on slide): https://media.assettype.com/gulfnews%2F2026-10-19%2F83wpnihr%2Fnewsml_afp_com_20261019T150030Z_doc_d3qr777.jpeg (generic Dubai Marina skyline)
+
+VISUAL MIX
+- Slide 1: chart (stat). Slide 2: chart (stat). Slide 3: chart (stat). Slide 4: chart (stat). No photo on any slide.
+- Planner override: pick.js assigned article photos (slides 1 and 2, lead images, caption unchecked) and an archive photo (slides 3 and 4, arabianbusiness.com 21 Dec image, not matched to these stories). All four overridden to charts: the lead images are generic skylines or an ADGM building, and the archive image is from a different story. No credits needed, since no photo is used.
+- Photos retrieved: 0. Portrayed: 0. Page captures: 0. Photo failures: 0.
+
+DROPPED OR NOT KEPT
+- Blue Line count, 11,823 units (Zawya, TradeArabia feed, 28 Dec): dropped by the gate, too_few_sources. The only second source found (indexbox.io, a Realton summary) is not on the permitted outlet list. Score 3.85 before the gate.
+- Taskeen investor residency, 30 Dec and 31 Dec coverage: a repeat. The "less than five minutes" claim and the Dh400,000, Dh1m and Dh2m thresholds were all in the 31 Dec run. No new figure, so not picked.
+- Dubai brokers' Dh50,000 fine for inappropriate ads (Gulf News, 28 Dec): same DLD enforcement story as the 30 Dec entry (106 suspensions, 1,228 warnings). Not picked as a repeat.
+- Aldar 1,575 homes for $1.5bn (Arabian Business): dollar figure only; the AED figure was not in the text seen, and no dollar-to-dirham conversion is made. Not picked.
+- Mira AI work-permit renewals for employers (Khaleej Times and Gulf News): service for employers, with no direct resident or property impact. Not picked.
+- RTA New Year 2027 transport hours (Gulf Business, 29 Dec): one-off holiday timetable, no property impact. Not picked.
+- Non-UAE stories (Pantheon Georgia, Upwyde Egypt, Al Mouj Muscat, Qatar realty, Vinhomes Vietnam): out of scope.
+- Dubai Gold Line $9.26bn (Arabian Business transport page): dollar figure only, and not a fresh story in the window. Not scraped.
+
+REPEAT HISTORY
+- Entries checked: /tmp/ledger-input.jsonl built from origin/main ledger plus run/2026-12-27 to run/2026-12-31 ledger entries (42 lines).
+- Kept stories that are repeats are flagged update: true (1, 2, 4). Story 3 is new.
+
+SOURCES WITH NO RESULTS
+- Not tracked per outlet. The combined search returned results, and the scraped sources came from gulfnews.com, khaleejtimes.com, thenationalnews.com, gulfbusiness.com and zawya.com. Bloomberg, Arabian Business, Arab News, Emarat Al Youm, WAM and Dubai Land Department items were not needed for the kept stories.
+
+FIRECRAWL CREDITS
+- About 28 used (estimate: 8 searches at 2 credits each as reported by creditsUsed, plus 12 page scrapes). The remaining balance was not reported in any response.
+
+VERIFIER
+- Verifier files written for all five candidates (verifier/1.txt to verifier/5.txt). Kept stories PASS (0 NOT FOUND, 0 DERIVED). Story 3 also PASS, but dropped by the gate on sources.
+
+GATE
+- node scripts/accuracy/gate.js: kept 4 of 5. Drop: story 3 (too_few_sources).
