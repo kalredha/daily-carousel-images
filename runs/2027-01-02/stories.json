@@ -1,0 +1,163 @@
+[
+  {
+    "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080",
+    "domain": "zawya.com",
+    "published": "2027-01-01",
+    "title": "مبيعات دبي العقارية في 2026 تقارب 475 مليار درهم دون قمة 2025",
+    "bullets": [
+      "بلغت مبيعات العقارات في دبي نحو 475 مليار درهم عبر نحو 159 ألف صفقة حتى 30 ديسمبر، بحسب مراجعة W Capital لبيانات دائرة الأراضي والأملاك",
+      "مقابل 682.6 مليار درهم في 2025 بعدد صفقات بلغ 214912 في العام نفسه، لتحتل مبيعات 2026 المرتبة الثالثة في تاريخ السوق",
+      "ارتفع الوسيط لسعر القدم المربع للمبيعات بنسبة +2.4% على أساس سنوي إلى نحو 1710 درهم"
+    ],
+    "keywords_en": [
+      "dubai property sales",
+      "dubai land department",
+      "2026 annual sales",
+      "median price per sq ft",
+      "investors"
+    ],
+    "update": false,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080",
+        "domain": "zawya.com",
+        "file": "05.md"
+      }
+    ],
+    "og_image": "https://media.zawya.com/prod/images/gm_preview/9e8a58f81241-walidalzarooni.jpeg",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "475",
+      "label": "مليار درهم مبيعات عقارات دبي في 2026"
+    },
+    "photo": null,
+    "photo_skip": "chart override: lead image is a portrait of the brokerage chairman, not a market visual (planner flagged caption mismatch)",
+    "photo_reason": "chart override (planner photo rejected)"
+  },
+  {
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+    "domain": "thenationalnews.com",
+    "published": "2026-12-29",
+    "title": "أبوظبي تستبدل سقف الإيجار بخمس فئات للزيادة عند التجديد",
+    "bullets": [
+      "من 1 يناير 2027 يحل المؤشر الإيجاري ذو الفئات الخمس محل سقف الزيادة البالغ خمسة بالمئة، وينهي تجميد الإيجارات المؤقت",
+      "إذا كان الإيجار الحالي أعلى من المؤشر أو أقل منه بنسبة تصل إلى خمسة بالمئة فلا زيادة، وتصل الزيادة القصوى إلى عشرين بالمئة إذا كان أقل بأكثر من أربعين بالمئة",
+      "يمكن للمستأجر والمالك حساب الحد الأقصى عبر حاسبة المؤشر الإيجاري بإدخال رقم العقد وتاريخ انتهائه وقيمته الحالية"
+    ],
+    "keywords_en": [
+      "abu dhabi rent index",
+      "rent increase cap",
+      "contract renewal",
+      "adrec",
+      "tenants"
+    ],
+    "update": true,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+        "domain": "thenationalnews.com",
+        "file": "03.md"
+      },
+      {
+        "url": "https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/",
+        "domain": "emaratalyoum.com",
+        "file": "04.md"
+      }
+    ],
+    "og_image": "https://www.thenationalnews.com/resizer/v2/6Y2GC232YBFOPM5OPJROOMREO4.jpg?auth=f39ac1be87a99b94e9ccbdacd0725b9a9270a2d9a2bc66ab732c6345f682cb01&focal=2763%2C1382&width=1200&height=630",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "5",
+      "label": "فئات للزيادة الإيجارية عند التجديد"
+    },
+    "photo": null,
+    "photo_skip": "chart override: lead image caption not checked and planner flagged topic mismatch; chart used instead",
+    "photo_reason": "chart override (planner photo rejected)"
+  },
+  {
+    "url": "https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272",
+    "domain": "gulfnews.com",
+    "published": "2027-01-01",
+    "title": "قانون المرور الاتحادي الجديد يحدد القيادة بتسع ساعات خلال 24 ساعة",
+    "bullets": [
+      "تدخل اللائحة الاتحادية الجديدة حيز التنفيذ في 1 يناير 2027، وتتضمن 131 مادة تحل محل لوائح صدرت عام 1997",
+      "لا تقتصر قاعدة الساعات التسع على سائقي الشاحنات والحافلات، وتُمنع القيادة عند التعب حتى قبل بلوغ الحد",
+      "يجب طلب تجديد رخصة القيادة المنتهية خلال 30 يوماً من تاريخ انتهائها، مع تسوية المخالفات المرورية قبل التجديد"
+    ],
+    "keywords_en": [
+      "uae traffic law",
+      "driving hours",
+      "licence renewal",
+      "federal regulation",
+      "residents"
+    ],
+    "update": false,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://www.khaleejtimes.com/uae/uae-traffic-rules-2027-key-changes",
+        "domain": "khaleejtimes.com",
+        "file": "01.md"
+      },
+      {
+        "url": "https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272",
+        "domain": "gulfnews.com",
+        "file": "02.md"
+      }
+    ],
+    "og_image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-01-06/jhk5svwc/e_kUF_ATjyO8ffn23Femy0RVtpI.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1595,1063",
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "9",
+      "label": "ساعات قيادة قصوى خلال أي 24 ساعة"
+    },
+    "photo": null,
+    "photo_skip": "chart override: lead image caption not checked and planner flagged topic mismatch; chart used instead",
+    "photo_reason": "chart override (planner photo rejected)"
+  },
+  {
+    "url": "https://gulfnews.com/living-in-uae/transport/dubai-rta-9-road-projects-cut-travel-times-ease-congestion-1.500799338",
+    "domain": "gulfnews.com",
+    "published": "2026-12-30",
+    "title": "تسعة مشاريع طرق في دبي تقلص زمن التنقل في مناطق سكنية",
+    "bullets": [
+      "شارع الصفا: انخفض زمن الرحلة من 12 دقيقة إلى 3 دقائق، وتضاعفت السعة من 6000 إلى 12000 مركبة في الساعة في الاتجاهين",
+      "شارع أم سقيم: زمن الرحلة بين شارع الشيخ محمد بن زايد وشارع الخيل انخفض من 9.7 دقيقة إلى 3.8 دقيقة",
+      "شارع المستقبل: انخفض زمن الرحلة من 13 دقيقة إلى 6 دقائق، وارتفعت السعة من 6600 إلى 8800 مركبة في الساعة في الاتجاهين"
+    ],
+    "keywords_en": [
+      "rta road projects",
+      "dubai traffic",
+      "travel times",
+      "al safa street",
+      "umm suqeim street"
+    ],
+    "update": false,
+    "allow_numbers": null,
+    "sources": [
+      {
+        "url": "https://gulfnews.com/living-in-uae/transport/dubai-rta-9-road-projects-cut-travel-times-ease-congestion-1.500799338",
+        "domain": "gulfnews.com",
+        "file": "06.md"
+      }
+    ],
+    "og_image": null,
+    "photo_credit": null,
+    "visual": "data",
+    "chart": {
+      "type": "stat",
+      "value": "3",
+      "label": "دقائق زمن الرحلة بعد تطوير شارع الصفا"
+    },
+    "photo": null,
+    "photo_reason": "chart from the article figures"
+  }
+]

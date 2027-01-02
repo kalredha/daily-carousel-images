@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "summary": {
+    "candidates": 4,
+    "kept": 2,
+    "dropped": 2,
+    "photo_ok": 0,
+    "photo_failed": 0,
+    "portrayed_as_photo": 0,
+    "charts": 2,
+    "placeholders": 0,
+    "reasons": {
+      "dropped_by_gate": 2,
+      "other": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "2027-01-02-S01",
+      "rank": 1,
+      "title": "مبيعات دبي العقارية في 2026 تقارب 475 مليار درهم دون قمة 2025",
+      "domain": "zawya.com",
+      "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080",
+      "gate": "dropped",
+      "gate_codes": [
+        "number_not_in_source",
+        "too_few_sources",
+        "no_independent_source"
+      ],
+      "candidate_photo": "https://media.zawya.com/prod/images/gm_preview/9e8a58f81241-walidalzarooni.jpeg",
+      "photo_reason": "chart override (planner photo rejected)",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: number_not_in_source, too_few_sources, no_independent_source",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-02-S02",
+      "rank": 2,
+      "title": "أبوظبي تستبدل سقف الإيجار بخمس فئات للزيادة عند التجديد",
+      "domain": "thenationalnews.com",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://www.thenationalnews.com/resizer/v2/6Y2GC232YBFOPM5OPJROOMREO4.jpg?auth=f39ac1be87a99b94e9ccbdacd0725b9a9270a2d9a2bc66ab732c6345f682cb01&focal=2763%2C1382&width=1200&height=630",
+      "photo_reason": "chart override (planner photo rejected)",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "other",
+      "reason": "Photo skipped: chart override: lead image caption not checked and planner flagged topic mismatch; chart used instead.",
+      "remedy": {
+        "label": "Other",
+        "fix": "Investigate from the photo_reason field."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-02-S03",
+      "rank": 3,
+      "title": "قانون المرور الاتحادي الجديد يحدد القيادة بتسع ساعات خلال 24 ساعة",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272",
+      "gate": "kept",
+      "gate_codes": [],
+      "candidate_photo": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-01-06/jhk5svwc/e_kUF_ATjyO8ffn23Femy0RVtpI.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1595,1063",
+      "photo_reason": "chart override (planner photo rejected)",
+      "retrieval": "skipped",
+      "portrayed": "no",
+      "visual_shown": "chart",
+      "reason_code": "other",
+      "reason": "Photo skipped: chart override: lead image caption not checked and planner flagged topic mismatch; chart used instead.",
+      "remedy": {
+        "label": "Other",
+        "fix": "Investigate from the photo_reason field."
+      },
+      "placeholder": false
+    },
+    {
+      "id": "2027-01-02-S04",
+      "rank": 4,
+      "title": "تسعة مشاريع طرق في دبي تقلص زمن التنقل في مناطق سكنية",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-rta-9-road-projects-cut-travel-times-ease-congestion-1.500799338",
+      "gate": "dropped",
+      "gate_codes": [
+        "too_few_sources"
+      ],
+      "candidate_photo": null,
+      "photo_reason": "chart from the article figures",
+      "retrieval": "dropped",
+      "portrayed": "n/a",
+      "visual_shown": null,
+      "reason_code": "dropped_by_gate",
+      "reason": "Dropped before build: too_few_sources",
+      "remedy": {
+        "label": "Dropped by gate",
+        "fix": "Not built. See the gate finding codes."
+      },
+      "placeholder": false
+    }
+  ]
+}

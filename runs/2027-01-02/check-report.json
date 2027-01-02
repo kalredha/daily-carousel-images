@@ -1,0 +1,78 @@
+{
+  "runDate": "2027-01-02",
+  "stories": [
+    {
+      "index": 1,
+      "title": "مبيعات دبي العقارية في 2026 تقارب 475 مليار درهم دون قمة 2025",
+      "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "number_not_in_source",
+          "where": "bullet 1",
+          "detail": "\"159\" not found in any source text"
+        },
+        {
+          "level": "warn",
+          "code": "may_be_derived",
+          "where": "bullet 1",
+          "detail": "\"159\" is close to a ratio of 305.6 to 192.7; confirm the article states it"
+        },
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        },
+        {
+          "level": "fail",
+          "code": "no_independent_source",
+          "where": "sources",
+          "detail": "all sources are developer or press-release copies"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "أبوظبي تستبدل سقف الإيجار بخمس فئات للزيادة عند التجديد",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+      "failed": false,
+      "findings": []
+    },
+    {
+      "index": 3,
+      "title": "قانون المرور الاتحادي الجديد يحدد القيادة بتسع ساعات خلال 24 ساعة",
+      "url": "https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272",
+      "failed": false,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "example_figure",
+          "where": "1",
+          "detail": "\"1\" appears near example wording in the source; confirm it is a stated fact"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "تسعة مشاريع طرق في دبي تقلص زمن التنقل في مناطق سكنية",
+      "url": "https://gulfnews.com/living-in-uae/transport/dubai-rta-9-road-projects-cut-travel-times-ease-congestion-1.500799338",
+      "failed": true,
+      "findings": [
+        {
+          "level": "fail",
+          "code": "too_few_sources",
+          "where": "sources",
+          "detail": "1 source(s); need 2"
+        }
+      ]
+    }
+  ],
+  "kept": 2,
+  "dropped": 2,
+  "branch": {
+    "ok": false,
+    "detail": "branch not found on origin"
+  }
+}

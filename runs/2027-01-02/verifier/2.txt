@@ -1,0 +1,6 @@
+CLAIM: "أبوظبي تستبدل سقف الإيجار بخمس فئات للزيادة عند التجديد" (title) | STATUS: STATED | EVIDENCE: "replacing the existing 5 per cent rent cap" and "The five-tier index allows maximum rent increases of up to 20 per cent"
+CLAIM: "من 1 يناير 2027 يحل المؤشر الإيجاري ذو الفئات الخمس محل سقف الزيادة البالغ خمسة بالمئة، وينهي تجميد الإيجارات المؤقت" | STATUS: STATED | EVIDENCE: "from January, replacing the existing 5 per cent rent cap and ending the temporary rent freeze" and "Under the new framework, which comes into effect on January 1"
+CLAIM: "إذا كان الإيجار الحالي أعلى من المؤشر أو أقل منه بنسبة تصل إلى خمسة بالمئة فلا زيادة، وتصل الزيادة القصوى إلى عشرين بالمئة إذا كان أقل بأكثر من أربعين بالمئة" | STATUS: STATED | EVIDENCE: "No increase: If the current rent is at or above the index, or up to 5 per cent below it." and "Up to 20 per cent: If the rent is more than 40 per cent below the index."
+CLAIM: "يمكن للمستأجر والمالك حساب الحد الأقصى عبر حاسبة المؤشر الإيجاري بإدخال رقم العقد وتاريخ انتهائه وقيمته الحالية" | STATUS: STATED | EVIDENCE: "by entering the contract number, expiry date and current contract value in the Rental Index Calculator"
+NOT FOUND: 0 | DERIVED: 0
+VERDICT: PASS

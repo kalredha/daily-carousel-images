@@ -1,0 +1,6 @@
+CLAIM: "قانون المرور الاتحادي الجديد يحدد القيادة بتسع ساعات خلال 24 ساعة" (title) | STATUS: STATED | EVIDENCE: "Drivers must not exceed nine hours of driving within any 24-hour period under the new regulations."
+CLAIM: "تدخل اللائحة الاتحادية الجديدة حيز التنفيذ في 1 يناير 2027، وتتضمن 131 مادة تحل محل لوائح صدرت عام 1997" | STATUS: STATED | EVIDENCE: "131-article federal traffic regulations that take effect on January 1, 2027, replacing executive regulations introduced in 1997."
+CLAIM: "لا تقتصر قاعدة الساعات التسع على سائقي الشاحنات والحافلات، وتُمنع القيادة عند التعب حتى قبل بلوغ الحد" | STATUS: STATED | EVIDENCE: "is not expressly restricted to professional motorists such as truck or bus drivers." and "This applies even if they have driven for fewer than nine hours."
+CLAIM: "يجب طلب تجديد رخصة القيادة المنتهية خلال 30 يوماً من تاريخ انتهائها، مع تسوية المخالفات المرورية قبل التجديد" | STATUS: STATED | EVIDENCE: "are required to apply to renew their driving licence within 30 days of its expiry and settle applicable traffic fines before renewal."
+NOT FOUND: 0 | DERIVED: 0
+VERDICT: PASS

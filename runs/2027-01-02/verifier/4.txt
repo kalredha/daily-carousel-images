@@ -1,0 +1,6 @@
+CLAIM: "تسعة مشاريع طرق في دبي تقلص زمن التنقل في مناطق سكنية" (title) | STATUS: STATED | EVIDENCE: "Dubai traffic: Nine ongoing RTA road projects set to cut travel times and ease congestion" and "Better traffic flow across residential and development areas housing more than one million residents."
+CLAIM: "شارع الصفا: انخفض زمن الرحلة من 12 دقيقة إلى 3 دقائق، وتضاعفت السعة من 6000 إلى 12000 مركبة في الساعة في الاتجاهين" | STATUS: STATED | EVIDENCE: "Travel time reduced from 12 minutes to three minutes" and "Road capacity doubled from 6,000 to 12,000 vehicles per hour in both directions."
+CLAIM: "شارع أم سقيم: زمن الرحلة بين شارع الشيخ محمد بن زايد وشارع الخيل انخفض من 9.7 دقيقة إلى 3.8 دقيقة" | STATUS: STATED | EVIDENCE: "Travel time between Sheikh Mohammed bin Zayed Road and Al Khail Road reduced from 9.7 minutes to 3.8 minutes."
+CLAIM: "شارع المستقبل: انخفض زمن الرحلة من 13 دقيقة إلى 6 دقائق، وارتفعت السعة من 6600 إلى 8800 مركبة في الساعة في الاتجاهين" | STATUS: STATED | EVIDENCE: "Journey times reduced from 13 minutes to six minutes." and "Road capacity increased by 33 per cent, from 6,600 to 8,800 vehicles per hour in both directions."
+NOT FOUND: 0 | DERIVED: 0
+VERDICT: PASS

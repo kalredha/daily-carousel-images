@@ -1,0 +1,73 @@
+@khaled.estates daily carousel log, run date 2027-01-02 (Dubai time, run at 08:09). DRAFT ONLY: nothing posted; awaiting your approval by reply.
+
+TIME WINDOW
+- 2026-12-26 to 2027-01-02 (last 7 days, Dubai time).
+- Search: firecrawl_search, sources news, tbs cdr:1,cd_min:12/26/2026,cd_max:1/2/2027, includeDomains limited to the permitted outlets. The date-filtered search returned results, so no qdr:w fallback was used.
+- Coverage: Bloomberg and Arab News returned no in-window results in any query. WAM returned in-window items on transport only (not property, not used). Arabian Business returned index pages only. Most in-window property news was already in the 14-day repeat history, so the candidate pool was thin.
+
+RESULT
+- Kept 2 of 4 candidates that reached the gate. Target was 10; fewer than 10 qualified, as the brief requires me to say.
+- Two candidates were dropped by the gate (too few sources / no independent source). See REVIEW below.
+
+KEPT STORIES (ranked)
+
+1. أبوظبي تستبدل سقف الإيجار بخمس فئات للزيادة عند التجديد
+   - Source domains: thenationalnews.com (English, 29 Dec 2026) and emaratalyoum.com (Arabic, 29 Dec 2026). Same Adrec and ADGM announcement; one story, details from both, each attributed in the sources list.
+   - URL: https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/
+   - Also: https://www.emaratalyoum.com/business/local/UF6JPW4W2VDDFL23RJZYUH63P4/
+   - Published: 2026-12-29.
+   - UPDATE: true. The history ledger holds the National article (30 Dec) and the Khaleej Times article (1 Jan) with no tier figures. New in this version: the five-tier schedule (no increase at or above the index or up to 5 per cent below; up to 5 per cent, 10, 15 and 20 per cent by band) and the calculator inputs. Figures cross-checked: both outlets give the same band thresholds.
+   - Score 4.15: relevance 4 (Abu Dhabi renters and landlords, UAE-wide policy), impact 4 (every residential renewal in the emirate), recency 4 (announced 29 Dec, effective 1 Jan 2027), reliability 5 (regulators Adrec and ADGM, two outlets).
+   - Visual: chart (stat) "5", label "فئات للزيادة الإيجارية عند التجديد". No photo used (see VISUAL MIX).
+   - Recommended archive image (not used on slide): https://www.thenationalnews.com/resizer/v2/6Y2GC232YBFOPM5OPJROOMREO4.jpg?auth=f39ac1be87a99b94e9ccbdacd0725b9a9270a2d9a2bc66ab732c6345f682cb01&focal=2763%2C1382&width=1200&height=630 (credit "Victor Besa / The National" from the article's image alt text; picture content not visually checked).
+
+2. قانون المرور الاتحادي الجديد يحدد القيادة بتسع ساعات خلال 24 ساعة
+   - Source domains: khaleejtimes.com (1 Jan 2027) and gulfnews.com (31 Dec 2026, updated 1 Jan). Same federal traffic regulation; one story.
+   - URL: https://www.khaleejtimes.com/uae/uae-traffic-rules-2027-key-changes
+   - Also: https://gulfnews.com/living-in-uae/transport/uae-new-traffic-rules-2027-1.500801272
+   - Published: 2027-01-01.
+   - UPDATE: false. Not in the repeat history.
+   - Score 3.6: relevance 3 (residents and motorists; not a property story), impact 3 (applies to every driver in the UAE), recency 5 (in force 1 Jan 2027), reliability 5 (federal regulation, two outlets).
+   - Visual: chart (stat) "9", label "ساعات قيادة قصوى خلال أي 24 ساعة".
+   - Note for approval: this is the only kept story that is not property news. It is kept on the residents criterion. Approve or replace.
+   - Recommended archive image (not used on slide): https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-01-06/jhk5svwc/e_kUF_ATjyO8ffn23Femy0RVtpI.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1595,1063 (Khaleej Times file photo; the article page credits "Photo: KT file". The image is from a 2025 upload; content not visually checked).
+
+REVIEW: DROPPED BY THE GATE
+- مبيعات دبي العقارية في 2026 تقارب 475 مليار درهم دون قمة 2025 (zawya.com, press release, 1 Jan 2027). Pre-gate score 4.35. Dropped: too_few_sources, no_independent_source (a single brokerage press release via Zawya; no second in-window outlet found in English or Arabic), and number_not_in_source for "159" (the source writes "159,000" and the table gives 159101; the gate did not match the rounded form). The number issue does not change the outcome. Unverified comparison basis: none, the 2025 row (682.6 bn, 214,912 transactions) is from the same DLD-based table. Recommended archive image: https://media.zawya.com/prod/images/gm_preview/9e8a58f81241-walidalzarooni.jpeg (a portrait of the brokerage chairman, not a market visual; not recommended). Re-run if a second outlet covers 2026 annual sales.
+- تسعة مشاريع طرق في دبي تقلص زمن التنقل في مناطق سكنية (gulfnews.com, 30 Dec 2026). Pre-gate score 3.3. Dropped: too_few_sources (one outlet; no second in-window source found in English or Arabic). Recommended archive image: none found in the scrape metadata.
+
+NOT IN stories.json (screened before the gate)
+- Dubai airport nine-month passenger decline (-28.1%; 50.4 million passengers). The window article (gulfnews, about 29 Dec) is a year-end recap. The figures were first published by Khaleej Times on 17 Nov 2026 (DXB crosses 50 million passenger mark in 9 months). No new fact in the window, so not a current news item. Recency decides this. Not sent to the gate.
+- Dubai monthly rent payment initiative (DLD with Emirates NBD): the Emarat Alyoum article is dated 30 Nov 2026, outside the window.
+- Flexi Rent (DLD, 11 property companies): appears only in a 26 Dec year-end roundup (The National). No dated launch article was found, so the date and launch facts could not be verified on one basis.
+- Dubai residency for property investors through Taskeen (GDRFA and DLD): covered in the 30 and 31 Dec history entries. The 5-minute filing and 10-year permit figures are restatements of that launch, not new figures. Not an update.
+- Dubai brokers fine (Dh50,000) and 106 suspended offices (DLD): in history (30 Dec). No new figure.
+- Dubai rental laws (Law No. 31 of 2026): in history across five runs (26 Dec to 1 Jan). No new figure verified for this run.
+- Dubai 7.2 million January 2027 passenger forecast: in history (31 Dec).
+- Off-plan sales down about a quarter, Dh268.9bn nine months (Colliers): in history (1 Jan). Comparison basis still unnamed in the source, so no comparison is quoted.
+- New leases 73 per cent below 2025 levels (fäm Properties): in history (29 Dec).
+- Dubai's five most expensive apartment sales, Dh1.41bn: in history (1 Jan).
+- Dubai residential prices Dhs1,967 per sq ft (Anarock): published 15 Dec 2026, outside the window.
+- Zoya Developments Izel, AED 150 million groundbreaking (Zawya press release): developer's own release, small project, low economic impact. Score below the distraction cut.
+- Mira work permit renewal for employers (Khaleej Times): future-tense announcement, single outlet.
+- TAMM AutoGov innovation award (Abu Dhabi): an award, not a new service.
+
+VISUAL MIX
+- Slide 1 (Abu Dhabi): chart (stat). Slide 2 (traffic): chart (stat). No photo on any slide.
+- Planner decisions: pick.js proposed article lead images for both kept stories. Both were overridden to charts. The lead images' captions were not checked, and the planner flagged topic mismatch. The dropped W Capital story's planner image was a portrait of the brokerage chairman, also overridden.
+- Photos retrieved: 0. Portrayed: 0. Page captures: 0. Photo failures: 0. AI illustrations: 0. Placeholders: 0.
+
+UNVERIFIED HANDOVER PRICES
+- None. No handover or launch story was kept.
+
+UNVERIFIED COMPARISON BASES
+- None in the kept stories. The dropped W Capital story carried a same-basis comparison (2025 full year, DLD data, 682.6 bn). The dropped DXB recap would have needed a comparison basis check; it was not sent.
+
+SINGLE-SOURCE FIGURES
+- None in the kept stories. Both kept stories have two outlets. The dropped W Capital and RTA stories are single-source.
+
+ARCHIVE IMAGE SUMMARY (one per story, not used on slides)
+- Abu Dhabi: https://www.thenationalnews.com/resizer/v2/6Y2GC232YBFOPM5OPJROOMREO4.jpg?auth=f39ac1be87a99b94e9ccbdacd0725b9a9270a2d9a2bc66ab732c6345f682cb01&focal=2763%2C1382&width=1200&height=630
+- Traffic: https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-01-06/jhk5svwc/e_kUF_ATjyO8ffn23Femy0RVtpI.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1595,1063
+- W Capital (dropped): https://media.zawya.com/prod/images/gm_preview/9e8a58f81241-walidalzarooni.jpeg (portrait; not recommended)
+- RTA roads (dropped): none found.

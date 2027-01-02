@@ -1,0 +1,6 @@
+CLAIM: "مبيعات دبي العقارية في 2026 تقارب 475 مليار درهم دون قمة 2025" (title) | STATUS: STATED | EVIDENCE: "reaching approximately AED 475 billion through around 159,000 sales transactions as of 30 December" and "sales in 2026 ranked third historically, behind the record levels of AED 682 billion in 2025"
+CLAIM: "نحو 475 مليار درهم عبر نحو 159 ألف صفقة حتى 30 ديسمبر، بحسب مراجعة W Capital لبيانات دائرة الأراضي والأملاك" | STATUS: STATED | EVIDENCE: "reaching approximately AED 475 billion through around 159,000 sales transactions as of 30 December" and "The company's annual market review, based on Dubai Land Department data"
+CLAIM: "مقابل 682.6 مليار درهم في 2025 بعدد صفقات بلغ 214912 في العام نفسه، لتحتل مبيعات 2026 المرتبة الثالثة في تاريخ السوق" | STATUS: STATED | EVIDENCE: "| 2025 | 682.6 | 214912 |" and "sales in 2026 ranked third historically"
+CLAIM: "ارتفع الوسيط لسعر القدم المربع للمبيعات بنسبة +2.4% على أساس سنوي إلى نحو 1710 درهم" | STATUS: STATED | EVIDENCE: "the median price per square foot for real estate sales in Dubai rose by 2.4% year on year to approximately AED 1,710"
+NOT FOUND: 0 | DERIVED: 0
+VERDICT: PASS
